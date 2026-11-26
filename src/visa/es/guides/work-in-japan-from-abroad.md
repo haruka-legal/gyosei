@@ -106,7 +106,7 @@ Realizamos una revisión inicial gratuita de su situación y le indicamos si pod
 Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
 
 Lo importante es comprobar, antes de pagarle a cualquier intermediario, si el trabajo que busca cumple los requisitos de un estatus de residencia.<br>
-HARUKA Gyoseishoshi Office es un despacho de profesionales administrativos acreditados en Japón (Gyoseishoshi), ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias
 

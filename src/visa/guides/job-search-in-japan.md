@@ -46,9 +46,9 @@ Before you start looking, check what work your [status of residence](/visa/guide
 | Student, Dependent | Generally not allowed to work, but with Permission to Engage in Activities Other Than That Permitted, you can work within the allowed scope |
 | Designated Activities | Depends on the activities designated for you |
 
-With the general Permission to Engage in Activities Other Than That Permitted, students and dependents can generally work up to 28 hours per week. If you work at more than one place, the hours are added together. Students can work up to 8 hours a day during long school holidays, such as summer vacation.
+With the general Permission to Engage in Activities Other Than That Permitted, students and dependents can generally work up to 28 hours per week. If you work at more than one place, the hours are added together. Students can work up to 8 hours a day only during long vacation periods set by their school's rules, such as summer vacation.
 
-The general permission does not allow you to work at premises where businesses regulated under Japan's entertainment business laws are operated, such as pachinko parlors and snack bars that entertain customers. This applies even to jobs such as cleaning or cooking. However, since October 1, 2026, people with Dependent status can work at amusement facilities such as pachinko parlors if they obtain individual permission. Even then, all activities outside your status of residence combined must stay within 28 hours per week.
+The general permission does not allow you to work at premises where businesses regulated under Japan's entertainment business laws are operated, such as pachinko parlors, hostess bars and sex-related businesses. This applies even to jobs such as cleaning or cooking. However, since October 1, 2026, people with Dependent status can work at amusement facilities such as pachinko parlors if they obtain individual permission (this does not apply to international students). Even then, all activities outside your status of residence combined must stay within 28 hours per week.
 
 **International students who want to work in Japan after graduation** generally need to change to a status of residence that matches the job. Eligibility is not determined solely by the type of employment contract. The immigration authorities review the job duties, your education and work experience, and the employment conditions. For some statuses, the connection between what you studied and the job is also reviewed.
 
@@ -56,7 +56,7 @@ Before applying, check whether the job meets the requirements of your current st
 
 <h2 id="prepare">Step 2: Prepare your résumé and improve your Japanese</h2>
 
-Japanese companies may ask for a résumé in the Japanese format (rirekisho). Write your education, work history and qualifications accurately. If you have passed the Japanese-Language Proficiency Test (JLPT), include the level you passed.
+Japanese companies may ask for a résumé in the Japanese format (rirekisho). Write your education, work history and qualifications accurately. If you have passed the Japanese-Language Proficiency Test (JLPT), include the level you passed (N1 to N5).
 
 ### Japanese language skills open up more job opportunities
 
@@ -81,15 +81,17 @@ You can also use job websites and recruitment agencies. If you use a recruitment
 **Be careful if someone says, "Pay us and we will find you a job"**<br>
 With some exceptions, recruitment agencies in Japan cannot charge job seekers a placement fee. If you are asked to pay one, do not pay on the spot. Contact Hello Work or the Prefectural Labour Bureau.
 
+Job placement fees are separate from the professional fees a Gyoseishoshi charges for immigration applications.
+
 <h2 id="offer">Step 5: After a job offer, check your status of residence</h2>
 
 After you receive a job offer, check whether your current status allows that job. If you need to change your status, you must receive permission before you start the new job. Simply applying for a change does not allow you to start work that is only permitted under the new status.
 
-Even when you move to the same type of job, some statuses require permission to change your status of residence. For example, with Specified Skilled Worker, you generally need this permission when you move to a different company, even in the same field.
+Even when you move to the same type of job, some statuses require permission to change your status of residence. For example, with Specified Skilled Worker, you generally need this permission when you move to a different company, even if you stay in the same field and keep working as a Specified Skilled Worker.
 
-For some statuses, you must notify the Immigration Services Agency within 14 days of leaving or changing your employer.
+For some statuses, you must notify the Immigration Services Agency within 14 days when your contract with your employer ends, such as when you resign, and again within 14 days when you sign a contract with a new employer.
 
-International students who have not found a job by graduation may be able to change to Designated Activities to continue job hunting, if they meet the requirements.
+International students who have not found a job by graduation may be able to change to Designated Activities to continue job hunting. The requirements include graduating from a university or similar school, having looked for work continuously since before graduation, and being recommended by the school.
 
 If you live outside Japan and do not yet have a Japanese status of residence, the process is different. Please see [How to Work in Japan as a Foreigner](/visa/guides/work-in-japan-from-abroad/).
 
@@ -103,7 +105,7 @@ Knowing which status you may be able to get before you start your job search mak
 We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments and research start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The assessment does not guarantee that a status of residence will be granted.
 
 The key is to know what work your status allows before you start looking.<br>
-HARUKA Gyoseishoshi Office is a licensed administrative scrivener (Gyoseishoshi) office in Tokyo. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
 
 ### References
 

@@ -46,9 +46,9 @@ Antes de buscar, compruebe qué trabajos le permite su [estatus de residencia](/
 | Estudiante, familiar dependiente | En principio no puede trabajar, pero con el permiso para realizar actividades fuera del estatus de residencia autorizado puede trabajar dentro del ámbito permitido |
 | Actividades designadas | Depende de las actividades que se le hayan designado |
 
-Con el permiso general para realizar actividades fuera del estatus de residencia autorizado, los estudiantes y los familiares dependientes pueden trabajar, en principio, hasta 28 horas por semana. Si trabaja en más de un lugar, se suman las horas. Los estudiantes pueden trabajar hasta 8 horas al día durante las vacaciones largas de la escuela, como las de verano.
+Con el permiso general para realizar actividades fuera del estatus de residencia autorizado, los estudiantes y los familiares dependientes pueden trabajar, en principio, hasta 28 horas por semana. Si trabaja en más de un lugar, se suman las horas. Los estudiantes pueden trabajar hasta 8 horas al día solo durante los períodos de vacaciones largas establecidos en el reglamento de su escuela, como las de verano.
 
-El permiso general no permite trabajar en locales donde se operan negocios regulados por la legislación japonesa sobre establecimientos de entretenimiento, como salones de pachinko o bares tipo snack donde se atiende y entretiene a los clientes (接待). Esto incluye trabajos como la limpieza o la cocina. Sin embargo, desde el 1 de octubre de 2026, quienes tienen el estatus de familiar dependiente pueden trabajar en establecimientos de juego como los salones de pachinko si obtienen un permiso individual. Aun así, todas las actividades ajenas a su estatus de residencia, en conjunto, deben quedar dentro de las 28 horas por semana.
+El permiso general no permite trabajar en locales donde se operan negocios regulados por la legislación japonesa sobre establecimientos de entretenimiento, como salones de pachinko, bares con servicio de compañía (接待) o negocios de carácter sexual. Esto incluye trabajos como la limpieza o la cocina. Sin embargo, desde el 1 de octubre de 2026, quienes tienen el estatus de familiar dependiente pueden trabajar en establecimientos de juego como los salones de pachinko si obtienen un permiso individual (esto no se aplica a los estudiantes internacionales). Aun así, todas las actividades ajenas a su estatus de residencia, en conjunto, deben quedar dentro de las 28 horas por semana.
 
 **Los estudiantes internacionales que quieran trabajar en Japón después de graduarse** deben, en principio, cambiar a un estatus de residencia que corresponda al trabajo. La elegibilidad no depende únicamente del tipo de contrato laboral. Las autoridades de inmigración examinan las funciones del puesto, su formación, su experiencia laboral y las condiciones de empleo. Para algunos estatus, también se revisa la relación entre lo que estudió y el trabajo.
 
@@ -56,7 +56,7 @@ Antes de postularse, compruebe si el trabajo cumple los requisitos de su estatus
 
 <h2 id="prepare">Paso 2: Prepare su currículum y mejore su japonés</h2>
 
-Las empresas japonesas pueden pedirle un currículum en formato japonés (rirekisho). Escriba con exactitud su formación, experiencia laboral y certificaciones. Si aprobó el Examen de Aptitud en Idioma Japonés (JLPT), indique el nivel que aprobó.
+Las empresas japonesas pueden pedirle un currículum en formato japonés (rirekisho). Escriba con exactitud su formación, experiencia laboral y certificaciones. Si aprobó el Examen de Aptitud en Idioma Japonés (JLPT), indique el nivel que aprobó (N1 a N5).
 
 ### Saber japonés amplía sus oportunidades laborales
 
@@ -81,15 +81,17 @@ También puede usar sitios web de empleo y agencias de colocación. Si usa una a
 **Tenga cuidado si le dicen: "Páguenos y le conseguimos trabajo"**<br>
 Salvo algunas excepciones, las agencias de colocación en Japón no pueden cobrar comisiones a quienes buscan empleo. Si le piden que pague, no lo haga en ese momento. Consulte a Hello Work o a la Oficina de Trabajo de su prefectura.
 
+Las comisiones por intermediación laboral son distintas de los honorarios profesionales de un gyoseishoshi por los trámites de residencia.
+
 <h2 id="offer">Paso 5: Tras recibir una oferta, revise su estatus de residencia</h2>
 
 Cuando reciba una oferta, compruebe si su estatus actual le permite hacer ese trabajo. Si necesita cambiar de estatus, debe obtener la autorización antes de empezar el nuevo trabajo. Solo con presentar la solicitud no puede empezar un trabajo que únicamente permite el nuevo estatus.
 
-Incluso si cambia a un trabajo del mismo tipo, algunos estatus requieren autorización para cambiar de estatus de residencia. Por ejemplo, con el estatus de Trabajador con Habilidades Específicas, por lo general necesita esta autorización al pasar a otra empresa, aunque sea del mismo sector.
+Incluso si cambia a un trabajo del mismo tipo, algunos estatus requieren autorización para cambiar de estatus de residencia. Por ejemplo, con el estatus de Trabajador con Habilidades Específicas, por lo general necesita esta autorización al pasar a otra empresa, aunque siga en el mismo sector y con el mismo estatus.
 
-Con algunos estatus, debe notificar a la Agencia de Servicios de Inmigración dentro de los 14 días siguientes a dejar o cambiar de empleador.
+Con algunos estatus, debe notificar a la Agencia de Servicios de Inmigración dentro de los 14 días siguientes a la finalización de su contrato con el empleador (por ejemplo, al renunciar), y también dentro de los 14 días siguientes a la firma de un contrato con un nuevo empleador.
 
-Los estudiantes internacionales que no hayan encontrado trabajo al graduarse pueden, si cumplen los requisitos, cambiar al estatus de actividades designadas para seguir buscando empleo.
+Los estudiantes internacionales que no hayan encontrado trabajo al graduarse pueden cambiar al estatus de Actividades Designadas para seguir buscando empleo si cumplen los requisitos, entre ellos haberse graduado de una universidad u otra institución similar, haber buscado empleo de forma continua desde antes de graduarse y contar con la recomendación de su institución.
 
 Si vive fuera de Japón y todavía no tiene un estatus de residencia japonés, el proceso es distinto. Consulte [Cómo trabajar en Japón siendo extranjero](/visa/es/guides/work-in-japan-from-abroad/).
 
@@ -103,7 +105,7 @@ Saber qué estatus podría obtener antes de empezar a buscar trabajo le facilita
 Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. La evaluación no garantiza la obtención del estatus de residencia.
 
 Lo importante es saber qué trabajos le permite su estatus antes de empezar a buscar.<br>
-HARUKA Gyoseishoshi Office es un despacho de profesionales administrativos acreditados en Japón (Gyoseishoshi), ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias
 
