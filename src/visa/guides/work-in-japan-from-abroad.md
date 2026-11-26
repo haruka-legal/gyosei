@@ -2,10 +2,10 @@
 layout: layouts/guide.njk
 lang: en
 title: "How to Work in Japan as a Foreigner: A Step-by-Step Guide for Overseas Applicants"
-description: "The general process for people living outside Japan who want to work for a Japanese company: finding a job, the Certificate of Eligibility, the visa and Landing Permission. Also covers why you cannot work after coming as a tourist, the main statuses of residence, and how to spot problematic agents."
+description: "The general process for people living outside Japan who want to work for a Japanese company: finding a job, the Certificate of Eligibility, the visa and landing permission. Also covers why you cannot work after coming as a tourist, the main statuses of residence, and how to spot problematic agents."
 date: 2026-11-26
 tags: ["work", "certificate-of-eligibility", "visa"]
-excerptText: "How to move from abroad to a job in Japan: the Certificate of Eligibility, visa and Landing Permission, the main statuses of residence, and warning signs with agents."
+excerptText: "How to move from abroad to a job in Japan: the Certificate of Eligibility, visa and landing permission, the main statuses of residence, and warning signs with agents."
 altUrls:
   en: /guides/work-in-japan-from-abroad/
   es: /es/guides/work-in-japan-from-abroad/
@@ -37,7 +37,7 @@ This article explains the general process and important things to consider when 
 
 <h2 id="tourist">Coming to Japan as a tourist generally does not allow you to work</h2>
 
-People who come to Japan under the Temporary Visitor status, such as for tourism, generally cannot engage in paid employment. You may be able to attend job interviews during a short-term stay, but that is different from actually working. Also, changing from Temporary Visitor to a status of residence that permits employment is not approved unless there are unavoidable special circumstances.
+People who come to Japan under the Temporary Visitor status, such as for tourism, generally cannot engage in paid employment. You may be able to attend job interviews during a short-term stay, but that is different from actually working. Also, a change from Temporary Visitor to another status of residence is not approved unless there are unavoidable special circumstances. Finding a job in Japan does not, by itself, mean you can change to a status of residence that permits employment.
 
 Even if you are from a country or region whose citizens do not need a visa to visit Japan, the visa exemption covers only short-term stays. To work in Japan long-term, you need a status of residence that permits work.
 
@@ -45,11 +45,11 @@ If you want to work in Japan, you generally need to find a job and complete the 
 
 <h2 id="process">The process for working in Japan from abroad</h2>
 
-1. **Find a job in Japan**<br>Some companies hold interviews online.
-2. **Apply for a Certificate of Eligibility in Japan**<br>A Certificate of Eligibility (COE) confirms in advance that your planned activities in Japan meet part of the conditions for entering Japan. When the applicant lives abroad, an employee of the hiring company or another authorized representative usually applies to the Immigration Services Agency in Japan.
+1. **Find a job in Japan**<br>Confirm your job duties, salary and other conditions through an employment contract or similar agreement. Some companies hold interviews online.
+2. **Apply for a Certificate of Eligibility in Japan**<br>A Certificate of Eligibility (COE) confirms in advance that your planned activities in Japan meet part of the conditions for entering Japan. When the applicant lives abroad, an employee of the hiring company or another authorized representative usually applies to the Immigration Services Agency in Japan. The COE is issued by the Immigration Services Agency, not by your employer.
 3. **Receive the Certificate of Eligibility**<br>It can also be issued by email. If it is issued by email, the company can forward it to you, so you do not need to wait for it to be mailed abroad. A COE is generally valid for three months from the date of issue. Apply for your visa so that you can enter Japan within that period.
 4. **Apply for a visa, as a rule at the Japanese embassy or consulate with jurisdiction over your place of residence**<br>In some countries, you must apply through a designated visa application center.
-5. **Come to Japan, receive Landing Permission at immigration, then start work**<br>You can only work within the scope of the status of residence you are granted.
+5. **Come to Japan, receive landing permission at immigration, then start work**<br>You can only work within the scope of the status of residence you are granted.
 
 Receiving a COE does not guarantee that a visa will be issued or that you will be allowed to enter Japan. The process is also different for some statuses and programs, such as the Working Holiday program.
 
@@ -57,18 +57,18 @@ Receiving a COE does not guarantee that a visa will be issued or that you will b
 
 Outside Japan, people often use the word "visa" for the right to live and work in Japan as well. In Japan, the two are separate.
 
-- **Visa**: Issued by a Japanese embassy or consulate, a visa is one of the requirements for entering Japan for people who need one. Having a visa does not guarantee entry
-- **Status of residence**: The legal status that allows you to stay and carry out activities in Japan. It is usually granted upon receiving Landing Permission, and in some cases it can be changed after entry
+- **Visa**: Issued by a Japanese embassy or consulate when a visa is required to enter Japan. Having a visa does not guarantee entry
+- **Status of residence**: The legal status that allows you to stay and carry out activities in Japan. It is usually granted upon receiving landing permission, and in some cases it can be changed after entry
 
 <h2 id="status">Which status of residence might fit you?</h2>
 
 The main statuses and programs used to come and work in Japan are below. See also [Japan Visa Types](/visa/guides/japan-visa-types/).
 
-- **Engineer/Specialist in Humanities/International Services**: Professional work that requires specialized knowledge or skills, such as interpreting and translation, overseas sales, marketing and engineering. As a rule, there are requirements such as relevant educational qualifications or work experience
-- **Specified Skilled Worker (i)**: Work in fields with labor shortages, such as nursing care, food service and manufacturing. As a rule, you must pass a skills test for the field and a Japanese-language test. The tests and the required level of Japanese differ by field. People who have successfully completed Technical Intern Training (ii) may be exempt from the tests if they meet the conditions. In some countries and fields, you can take the tests outside Japan
+- **Engineer/Specialist in Humanities/International Services**: Professional work that requires specialized knowledge or skills, such as interpreting and translation, overseas sales, marketing and engineering. As a rule, you must meet education or work experience requirements that match the job, and receive pay at least equal to what a Japanese national would receive for the same work
+- **Specified Skilled Worker (i)**: Work in fields with labor shortages, such as nursing care, food service and manufacturing. As a rule, you must pass a skills test for the field and a Japanese-language test. The tests and the required level of Japanese differ by field. People who have successfully completed Technical Intern Training (ii) may be exempt from the tests if they meet the conditions. In some countries and fields, you can take the tests outside Japan. In addition to passing or being exempted from the tests, you must meet other requirements, such as having an employment contract with the accepting organization
 - **Working Holiday**: A program that lets young people from countries and regions with an agreement with Japan enjoy a holiday and work to help cover their living costs. There are conditions such as nationality and age
 
-From April 1, 2027, a new program called Employment for Skill Development (ESD) will start, replacing the Technical Intern Training Program.
+From April 1, 2027, a new program called Employment for Skill Development (ESD) will start, replacing the Technical Intern Training Program. Under transitional measures, technical intern trainees who meet certain conditions may continue their training after the new program begins.
 
 <h2 id="search">How can you find a job?</h2>
 
@@ -92,7 +92,7 @@ Be careful with agents who:
 
 If you use an agent, check that it has the necessary licenses or approvals. For Technical Intern Training, Specified Skilled Worker and similar programs, some countries require you to use a sending organization under a government-to-government agreement or to complete other procedures.
 
-Under the Employment for Skill Development (ESD) program starting in April 2027, the total fees a worker in the supervised type of the program pays during the sending process will be capped at two months of the monthly remuneration stated in their ESD plan. For example, if the monthly remuneration is ¥200,000, the cap is ¥400,000. Fees paid to educational institutions and intermediaries that effectively work as one with the sending organization also count toward this cap. Any amount above the cap cannot be charged to the worker. This is not a cap on all costs of coming to Japan.
+Under the Employment for Skill Development (ESD) program starting in April 2027, the total fees a worker in the supervised type of the program pays during the sending process will be capped at two months of the monthly remuneration for regular working hours (excluding overtime pay) stated in their ESD plan. For example, if the monthly remuneration is ¥200,000, the cap is ¥400,000. Fees paid to educational institutions and intermediaries that effectively work as one with the sending organization also count toward this cap. Any amount above the cap cannot be charged to the worker. This is not a cap on all costs of coming to Japan.
 
 <h2 id="help">Ask us: "Which status of residence could I get?"</h2>
 

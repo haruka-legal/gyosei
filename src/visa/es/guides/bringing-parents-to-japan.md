@@ -83,7 +83,7 @@ Si se concede la autorización, el período de estancia y las actividades permit
 
 Si sus padres solo quieren visitarle durante un tiempo, y no vivir con usted, es posible que puedan venir a Japón con el estatus de Visitante Temporal (短期滞在). El período de estancia es de 15, 30 o 90 días, según el caso, y el período que se concede depende de la nacionalidad, del motivo del viaje y de otros factores.
 
-Según su nacionalidad, es posible que sus padres necesiten obtener antes un visado en una embajada o un consulado de Japón. En ese caso, usted, como hijo o hija en Japón, puede tener que preparar documentos como una carta que explique el motivo de la invitación (招へい理由書).
+Según su nacionalidad, es posible que sus padres necesiten obtener antes una visa en una embajada o un consulado de Japón. En ese caso, usted, como hijo o hija en Japón, puede tener que preparar documentos como una carta que explique el motivo de la invitación (招へい理由書).
 
 <h2 id="help">¿Necesita asesoramiento para traer a sus padres a Japón?</h2>
 

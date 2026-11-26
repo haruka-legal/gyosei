@@ -79,8 +79,8 @@ Con algunos estatus, la familia puede vivir en Japón con un estatus distinto al
 Cuando la familia viene del extranjero, los pasos habituales son:
 
 1. Solicitar a inmigración en Japón el **Certificado de Elegibilidad (在留資格認定証明書)**
-2. Una vez emitido el certificado, la familia solicita el visado en la embajada o el consulado de Japón del país donde vive
-3. Con el visado, la familia entra en Japón
+2. Una vez emitido el certificado, la familia solicita la visa en la embajada o el consulado de Japón del país donde vive
+3. Con la visa, la familia entra en Japón
 
 Los documentos redactados en un idioma extranjero, como las actas de matrimonio o de nacimiento, deben presentarse con una traducción al japonés.
 
