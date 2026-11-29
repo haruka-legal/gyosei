@@ -20,6 +20,7 @@ module.exports = [
     ["zairyu-nintei-shomeisho", "在留資格認定証明書（海外から呼ぶ）"],
     ["zairyu-online-shinsei", "在留申請オンラインシステム"],
     ["zairyu-shinsa-kikan", "審査にかかる期間"],
+    ["fukyoka-saishinsei", "不許可になったら（再申請）"],
     ["shuro-shikaku-shomeisho", "就労資格証明書（転職してきた人を雇う）"],
     ["gaikokujin-koyo-todokede", "雇ったあとの届出"],
   ]},
