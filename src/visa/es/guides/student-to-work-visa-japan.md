@@ -33,7 +33,7 @@ Esta guía está dirigida a estudiantes internacionales que han recibido una ofe
 <li><a href="#wait">Si hay un periodo entre la graduación y la fecha de incorporación</a></li>
 <li><a href="#after">¿Puede seguir con su trabajo a tiempo parcial después de graduarse?</a></li>
 <li><a href="#support">¿Qué puede hacer por usted un gyoseishoshi?</a></li>
-<li><a href="#help">Consúltenos: "¿Me aprobarán con este trabajo?"</a></li>
+<li><a href="#help">¿No está seguro de obtener la aprobación? Consúltenos antes de presentar la solicitud</a></li>
 </ol>
 </nav>
 
@@ -145,7 +145,7 @@ Nuestro despacho ofrece el siguiente apoyo:
 
 También podemos ayudarle si la empresa no le ha explicado bien el trámite migratorio.
 
-<h2 id="help">Consúltenos: "¿Me aprobarán con este trabajo?"</h2>
+<h2 id="help">¿No está seguro de obtener la aprobación? Consúltenos antes de presentar la solicitud</h2>
 
 Consúltenos antes de presentar la solicitud si:
 

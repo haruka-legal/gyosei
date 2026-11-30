@@ -33,7 +33,7 @@ This guide is for international students who have received a job offer. It cover
 <li><a href="#wait">If there is a gap between graduation and your start date</a></li>
 <li><a href="#after">Can you keep your part-time job after graduation?</a></li>
 <li><a href="#support">What can a Gyoseishoshi do for you?</a></li>
-<li><a href="#help">Ask us: "Can I get approval for this job?"</a></li>
+<li><a href="#help">Not sure you will get approval? Contact us before you apply</a></li>
 </ol>
 </nav>
 
@@ -145,7 +145,7 @@ Our office provides the following support:
 
 We can also help if your future employer has not fully explained the immigration procedure.
 
-<h2 id="help">Ask us: "Can I get approval for this job?"</h2>
+<h2 id="help">Not sure you will get approval? Contact us before you apply</h2>
 
 Contact us before you apply if:
 
