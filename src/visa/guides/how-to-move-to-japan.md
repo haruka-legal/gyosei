@@ -120,22 +120,22 @@ The Immigration Services Agency gives a standard processing period of 1 to 3 mon
 
 <h2 id="choose">Have a job offer, family in Japan, or plans to start a business?</h2>
 
-Your status of residence in Japan depends on what you will do here. Once your job, family situation or business plans are settled, it becomes much clearer which status you can apply for and what you need to prepare.
+The appropriate status of residence depends on your intended activities in Japan, your family relationships and other circumstances. Once your job, family situation or business plans are settled, it becomes much clearer which status you can apply for and what you need to prepare.
 
 Contact us if:
 
 - You have received a job offer from a Japanese company
 - You are married to a Japanese national or permanent resident, or want to live with a family member who works in Japan
 - You want to set up and run a company in Japan
-- You already live in Japan and are considering changing your status of residence or applying for permanent residency
+- You already live in Japan and are considering changing your status of residence or applying for permanent residence
 
-We review your situation and help you from choosing a status of residence to preparing your application documents.
+We review your situation and help you from choosing a status of residence to preparing your application documents. Please note that we do not provide job placement or recruitment services.
 
-Your initial review is free.
+The initial review of your situation and a fee estimate are free.
 
 Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
 
-The key is to decide what you will do in Japan first, and then choose the status of residence that fits it.<br>
+The key is to choose the status of residence that fits your situation, such as your job or family relationships in Japan.<br>
 HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
 
 ### References

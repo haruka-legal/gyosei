@@ -97,17 +97,17 @@ Under the Employment for Skill Development (ESD) program starting in April 2027,
 
 <h2 id="help">Received a job offer from a Japanese company? Contact us</h2>
 
-When you are hired by a Japanese company from abroad, the Certificate of Eligibility is generally applied for in Japan by your future employer or a similar party. However, companies hiring a foreign national for the first time may not be familiar with the procedure.
+When you are hired by a Japanese company from abroad, a representative of your future employer usually applies for a Certificate of Eligibility in Japan on your behalf. However, companies hiring a foreign national for the first time may not be familiar with the procedure.
 
 Contact us if:
 
 - You have received a job offer from a Japanese company, but the company has not explained the immigration procedure
 - You are not sure whether your education and work history qualify you for a status of residence for the job
-- You want to bring your family to Japan with you
+- You have secured a job in Japan and want to bring your family with you
 
-We review the job duties and your education and work history, and help prepare the application documents.
+We review the job duties and your education and work history, and help prepare the application documents. Please note that we do not provide job placement or recruitment services.
 
-Your initial review is free.
+The initial review of your situation and a fee estimate are free.
 
 Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
 

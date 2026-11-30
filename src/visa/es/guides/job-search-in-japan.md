@@ -98,17 +98,17 @@ Si vive fuera de Japón y todavía no tiene un estatus de residencia japonés, e
 
 <h2 id="help">¿Tiene una oferta de trabajo? Consúltenos sobre su estatus de residencia</h2>
 
-Cuando consigue trabajo, el siguiente paso es su estatus de residencia. Que pueda trabajar con su estatus actual o tenga que cambiarlo depende de las funciones del puesto y de su estatus actual.
+Una vez que reciba una oferta de trabajo, compruebe si su estatus de residencia actual le permite realizar ese trabajo. Que pueda trabajar con su estatus actual o tenga que cambiarlo depende de las funciones del puesto y de su estatus actual.
 
 Consúltenos si:
 
 - Ha recibido una oferta de trabajo, pero no sabe si puede trabajar con su estatus de residencia actual
 - Va a cambiar de trabajo y quiere saber si necesita un cambio de estatus o presentar una notificación
-- Es estudiante internacional y se prepara para [cambiar su estatus de residencia](/visa/es/guides/student-to-work-visa-japan/) para trabajar después de graduarse
+- Es estudiante internacional, ha recibido una oferta de trabajo y necesita [cambiar su estatus de residencia](/visa/es/guides/student-to-work-visa-japan/) para trabajar después de graduarse
 
-Revisamos las funciones del puesto y su estatus actual, y le ayudamos con los trámites necesarios y los documentos de solicitud.
+Revisamos las funciones del puesto y su estatus actual, y le ayudamos con los trámites necesarios y los documentos de solicitud. Tenga en cuenta que no ofrecemos servicios de búsqueda de empleo ni de intermediación laboral.
 
-La revisión inicial de su situación es gratuita.
+La revisión inicial de su situación y el presupuesto son gratuitos.
 
 Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
 

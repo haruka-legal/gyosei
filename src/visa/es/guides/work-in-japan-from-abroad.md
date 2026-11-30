@@ -97,17 +97,17 @@ En el programa de Empleo para el Desarrollo de Habilidades (ESD), que comenzará
 
 <h2 id="help">¿Ha recibido una oferta de trabajo de una empresa japonesa? Consúltenos</h2>
 
-Cuando una empresa japonesa le contrata desde el extranjero, por lo general es la empresa (u otra entidad similar) la que solicita en Japón el Certificado de Elegibilidad. Sin embargo, las empresas que contratan a una persona extranjera por primera vez pueden no conocer bien el trámite.
+Cuando una empresa japonesa le contrata desde el extranjero, normalmente un representante de la empresa solicita en Japón el Certificado de Elegibilidad en su nombre. Sin embargo, las empresas que contratan a una persona extranjera por primera vez pueden no conocer bien el trámite.
 
 Consúltenos si:
 
 - Ha recibido una oferta de trabajo de una empresa japonesa, pero la empresa no le ha explicado el trámite migratorio
 - No está seguro de que su formación y su experiencia laboral cumplan los requisitos del estatus de residencia para ese trabajo
-- Quiere traer a su familia a Japón con usted
+- Ha conseguido un empleo en Japón y quiere traer consigo a su familia
 
-Revisamos las funciones del puesto, su formación y su experiencia laboral, y le ayudamos a preparar los documentos de solicitud.
+Revisamos las funciones del puesto, su formación y su experiencia laboral, y le ayudamos a preparar los documentos de solicitud. Tenga en cuenta que no ofrecemos servicios de búsqueda de empleo ni de intermediación laboral.
 
-La revisión inicial de su situación es gratuita.
+La revisión inicial de su situación y el presupuesto son gratuitos.
 
 Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
 

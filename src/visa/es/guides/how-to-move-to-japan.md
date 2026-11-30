@@ -120,7 +120,7 @@ La Agencia de Servicios de Inmigración indica un plazo estándar de 1 a 3 meses
 
 <h2 id="choose">¿Tiene una oferta de trabajo, familia en Japón o planes de abrir un negocio?</h2>
 
-Su estatus de residencia en Japón depende de lo que vaya a hacer aquí. Cuando su trabajo, su situación familiar o sus planes de negocio están definidos, queda mucho más claro qué estatus puede solicitar y qué debe preparar.
+El estatus de residencia adecuado depende de las actividades que vaya a realizar en Japón, sus vínculos familiares y otras circunstancias. Cuando su trabajo, su situación familiar o sus planes de negocio están definidos, queda mucho más claro qué estatus puede solicitar y qué debe preparar.
 
 Consúltenos si:
 
@@ -129,13 +129,13 @@ Consúltenos si:
 - Quiere crear y dirigir una empresa en Japón
 - Ya vive en Japón y está pensando en cambiar su estatus de residencia o solicitar la residencia permanente
 
-Revisamos su situación y le ayudamos desde la elección del estatus de residencia hasta la preparación de los documentos de solicitud.
+Revisamos su situación y le ayudamos desde la elección del estatus de residencia hasta la preparación de los documentos de solicitud. Tenga en cuenta que no ofrecemos servicios de búsqueda de empleo ni de intermediación laboral.
 
-La revisión inicial de su situación es gratuita.
+La revisión inicial de su situación y el presupuesto son gratuitos.
 
 Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
 
-Lo importante es decidir primero qué va a hacer en Japón y, después, elegir el estatus de residencia que corresponde.<br>
+Lo importante es elegir el estatus de residencia que corresponde a su situación, como su trabajo o sus vínculos familiares en Japón.<br>
 HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias

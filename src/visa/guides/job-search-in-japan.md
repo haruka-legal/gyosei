@@ -32,7 +32,7 @@ Instead, this article explains the steps for finding a job on your own. After yo
 <li><a href="#public">Step 3: Use the free public employment services</a></li>
 <li><a href="#agency">Step 4: If you use a recruitment agency, check its license</a></li>
 <li><a href="#offer">Step 5: After a job offer, check your status of residence</a></li>
-<li><a href="#help">Got a job offer? Contact us about your status of residence</a></li>
+<li><a href="#help">Received a job offer? Contact us about your status of residence</a></li>
 </ol>
 </nav>
 
@@ -96,19 +96,19 @@ International students who have not found a job by graduation may be able to cha
 
 If you live outside Japan and do not yet have a Japanese status of residence, the process is different. Please see [How to Work in Japan as a Foreigner](/visa/guides/work-in-japan-from-abroad/).
 
-<h2 id="help">Got a job offer? Contact us about your status of residence</h2>
+<h2 id="help">Received a job offer? Contact us about your status of residence</h2>
 
-Once you have a job, the next step is your status of residence. Whether you can work under your current status or need to change it depends on the job duties and your current status.
+Once you have a job offer, check whether your current status of residence allows you to do that job. Whether you can work under your current status or need to change it depends on the job duties and your current status.
 
 Contact us if:
 
 - You have received a job offer but are not sure whether you can work under your current status of residence
 - You are changing jobs and want to know whether you need a change of status or must file a notification
-- You are an international student preparing to [change your status of residence](/visa/guides/student-to-work-visa-japan/) to work after graduation
+- You are an international student with a job offer and need to [change your status of residence](/visa/guides/student-to-work-visa-japan/) to work after graduation
 
-We review the job duties and your current status, and help with the necessary procedures and application documents.
+We review the job duties and your current status, and help with the necessary procedures and application documents. Please note that we do not provide job placement or recruitment services.
 
-Your initial review is free.
+The initial review of your situation and a fee estimate are free.
 
 Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
 
