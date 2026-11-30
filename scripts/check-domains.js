@@ -88,6 +88,7 @@ const ALLOWED_HOSTS = [
   "www.keishicho.metro.tokyo.lg.jp", // 警視庁（風営法の手続き・審査基準・条例）
   "www.npa.go.jp", // 警察庁（風営法の解釈運用基準）
   "www.meti.go.jp", // 経済産業省（グレーゾーン解消制度の回答）
+  "prtimes.jp", // 業界団体のプレスリリース（警察庁の講話の内容）
   "www.tfd.metro.tokyo.lg.jp", // 東京消防庁（使用開始届・防火管理者）
   "www.hokeniryo.metro.tokyo.lg.jp", // 東京都保健医療局（受動喫煙防止）
   "www.mof.go.jp", // 財務省（たばこ小売販売業許可）
