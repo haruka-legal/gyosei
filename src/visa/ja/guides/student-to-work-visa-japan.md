@@ -131,4 +131,4 @@ altUrls:
 - [大学又は専門学校の在学中又は卒業後に就職先が内定し採用までの滞在をご希望のみなさまへ｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00013.html)
 - [外国人留学生の就職促進に向けた運用等の見直しについて｜出入国在留管理庁](https://www.moj.go.jp/isa/publications/press/10_00188.html)
 - [在留資格「特定活動」（本邦大学等卒業者）｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/status/designatedactivities11.html)
-- [令和7年における留学生の日本企業等への就職状況について（PDF）｜出入国在留管理庁](https://www.moj.go.jp/isa/content/001473289.pdf)
+- [令和6年における留学生の日本企業等への就職状況について（PDF）｜出入国在留管理庁](https://www.moj.go.jp/isa/content/001449962.pdf)
