@@ -76,7 +76,7 @@ Your application needs documents prepared by the company. Ask when you can recei
 For Engineer/Specialist in Humanities/International Services, the status most often used by international students who find jobs in Japan, the main review points are below. If you are not sure whether you meet the requirements, check them before you apply.
 
 **The connection between what you studied and your job**<br>
-For university graduates, the connection between your major and your job is assessed relatively flexibly. Graduates of vocational schools (senmon gakko) generally need to hold the senmonshi or kodo senmonshi title, and the connection between what you studied and your job is assessed more strictly (it is assessed more flexibly for some programs certified by the government).
+For university graduates, the connection between your major and your job is assessed relatively flexibly. Graduates of vocational schools (senmon gakko) generally need to hold the title of "senmonshi" (awarded on completing an approved program of two years or more) or "kodo senmonshi" (awarded on completing an approved four-year program). You can check this on your diploma. The connection between what you studied and your job is assessed more strictly (it is assessed more flexibly for some programs certified by the government).
 
 **Whether your job requires specialized knowledge or skills**<br>
 This status covers work that requires specialized knowledge or skills, or work that requires a way of thinking or sensitivity rooted in a foreign culture (such as interpreting and translation). Jobs that mainly involve simple tasks, such as factory line work or working the register and stocking shelves in a store, are not covered.
