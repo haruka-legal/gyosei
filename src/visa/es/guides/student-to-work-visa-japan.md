@@ -21,15 +21,15 @@ Lo primero es preguntar a la empresa con qué estatus de residencia va a present
 </div>
 
 Aunque haya recibido una oferta de trabajo de una empresa japonesa, no puede trabajar en ella después de graduarse mientras mantenga el estatus de residencia de Estudiante. A este trámite se le suele llamar "cambiar de visa de estudiante a visa de trabajo", pero su nombre oficial es "solicitud de autorización de cambio de estatus de residencia".<br>
-Esta guía está dirigida a estudiantes internacionales que han recibido una oferta de trabajo. Explica cuándo presentar la solicitud, qué confirmar con la empresa y qué revisar si le preocupa la aprobación. Le será especialmente útil si la empresa no le ha explicado el trámite o si no está seguro de que su trabajo vaya a ser aprobado.
+Esta guía está dirigida a estudiantes internacionales que han recibido una oferta de trabajo. Explica cuándo presentar la solicitud, qué confirmar con la empresa y qué revisar si le preocupa la aprobación. Le será especialmente útil si la empresa no le ha explicado el trámite o si no está seguro de que su trabajo cumpla los requisitos del estatus de residencia.
 
 <nav class="guide-toc" aria-label="Índice">
 <p class="guide-toc-title">Índice</p>
 <ol>
-<li><a href="#when">¿Empieza en abril? Solicite entre diciembre y finales de enero</a></li>
+<li><a href="#when">¿Empieza en abril? Presente su solicitud entre diciembre y finales de enero</a></li>
 <li><a href="#company">Tres cosas que debe confirmar primero con la empresa</a></li>
 <li><a href="#check">¿Le preocupa la aprobación? Puntos que conviene revisar</a></li>
-<li><a href="#docs">Usted y la empresa preparan juntos los documentos</a></li>
+<li><a href="#docs">Prepare los documentos de solicitud junto con la empresa</a></li>
 <li><a href="#wait">Si hay un periodo entre la graduación y la fecha de incorporación</a></li>
 <li><a href="#after">¿Puede seguir con su trabajo a tiempo parcial después de graduarse?</a></li>
 <li><a href="#support">¿Qué puede hacer por usted un gyoseishoshi?</a></li>
@@ -37,7 +37,7 @@ Esta guía está dirigida a estudiantes internacionales que han recibido una ofe
 </ol>
 </nav>
 
-<h2 id="when">¿Empieza en abril? Solicite entre diciembre y finales de enero</h2>
+<h2 id="when">¿Empieza en abril? Presente su solicitud entre diciembre y finales de enero</h2>
 
 Si va a empezar a trabajar en abril, presente la solicitud entre el 1 de diciembre y finales de enero. De enero a marzo se concentran muchas solicitudes, por lo que si faltan documentos o se presenta tarde, es posible que la revisión no termine antes de su fecha de incorporación. La Agencia de Servicios de Inmigración también pide que se presente la solicitud en este periodo.
 
@@ -47,7 +47,7 @@ Si su periodo de estancia actual como Estudiante vence el 31 de enero o antes, y
 
 La solicitud se presenta en la Oficina Regional de Servicios de Inmigración que corresponde a su lugar de residencia. Si su oficina regional ha publicado indicaciones propias sobre cuándo presentar la solicitud, sígalas.
 
-Puede presentar la solicitud antes de graduarse con un certificado de graduación prevista u otros documentos. Si la presenta en ventanilla, es posible que reciba antes de graduarse un aviso de que la revisión ha terminado. Sin embargo, por regla general, después de graduarse deberá presentar el certificado de graduación y otros documentos para recibir su nueva tarjeta de residencia.
+Puede presentar la solicitud antes de graduarse con un certificado de graduación prevista u otros documentos. Si la presenta en ventanilla, es posible que reciba antes de graduarse un aviso de que la revisión ha terminado. Sin embargo, por regla general, después de graduarse deberá presentar el certificado de graduación y otros documentos para recibir su nueva tarjeta de residencia. Si inmigración le indica una fecha y hora concretas para acudir a la oficina, siga esas instrucciones.
 
 **¿Y si la aprobación no llega antes de su fecha de incorporación?**<br>
 No puede empezar a trabajar en la empresa hasta recibir la aprobación. Comuníquese con la empresa y pídale que ajuste su fecha de inicio. Aunque su solicitud sea denegada, es posible que pueda volver a solicitarla si averigua el motivo y resuelve el problema. Sin embargo, que pueda seguir en Japón después depende de su estatus de residencia actual y de su periodo de estancia.
@@ -62,11 +62,11 @@ El [estatus de residencia](/visa/es/guides/japan-visa-types/) al que cambia depe
 | Estatus de residencia | Trabajos principales | Puntos clave |
 |---|---|---|
 | Ingeniero/especialista en humanidades/servicios internacionales | Trabajo de oficina, ventas, interpretación y traducción, ingeniería, etc. | Es el estatus que más usan los estudiantes internacionales al conseguir trabajo en Japón |
-| Actividades Designadas (n.º 46) | Una amplia variedad de trabajos que aprovechan un nivel alto de japonés (incluida la atención al cliente) | Para quienes se graduaron en una universidad japonesa u otra institución similar y tienen un nivel alto de japonés, como el N1 del Examen de Aptitud en Idioma Japonés (JLPT) |
+| Actividades Designadas (n.º 46) | Una amplia variedad de trabajos que aprovechan un nivel alto de japonés (incluida la atención al cliente) | Para quienes hayan completado sus estudios en universidades japonesas, programas de posgrado, determinados programas de formación profesional u otras instituciones que cumplan los requisitos, y acrediten el nivel de japonés exigido, como el N1 del Examen de Aptitud en Idioma Japonés (JLPT) |
 | Trabajador con Habilidades Específicas (i) | Trabajos en sectores designados con escasez de mano de obra, como restauración y servicios de cuidados | En principio, debe aprobar un examen de habilidades del sector y un examen de japonés |
 
 **2. Sus funciones al incorporarse**<br>
-Revise el apartado de "funciones" de su contrato de trabajo o de la notificación de condiciones laborales. Si solo aparece un nombre de puesto como "puesto general" o "ventas" y no queda claro qué hará realmente, pregunte a la empresa por los detalles. Que le aprueben o no depende en gran medida de estas funciones.
+Revise el apartado de "funciones" de su contrato de trabajo o de la notificación de condiciones laborales. Si solo aparece un nombre de puesto como "puesto general" o "ventas" y no queda claro qué hará realmente, pregunte a la empresa por los detalles. Que le aprueben o no depende en gran medida de sus funciones reales.
 
 **3. Qué documentos prepara la empresa y cuándo se los entregará**<br>
 Su solicitud necesita documentos que prepara la empresa. Pregunte cuándo se los entregarán para poder presentar la solicitud antes de finales de enero.
@@ -78,16 +78,16 @@ En el caso de Ingeniero/especialista en humanidades/servicios internacionales, e
 **La relación entre lo que estudió y su trabajo**<br>
 Para los graduados universitarios, la relación entre su carrera y su trabajo se evalúa de forma relativamente flexible. Para los graduados de escuelas de formación profesional (senmon gakko), la relación entre lo que estudiaron y su trabajo se evalúa de forma más estricta (salvo algunos programas certificados por el Gobierno).
 
-**Si el trabajo es especializado**<br>
+**Si el trabajo requiere conocimientos o competencias especializadas**<br>
 Este estatus cubre trabajos especializados en los que se aplica lo que estudió, o trabajos que aprovechan el conocimiento de un idioma o una cultura extranjera (como la interpretación y la traducción). No cubre trabajos que consisten principalmente en tareas sencillas, como el trabajo en una línea de producción o la caja y la reposición en una tienda.
 
 **Su salario**<br>
 Debe recibir un salario (remuneración) igual o superior al que recibiría una persona japonesa por el mismo trabajo.
 
 **Sus horas de trabajo a tiempo parcial como estudiante**<br>
-Con el permiso general para realizar actividades fuera de su estatus de residencia, puede trabajar hasta 28 horas por semana en total, sumando todos sus trabajos (hasta 8 horas al día durante los periodos de vacaciones largas establecidos en el reglamento de su escuela, como las de verano). Si siguió trabajando por encima de estos límites, su solicitud puede ser denegada por problemas en su historial de residencia.
+Con el permiso general para realizar actividades fuera de su estatus de residencia, puede trabajar hasta 28 horas por semana en total, sumando todos sus trabajos (hasta 8 horas al día durante los periodos de vacaciones prolongadas establecidos en el reglamento de su escuela, como las de verano). Si siguió trabajando por encima de estos límites, su solicitud puede ser denegada por problemas en su historial de residencia.
 
-**Si va a graduarse**<br>
+**Si podrá graduarse en la fecha prevista**<br>
 Si presenta la solicitud basándose en el título que espera obtener y no se gradúa, no cumplirá el requisito académico y es posible que no reciba la aprobación.
 
 **Casos que conviene revisar**<br>
@@ -98,20 +98,20 @@ Por ejemplo, en los siguientes casos el resultado depende de las funciones concr
 | Graduado en Administración de Empresas que empieza en ventas | Si el trabajo de ventas real se considera trabajo especializado |
 | Graduado de una escuela profesional de informática que va a ser ingeniero | Requisitos como el título de senmonshi y la relación entre lo que estudió y el trabajo |
 | Incorporación a un hotel para atender a huéspedes extranjeros | Las funciones reales, como la interpretación o la atención en idiomas extranjeros |
-| Incorporación a un restaurante para atender a clientes o cocinar | Qué estatus corresponde: Ingeniero/especialista en humanidades/servicios internacionales, Actividades Designadas (n.º 46) o Trabajador con Habilidades Específicas |
+| Incorporación a un restaurante para atender a clientes o cocinar | Si la atención al cliente o la cocina son el trabajo principal, si cumple los requisitos de Actividades Designadas (n.º 46), Trabajador con Habilidades Específicas u otro estatus de residencia adecuado |
 
 Incluso en la misma empresa, el estatus que puede solicitar y el resultado de la revisión dependen de su formación y de las funciones que realmente vaya a desempeñar. Si tiene dudas sobre su caso, compruébelo antes de presentar la solicitud.
 
-<h2 id="docs">Usted y la empresa preparan juntos los documentos</h2>
+<h2 id="docs">Prepare los documentos de solicitud junto con la empresa</h2>
 
 El solicitante es usted, el estudiante. La empresa prepara sus propios documentos. También puede pedir a un gyoseishoshi que prepare sus documentos y los de la empresa en conjunto.
 
-- **Documentos que prepara la empresa**: los que muestran sus funciones y su salario, como el contrato de trabajo o la notificación de condiciones laborales, y los que muestran el tamaño de la empresa (los documentos necesarios varían según el tamaño y el tipo de empresa)
+- **Documentos que prepara la empresa**: los que muestran sus funciones y su salario, como el contrato de trabajo o la notificación de condiciones laborales, y documentos sobre la empresa (los documentos necesarios varían según el tamaño y el tipo de empresa)
 - **Documentos que prepara usted**: formulario de solicitud de cambio de estatus de residencia, fotografía, pasaporte, tarjeta de residencia, certificado de graduación o certificado de graduación prevista, etc.
 
-Desde el 1 de diciembre de 2025, los graduados y futuros graduados de universidades japonesas (incluidos los posgrados y las universidades de ciclo corto), entre otros, pueden omitir algunos documentos al cambiar a Ingeniero/especialista en humanidades/servicios internacionales. Para ello, debe adjuntar a la solicitud un formulario explicativo que proporciona la Agencia de Servicios de Inmigración. Esto no se aplica si va a trabajar como trabajador temporal enviado por una agencia. También es posible que le pidan documentos adicionales durante la revisión.
+Desde el 1 de diciembre de 2025, quienes se han graduado o están próximos a graduarse en universidades japonesas (incluidos los posgrados y las universidades de ciclo corto), entre otros, pueden omitir algunos documentos al cambiar a Ingeniero/especialista en humanidades/servicios internacionales. Para ello, debe adjuntar a la solicitud un formulario explicativo que proporciona la Agencia de Servicios de Inmigración. Esto no se aplica si va a trabajar como trabajador temporal enviado por una agencia. También es posible que le pidan documentos adicionales durante la revisión.
 
-Si faltan documentos, la revisión puede retrasarse mucho. Antes de presentar la solicitud, consulte la lista de documentos necesarios que publica la Agencia de Servicios de Inmigración.
+Si faltan documentos, la revisión puede tardar más. Antes de presentar la solicitud, consulte la lista de documentos necesarios que publica la Agencia de Servicios de Inmigración.
 
 <h2 id="wait">Si hay un periodo entre la graduación y la fecha de incorporación</h2>
 
@@ -133,7 +133,7 @@ Además, cuando se gradúe y deje su escuela, por regla general debe notificarlo
 
 <h2 id="support">¿Qué puede hacer por usted un gyoseishoshi?</h2>
 
-Puede solicitar el cambio de estatus de residencia por su cuenta. Sin embargo, puede ser difícil decidir por sí mismo con qué estatus presentar la solicitud, si sus funciones cumplen los requisitos y qué documentos necesita. El gyoseishoshi es un profesional con licencia nacional especializado en este tipo de trámites migratorios.
+Puede solicitar el cambio de estatus de residencia por su cuenta. Sin embargo, puede ser difícil decidir por sí mismo con qué estatus presentar la solicitud, si sus funciones cumplen los requisitos y qué documentos necesita. Un gyoseishoshi es un profesional acreditado en Japón que puede preparar documentos para su presentación ante las autoridades administrativas, incluidas las solicitudes de inmigración.
 
 Nuestro despacho ofrece el siguiente apoyo:
 
@@ -141,7 +141,7 @@ Nuestro despacho ofrece el siguiente apoyo:
 - Indicarle qué documentos necesita para la solicitud
 - Revisar los documentos que prepara la empresa
 - Preparar el formulario de solicitud y los documentos que explican sus funciones
-- Atender las solicitudes de documentos adicionales de inmigración
+- Preparar documentos cuando inmigración solicite información adicional
 
 También podemos ayudarle si la empresa no le ha explicado bien el trámite migratorio.
 
@@ -154,18 +154,18 @@ Consúltenos antes de presentar la solicitud si:
 - Ha trabajado a tiempo parcial más horas de las permitidas
 - Le preocupa no poder presentar la solicitud antes de finales de enero
 
-Revisamos sus funciones, su formación y su historial de residencia, y le indicamos qué posibilidades tiene su solicitud y qué debe preparar. También puede encargarnos el apoyo con la propia solicitud.
+Con nuestro Plan de investigación y orientación inicial, revisamos sus funciones, su formación y su historial de residencia, y le indicamos qué posibilidades tiene su solicitud y qué debe preparar. También puede contratar nuestros servicios para preparar la documentación de su solicitud.
 
 - **Revisión inicial gratuita de su situación**
 - **Plan de investigación y orientación inicial**: desde 5,000 yenes
 - **Solicitud de cambio a Ingeniero/especialista en humanidades/servicios internacionales**: 121,000 yenes
 
-Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
+Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. La tasa oficial que se paga a Inmigración (de 10,000 a 75,000 yenes, según el periodo de estancia que se conceda) se paga aparte. Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
 
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat (LINE o WhatsApp). Las consultas en japonés también pueden hacerse por videollamada.
 
 Lo importante es revisar sus funciones en cuanto reciba la oferta de trabajo y empezar a prepararse para presentar la solicitud antes de finales de enero.<br>
-HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte el detalle de nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias
 

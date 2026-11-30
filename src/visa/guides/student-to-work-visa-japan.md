@@ -29,17 +29,17 @@ This guide is for international students who have received a job offer. It cover
 <li><a href="#when">Starting in April? Apply between December and the end of January</a></li>
 <li><a href="#company">Three things to confirm with your future employer first</a></li>
 <li><a href="#check">Worried about approval? Points to check</a></li>
-<li><a href="#docs">You and your employer prepare the documents together</a></li>
+<li><a href="#docs">Preparing your application documents with your employer</a></li>
 <li><a href="#wait">If there is a gap between graduation and your start date</a></li>
 <li><a href="#after">Can you keep your part-time job after graduation?</a></li>
 <li><a href="#support">What can a Gyoseishoshi do for you?</a></li>
-<li><a href="#help">Not sure you will get approval? Contact us before you apply</a></li>
+<li><a href="#help">Worried about approval? Contact us before you apply</a></li>
 </ol>
 </nav>
 
 <h2 id="when">Starting in April? Apply between December and the end of January</h2>
 
-If you will start work in April, apply between December 1 and the end of January. Applications pile up from January to March, so if your documents are incomplete or you apply late, the review may not finish by your start date. The Immigration Services Agency also asks applicants to apply during this period.
+If you will start work in April, apply between December 1 and the end of January. Immigration receives a high volume of applications from January to March, so if your documents are incomplete or you apply late, the review may not finish by your start date. The Immigration Services Agency also asks applicants to apply during this period.
 
 This period is not a legal deadline. Applying within it also does not guarantee that you will receive approval by your start date. It is important to start preparing early.
 
@@ -47,7 +47,7 @@ If your current Student period of stay ends on or before January 31 and you will
 
 You apply at the Regional Immigration Services Bureau that covers the area where you live. If your regional bureau has issued its own guidance on when to apply, follow it.
 
-You can apply before graduation using a certificate of expected graduation or similar documents. If you apply at the counter, you may receive a notice that the review is complete before you graduate. As a rule, however, you will submit your graduation certificate and other documents after graduating and then receive your new residence card.
+You can apply before graduation using a certificate of expected graduation or similar documents. If you apply in person, you may receive a notice that the review is complete before you graduate. As a rule, however, you will submit your graduation certificate and other documents after graduating and then receive your new residence card. If immigration instructs you to visit the office on a specific date and time, follow those instructions.
 
 **What if approval does not come by your start date?**<br>
 You cannot start working for your new employer until you receive approval. Contact your employer and ask them to adjust your start date. Even if your application is denied, you may be able to apply again if you find out the reason and resolve the problem. However, whether you can stay in Japan after that depends on your current status of residence and period of stay.
@@ -62,11 +62,11 @@ The [status of residence](/visa/guides/japan-visa-types/) you change to depends 
 | Status of residence | Main types of work | Key points |
 |---|---|---|
 | Engineer/Specialist in Humanities/International Services | Office work, sales, interpreting and translation, engineering, etc. | The status most often used by international students who find jobs in Japan |
-| Designated Activities (No. 46) | A wide range of work that uses advanced Japanese (including customer service) | For people who graduated from a Japanese university or similar school and have advanced Japanese, such as the Japanese-Language Proficiency Test (JLPT) N1 |
+| Designated Activities (No. 46) | A wide range of work that uses advanced Japanese (including customer service) | For graduates of Japanese universities, graduate schools, certain vocational school programs and other eligible institutions who meet the Japanese-language requirements, such as the Japanese-Language Proficiency Test (JLPT) N1 |
 | Specified Skilled Worker (i) | Work in designated fields facing labor shortages, such as food service and nursing care | As a rule, you must pass a skills test for the field and a Japanese-language test |
 
 **2. Your job duties after you join**<br>
-Look at the "job duties" section of your employment contract or notice of working conditions. If it only shows a job title such as "general position" or "sales" and you cannot tell what you will actually do, ask your employer for specifics. Whether you get approval depends heavily on these job duties.
+Look at the "job duties" section of your employment contract or notice of working conditions. If it only shows a job title such as "general position" or "sales" and you cannot tell what you will actually do, ask your employer for specifics. Whether you get approval depends heavily on your actual job duties.
 
 **3. Which documents the company will prepare, and when you will receive them**<br>
 Your application needs documents prepared by the company. Ask when you can receive them so that you can apply by the end of January.
@@ -78,7 +78,7 @@ For Engineer/Specialist in Humanities/International Services, the status most of
 **The connection between what you studied and your job**<br>
 For university graduates, the connection between your major and your job is assessed relatively flexibly. For graduates of vocational schools (senmon gakko), the connection between what you studied and your job is assessed more strictly (except for some programs certified by the government).
 
-**Whether the work is specialized**<br>
+**Whether your job requires specialized knowledge or skills**<br>
 This status covers specialized work that uses what you studied, or work that uses knowledge of a foreign language or culture (such as interpreting and translation). Jobs that mainly involve simple tasks, such as factory line work or working the register and stocking shelves in a store, are not covered.
 
 **Your salary**<br>
@@ -87,10 +87,10 @@ You must receive a salary (remuneration) at least equal to what a Japanese natio
 **Your part-time work hours as a student**<br>
 With general permission to engage in activities outside your status of residence, you can work up to 28 hours per week in total across all your jobs (up to 8 hours per day during long vacation periods set by your school's rules, such as summer vacation). If you kept working beyond these limits, your application may be denied because of problems with your residence record.
 
-**Whether you will graduate**<br>
+**Whether you will graduate as scheduled**<br>
 If you apply based on the degree or diploma you expect to receive, and you do not graduate, you will not meet the education requirement and may not receive approval.
 
-**Cases that need checking**<br>
+**Examples of cases to check before applying**<br>
 For example, in the following cases the outcome depends on the actual job duties.
 
 | Education and job | What to check |
@@ -98,20 +98,20 @@ For example, in the following cases the outcome depends on the actual job duties
 | Business administration graduate starting a sales job | Whether the actual sales work counts as specialized work |
 | IT vocational school graduate becoming an engineer | Requirements such as the senmonshi title, and the connection between what you studied and the job |
 | Joining a hotel to serve international guests | The actual duties, such as interpreting or handling guests in foreign languages |
-| Joining a restaurant to serve customers or cook | Which status fits: Engineer/Specialist in Humanities/International Services, Designated Activities (No. 46), or Specified Skilled Worker |
+| Joining a restaurant to serve customers or cook | If customer service or cooking is the main work, whether you meet the requirements for Designated Activities (No. 46), Specified Skilled Worker or another appropriate status |
 
 Even at the same company, the status you can apply for and the outcome of the review depend on your education and the duties you will actually handle. If you are unsure about your own case, check before you apply.
 
-<h2 id="docs">You and your employer prepare the documents together</h2>
+<h2 id="docs">Preparing your application documents with your employer</h2>
 
 You, the student, are the applicant. The company prepares its own documents. You can also ask a Gyoseishoshi to prepare your documents and the company's documents together.
 
-- **Prepared by the company**: Documents that show your job duties and salary, such as the employment contract or notice of working conditions, and documents showing the size of the company (required documents vary by the company's size and type)
+- **Prepared by the company**: Documents that show your job duties and salary, such as the employment contract or notice of working conditions, and documents about the company (required documents vary by the company's size and type)
 - **Prepared by you**: Application form for change of status of residence, photo, passport, residence card, graduation certificate or certificate of expected graduation, etc.
 
-Since December 1, 2025, graduates and expected graduates of Japanese universities (including graduate schools and junior colleges) and some others can omit some documents when changing to Engineer/Specialist in Humanities/International Services. To do so, you attach an explanation form provided by the Immigration Services Agency to your application. This does not apply if you will work as a dispatched (temporary agency) worker. You may also be asked for additional documents during the review.
+Since December 1, 2025, people who have graduated or are expected to graduate from Japanese universities (including graduate schools and junior colleges) and some others can omit some documents when changing to Engineer/Specialist in Humanities/International Services. To do so, you attach an explanation form provided by the Immigration Services Agency to your application. This does not apply if you will be employed through a staffing agency. You may also be asked for additional documents during the review.
 
-Missing documents can significantly delay the review. Before applying, check the list of required documents published by the Immigration Services Agency.
+Missing documents can delay the review. Before applying, check the list of required documents published by the Immigration Services Agency.
 
 <h2 id="wait">If there is a gap between graduation and your start date</h2>
 
@@ -127,13 +127,13 @@ While you hold this status, you can work part-time up to 28 hours per week if yo
 
 <h2 id="after">Can you keep your part-time job after graduation?</h2>
 
-After you graduate, you can no longer work under the part-time permission (general permission) you received as a student, even if your residence card still shows time remaining on your period of stay. Even while your application for a change of status is pending, you cannot start work under the new status until it is approved.
+After you graduate, you can no longer work under the general permission to work outside your status of residence that you received as a student, even if your residence card still shows time remaining on your period of stay. Even while your application for a change of status is pending, you cannot start work under the new status until it is approved.
 
 Also, when you graduate and leave your school, you generally must notify the Immigration Services Agency within 14 days (notification regarding your affiliated organization). Check your graduation date, the end of your period of stay, and your start date early.
 
 <h2 id="support">What can a Gyoseishoshi do for you?</h2>
 
-You can apply for a change of status of residence yourself. However, it can be hard to judge on your own which status to apply for, whether your job duties meet the requirements, and which documents you need. A Gyoseishoshi is a nationally licensed professional who specializes in this kind of immigration procedure.
+You can apply for a change of status of residence yourself. However, it can be hard to judge on your own which status to apply for, whether your job duties meet the requirements, and which documents you need. A Gyoseishoshi (administrative scrivener) is a nationally licensed professional in Japan who can prepare documents for submission to government authorities, including immigration applications.
 
 Our office provides the following support:
 
@@ -141,11 +141,11 @@ Our office provides the following support:
 - Explaining which documents you need for your application
 - Checking the documents your future employer prepares
 - Preparing the application form and documents that explain your job duties
-- Handling requests for additional documents from immigration
+- Preparing documents when immigration requests additional materials
 
 We can also help if your future employer has not fully explained the immigration procedure.
 
-<h2 id="help">Not sure you will get approval? Contact us before you apply</h2>
+<h2 id="help">Worried about approval? Contact us before you apply</h2>
 
 Contact us before you apply if:
 
@@ -154,13 +154,13 @@ Contact us before you apply if:
 - You have worked part-time beyond the hours you were permitted
 - You are worried about applying by the end of January
 
-We review your job duties, education and residence record, and tell you how likely your application is to succeed and what you need to prepare. You can also ask us to support you with the application itself.
+Under our Initial Research &amp; Guidance Plan, we review your job duties, education and residence record, and tell you how likely your application is to succeed and what you need to prepare. You can also ask us to support you with the application itself.
 
 - **Initial review of your situation**: Free
 - **Initial Research &amp; Guidance Plan**: From ¥5,000
 - **Application for change to Engineer/Specialist in Humanities/International Services**: ¥121,000
 
-We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments and research start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. Neither the assessment nor our application support guarantees that a status of residence will be granted.
+We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The government fee paid to Immigration (¥10,000 to ¥75,000, depending on the period of stay granted) is separate. Neither the assessment nor our application support guarantees that a status of residence will be granted.
 
 Consultations in English and Spanish are handled in writing, by email or chat (LINE or WhatsApp). Consultations in Japanese are also available by video call.
 
