@@ -15,7 +15,7 @@ altUrls:
 <div class="guide-summary">
 
 If you will start work in April, apply to change your status of residence between December 1 and the end of January.<br>
-You cannot start working for your new employer until the change is approved.<br>
+You cannot start working for your new employer as an employee until the change is approved.<br>
 First, ask your future employer which status of residence you will apply for and what your job duties will be after you join.
 
 </div>
@@ -50,7 +50,7 @@ You apply at the Regional Immigration Services Bureau that covers the area where
 You can apply before graduation using a certificate of expected graduation or similar documents. If you apply in person, you may receive a notice that the review is complete before you graduate. As a rule, however, you will submit your graduation certificate and other documents after graduating and then receive your new residence card. If immigration instructs you to visit the office on a specific date and time, follow those instructions.
 
 **What if approval does not come by your start date?**<br>
-You cannot start working for your new employer until you receive approval. Contact your employer and ask them to adjust your start date. Even if your application is denied, you may be able to apply again if you find out the reason and resolve the problem. However, whether you can stay in Japan after that depends on your current status of residence and period of stay.
+You cannot start working for your new employer as an employee until you receive approval. Contact your employer and ask them to adjust your start date. Even if your application is denied, you may be able to apply again if you find out the reason and resolve the problem. However, whether you can stay in Japan after that depends on your current status of residence and period of stay.
 
 <h2 id="company">Three things to confirm with your future employer first</h2>
 
@@ -61,12 +61,12 @@ The [status of residence](/visa/guides/japan-visa-types/) you change to depends 
 
 | Status of residence | Main types of work | Key points |
 |---|---|---|
-| Engineer/Specialist in Humanities/International Services | Office work, sales, interpreting and translation, engineering, etc. | The status most often used by international students who find jobs in Japan |
+| Engineer/Specialist in Humanities/International Services | Specialized office work, sales, interpreting and translation, engineering, etc. | The status most often used by international students who find jobs in Japan |
 | Designated Activities (No. 46) | A wide range of work that uses advanced Japanese (including customer service) | For graduates of Japanese universities, graduate schools, certain vocational school programs and other eligible institutions who meet the Japanese-language requirements, such as the Japanese-Language Proficiency Test (JLPT) N1 |
 | Specified Skilled Worker (i) | Work in designated fields facing labor shortages, such as food service and nursing care | As a rule, you must pass a skills test for the field and a Japanese-language test |
 
 **2. Your job duties after you join**<br>
-Look at the "job duties" section of your employment contract or notice of working conditions. If it only shows a job title such as "general position" or "sales" and you cannot tell what you will actually do, ask your employer for specifics. Whether you get approval depends heavily on your actual job duties.
+Look at the "job duties" section of your employment contract or notice of working conditions. If it only shows a job title such as "general-track position" or "sales" and you cannot tell what you will actually do, ask your employer for specifics. Whether you get approval depends heavily on your actual job duties.
 
 **3. Which documents the company will prepare, and when you will receive them**<br>
 Your application needs documents prepared by the company. Ask when you can receive them so that you can apply by the end of January.
@@ -76,10 +76,10 @@ Your application needs documents prepared by the company. Ask when you can recei
 For Engineer/Specialist in Humanities/International Services, the status most often used by international students who find jobs in Japan, the main review points are below. If you are not sure whether you meet the requirements, check them before you apply.
 
 **The connection between what you studied and your job**<br>
-For university graduates, the connection between your major and your job is assessed relatively flexibly. For graduates of vocational schools (senmon gakko), the connection between what you studied and your job is assessed more strictly (except for some programs certified by the government).
+For university graduates, the connection between your major and your job is assessed relatively flexibly. Graduates of vocational schools (senmon gakko) generally need to hold the senmonshi or kodo senmonshi title, and the connection between what you studied and your job is assessed more strictly (it is assessed more flexibly for some programs certified by the government).
 
 **Whether your job requires specialized knowledge or skills**<br>
-This status covers specialized work that uses what you studied, or work that uses knowledge of a foreign language or culture (such as interpreting and translation). Jobs that mainly involve simple tasks, such as factory line work or working the register and stocking shelves in a store, are not covered.
+This status covers work that requires specialized knowledge or skills, or work that requires a way of thinking or sensitivity rooted in a foreign culture (such as interpreting and translation). Jobs that mainly involve simple tasks, such as factory line work or working the register and stocking shelves in a store, are not covered.
 
 **Your salary**<br>
 You must receive a salary (remuneration) at least equal to what a Japanese national would receive for the same work.
@@ -154,13 +154,13 @@ Contact us before you apply if:
 - You have worked part-time beyond the hours you were permitted
 - You are worried about applying by the end of January
 
-Under our Initial Research &amp; Guidance Plan, we review your job duties, education and residence record, and tell you how likely your application is to succeed and what you need to prepare. You can also ask us to support you with the application itself.
+Under our Initial Research &amp; Guidance Plan, we review your job duties, education and residence record, and tell you whether your case appears to meet the requirements and what you need to prepare. You can also ask us to support you with the application itself.
 
 - **Initial review of your situation**: Free
 - **Initial Research &amp; Guidance Plan**: From ¥5,000
 - **Application for change to Engineer/Specialist in Humanities/International Services**: ¥121,000
 
-We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The government fee paid to Immigration (¥10,000 to ¥75,000, depending on the period of stay granted) is separate. Neither the assessment nor our application support guarantees that a status of residence will be granted.
+We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The government fee paid to Immigration is separate. The amount depends on the period of stay granted and how you apply (¥10,000 to ¥75,000 for in-person applications; slightly less for online applications). Neither the assessment nor our application support guarantees that a status of residence will be granted.
 
 Consultations in English and Spanish are handled in writing, by email or chat (LINE or WhatsApp). Consultations in Japanese are also available by video call.
 

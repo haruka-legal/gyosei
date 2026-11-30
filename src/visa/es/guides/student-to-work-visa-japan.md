@@ -15,7 +15,7 @@ altUrls:
 <div class="guide-summary">
 
 Si va a empezar a trabajar en abril, solicite el cambio de estatus de residencia entre el 1 de diciembre y finales de enero.<br>
-No puede empezar a trabajar en la empresa hasta que se apruebe el cambio.<br>
+No puede empezar a trabajar como empleado en la empresa hasta que se apruebe el cambio.<br>
 Lo primero es preguntar a la empresa con qué estatus de residencia va a presentar la solicitud y qué funciones tendrá al incorporarse.
 
 </div>
@@ -50,7 +50,7 @@ La solicitud se presenta en la Oficina Regional de Servicios de Inmigración que
 Puede presentar la solicitud antes de graduarse con un certificado de graduación prevista u otros documentos. Si la presenta en ventanilla, es posible que reciba antes de graduarse un aviso de que la revisión ha terminado. Sin embargo, por regla general, después de graduarse deberá presentar el certificado de graduación y otros documentos para recibir su nueva tarjeta de residencia. Si inmigración le indica una fecha y hora concretas para acudir a la oficina, siga esas instrucciones.
 
 **¿Y si la aprobación no llega antes de su fecha de incorporación?**<br>
-No puede empezar a trabajar en la empresa hasta recibir la aprobación. Comuníquese con la empresa y pídale que ajuste su fecha de inicio. Aunque su solicitud sea denegada, es posible que pueda volver a solicitarla si averigua el motivo y resuelve el problema. Sin embargo, que pueda seguir en Japón después depende de su estatus de residencia actual y de su periodo de estancia.
+No puede empezar a trabajar como empleado en la empresa hasta recibir la aprobación. Comuníquese con la empresa y pídale que ajuste su fecha de inicio. Aunque su solicitud sea denegada, es posible que pueda volver a solicitarla si averigua el motivo y resuelve el problema. Sin embargo, que pueda seguir en Japón después depende de su estatus de residencia actual y de su periodo de estancia.
 
 <h2 id="company">Tres cosas que debe confirmar primero con la empresa</h2>
 
@@ -61,7 +61,7 @@ El [estatus de residencia](/visa/es/guides/japan-visa-types/) al que cambia depe
 
 | Estatus de residencia | Trabajos principales | Puntos clave |
 |---|---|---|
-| Ingeniero/especialista en humanidades/servicios internacionales | Trabajo de oficina, ventas, interpretación y traducción, ingeniería, etc. | Es el estatus que más usan los estudiantes internacionales al conseguir trabajo en Japón |
+| Ingeniero/especialista en humanidades/servicios internacionales | Trabajo administrativo especializado, ventas, interpretación y traducción, ingeniería, etc. | Es el estatus que más usan los estudiantes internacionales al conseguir trabajo en Japón |
 | Actividades Designadas (n.º 46) | Una amplia variedad de trabajos que aprovechan un nivel alto de japonés (incluida la atención al cliente) | Para quienes hayan completado sus estudios en universidades japonesas, programas de posgrado, determinados programas de formación profesional u otras instituciones que cumplan los requisitos, y acrediten el nivel de japonés exigido, como el N1 del Examen de Aptitud en Idioma Japonés (JLPT) |
 | Trabajador con Habilidades Específicas (i) | Trabajos en sectores designados con escasez de mano de obra, como restauración y servicios de cuidados | En principio, debe aprobar un examen de habilidades del sector y un examen de japonés |
 
@@ -76,10 +76,10 @@ Su solicitud necesita documentos que prepara la empresa. Pregunte cuándo se los
 En el caso de Ingeniero/especialista en humanidades/servicios internacionales, el estatus que más usan los estudiantes internacionales al conseguir trabajo en Japón, se examinan principalmente los siguientes puntos. Si no está seguro de cumplir los requisitos, revíselos antes de presentar la solicitud.
 
 **La relación entre lo que estudió y su trabajo**<br>
-Para los graduados universitarios, la relación entre su carrera y su trabajo se evalúa de forma relativamente flexible. Para los graduados de escuelas de formación profesional (senmon gakko), la relación entre lo que estudiaron y su trabajo se evalúa de forma más estricta (salvo algunos programas certificados por el Gobierno).
+Para los graduados universitarios, la relación entre su carrera y su trabajo se evalúa de forma relativamente flexible. Los graduados de escuelas de formación profesional (senmon gakko), por regla general, deben tener el título de senmonshi o kodo senmonshi, y la relación entre lo que estudiaron y su trabajo se evalúa de forma más estricta (en algunos programas certificados por el Gobierno se evalúa de forma más flexible).
 
 **Si el trabajo requiere conocimientos o competencias especializadas**<br>
-Este estatus cubre trabajos especializados en los que se aplica lo que estudió, o trabajos que aprovechan el conocimiento de un idioma o una cultura extranjera (como la interpretación y la traducción). No cubre trabajos que consisten principalmente en tareas sencillas, como el trabajo en una línea de producción o la caja y la reposición en una tienda.
+Este estatus cubre trabajos que requieren conocimientos o competencias especializadas, o trabajos que requieren una forma de pensar o una sensibilidad propias de una cultura extranjera (como la interpretación y la traducción). No cubre trabajos que consisten principalmente en tareas sencillas, como el trabajo en una línea de producción o la caja y la reposición en una tienda.
 
 **Su salario**<br>
 Debe recibir un salario (remuneración) igual o superior al que recibiría una persona japonesa por el mismo trabajo.
@@ -95,7 +95,7 @@ Por ejemplo, en los siguientes casos el resultado depende de las funciones concr
 
 | Formación y trabajo | Qué revisar |
 |---|---|
-| Graduado en Administración de Empresas que empieza en ventas | Si el trabajo de ventas real se considera trabajo especializado |
+| Graduado en Administración de Empresas que empieza en ventas | Si las funciones concretas del puesto de ventas se consideran trabajo especializado |
 | Graduado de una escuela profesional de informática que va a ser ingeniero | Requisitos como el título de senmonshi y la relación entre lo que estudió y el trabajo |
 | Incorporación a un hotel para atender a huéspedes extranjeros | Las funciones reales, como la interpretación o la atención en idiomas extranjeros |
 | Incorporación a un restaurante para atender a clientes o cocinar | Si la atención al cliente o la cocina son el trabajo principal, si cumple los requisitos de Actividades Designadas (n.º 46), Trabajador con Habilidades Específicas u otro estatus de residencia adecuado |
@@ -154,13 +154,13 @@ Consúltenos antes de presentar la solicitud si:
 - Ha trabajado a tiempo parcial más horas de las permitidas
 - Le preocupa no poder presentar la solicitud antes de finales de enero
 
-Con nuestro Plan de investigación y orientación inicial, revisamos sus funciones, su formación y su historial de residencia, y le indicamos qué posibilidades tiene su solicitud y qué debe preparar. También puede contratar nuestros servicios para preparar la documentación de su solicitud.
+Con nuestro Plan de investigación y orientación inicial, revisamos sus funciones, su formación y su historial de residencia, y le indicamos si su caso parece cumplir los requisitos y qué debe preparar. También puede contratar nuestros servicios para preparar la documentación de su solicitud.
 
 - **Revisión inicial gratuita de su situación**
 - **Plan de investigación y orientación inicial**: desde 5,000 yenes
 - **Solicitud de cambio a Ingeniero/especialista en humanidades/servicios internacionales**: 121,000 yenes
 
-Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. La tasa oficial que se paga a Inmigración (de 10,000 a 75,000 yenes, según el periodo de estancia que se conceda) se paga aparte. Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
+Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. La tasa oficial que se paga a Inmigración se paga aparte. El importe depende del periodo de estancia que se conceda y de la forma de presentar la solicitud (de 10,000 a 75,000 yenes en ventanilla; algo menos en línea). Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
 
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat (LINE o WhatsApp). Las consultas en japonés también pueden hacerse por videollamada.
 
