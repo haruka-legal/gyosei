@@ -4,6 +4,7 @@ lang: es
 title: "Cómo buscar trabajo en Japón si ya reside en el país: 5 pasos y servicios gratuitos de empleo"
 description: "Guía paso a paso para extranjeros que viven en Japón y buscan trabajo: qué permite su estatus de residencia, cómo preparar su currículum y su japonés, los servicios públicos gratuitos de empleo, cómo comprobar una agencia de colocación y los trámites migratorios tras recibir una oferta."
 date: 2026-11-26
+updated: 2026-11-30
 tags: ["job-search", "status-of-residence", "work"]
 excerptText: "Cinco pasos para buscar trabajo en Japón: qué permite su estatus de residencia, los servicios públicos gratuitos de empleo y los trámites migratorios tras recibir una oferta."
 altUrls:
@@ -31,7 +32,7 @@ Por eso, en este artículo explicamos los pasos para buscar trabajo por su cuent
 <li><a href="#public">Paso 3: Acuda a los servicios públicos gratuitos de empleo</a></li>
 <li><a href="#agency">Paso 4: Si usa una agencia de colocación, compruebe su licencia</a></li>
 <li><a href="#offer">Paso 5: Tras recibir una oferta, revise su estatus de residencia</a></li>
-<li><a href="#help">Consúltenos: "¿Qué estatus de residencia podría obtener?"</a></li>
+<li><a href="#help">¿Tiene una oferta de trabajo? Consúltenos sobre su estatus de residencia</a></li>
 </ol>
 </nav>
 
@@ -95,16 +96,26 @@ Los estudiantes internacionales que no hayan encontrado trabajo al graduarse pue
 
 Si vive fuera de Japón y todavía no tiene un estatus de residencia japonés, el proceso es distinto. Consulte [Cómo trabajar en Japón siendo extranjero](/visa/es/guides/work-in-japan-from-abroad/).
 
-<h2 id="help">Consúltenos: "¿Qué estatus de residencia podría obtener?"</h2>
+<h2 id="help">¿Tiene una oferta de trabajo? Consúltenos sobre su estatus de residencia</h2>
 
-Saber qué estatus podría obtener antes de empezar a buscar trabajo le facilita elegir dónde postularse.
+Cuando consigue trabajo, el siguiente paso es su estatus de residencia. Que pueda trabajar con su estatus actual o tenga que cambiarlo depende de las funciones del puesto y de su estatus actual.
+
+Consúltenos si:
+
+- Ha recibido una oferta de trabajo, pero no sabe si puede trabajar con su estatus de residencia actual
+- Va a cambiar de trabajo y quiere saber si necesita un cambio de estatus o presentar una notificación
+- Es estudiante internacional y se prepara para [cambiar su estatus de residencia](/visa/es/guides/student-to-work-visa-japan/) para trabajar después de graduarse
+
+Revisamos las funciones del puesto y su estatus actual, y le ayudamos con los trámites necesarios y los documentos de solicitud.
 
 - **Revisión inicial gratuita de su situación**
 - **Plan de investigación y orientación inicial**: desde 5,000 yenes
 
 Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. La evaluación no garantiza la obtención del estatus de residencia.
 
-Lo importante es saber qué trabajos le permite su estatus antes de empezar a buscar.<br>
+Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
+
+Lo importante es comprobar su estatus de residencia en cuanto reciba la oferta de trabajo, antes de empezar el nuevo empleo.<br>
 HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias

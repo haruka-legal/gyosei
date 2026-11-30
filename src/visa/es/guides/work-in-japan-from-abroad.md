@@ -4,6 +4,7 @@ lang: es
 title: "Cómo trabajar en Japón siendo extranjero: guía paso a paso para quienes viven fuera de Japón"
 description: "El proceso general para quienes viven fuera de Japón y quieren trabajar en una empresa japonesa: conseguir empleo, el Certificado de Elegibilidad, la visa y la autorización de entrada. También explicamos por qué no se puede trabajar tras entrar como turista, los principales estatus de residencia y las señales de alerta con los intermediarios."
 date: 2026-11-26
+updated: 2026-11-30
 tags: ["work", "certificate-of-eligibility", "visa"]
 excerptText: "Cómo pasar de vivir en el extranjero a trabajar en Japón: el Certificado de Elegibilidad, la visa y la autorización de entrada, los principales estatus y las señales de alerta con los intermediarios."
 altUrls:
@@ -31,7 +32,7 @@ En este artículo explicamos el proceso general y los puntos importantes si vive
 <li><a href="#status">¿Qué estatus de residencia podría corresponderle?</a></li>
 <li><a href="#search">¿Cómo buscar trabajo?</a></li>
 <li><a href="#agents">Tenga cuidado con los intermediarios que ofrecen trabajo en Japón</a></li>
-<li><a href="#help">Consúltenos: "¿Qué estatus de residencia podría obtener?"</a></li>
+<li><a href="#help">¿Ha recibido una oferta de trabajo de una empresa japonesa? Consúltenos</a></li>
 </ol>
 </nav>
 
@@ -94,9 +95,17 @@ Si usa un intermediario, compruebe que tenga las licencias o autorizaciones nece
 
 En el programa de Empleo para el Desarrollo de Habilidades (ESD), que comenzará en abril de 2027, el total de los costos que paga un trabajador de la modalidad supervisada durante el proceso de envío tendrá un límite de dos meses de la remuneración mensual del primer año por la jornada ordinaria (sin horas extra) indicada en su plan ESD. Por ejemplo, si la remuneración mensual es de 200,000 yenes, el límite será de 400,000 yenes. Los pagos a centros educativos e intermediarios que actúan, en la práctica, junto con el organismo de envío también cuentan dentro de este límite. No se puede cobrar al trabajador ninguna cantidad que supere el límite. Este no es un límite para todos los gastos de venir a Japón.
 
-<h2 id="help">Consúltenos: "¿Qué estatus de residencia podría obtener?"</h2>
+<h2 id="help">¿Ha recibido una oferta de trabajo de una empresa japonesa? Consúltenos</h2>
 
-Su elegibilidad para trabajar en Japón depende de factores como su formación, experiencia laboral, nivel de japonés y el trabajo que busca. Conocer sus posibilidades antes de pagarle a un intermediario le ayuda a evitar gastos y trámites innecesarios.
+Cuando una empresa japonesa le contrata desde el extranjero, por lo general es la empresa (u otra entidad similar) la que solicita en Japón el Certificado de Elegibilidad. Sin embargo, las empresas que contratan a una persona extranjera por primera vez pueden no conocer bien el trámite.
+
+Consúltenos si:
+
+- Ha recibido una oferta de trabajo de una empresa japonesa, pero la empresa no le ha explicado el trámite migratorio
+- No está seguro de que su formación y su experiencia laboral cumplan los requisitos del estatus de residencia para ese trabajo
+- Quiere traer a su familia a Japón con usted
+
+Revisamos las funciones del puesto, su formación y su experiencia laboral, y le ayudamos a preparar los documentos de solicitud.
 
 - **Revisión inicial gratuita de su situación**
 - **Plan de investigación y orientación inicial**: desde 5,000 yenes
@@ -105,7 +114,7 @@ Realizamos una revisión inicial gratuita de su situación y le indicamos si pod
 
 Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
 
-Lo importante es comprobar, antes de pagarle a cualquier intermediario, si el trabajo que busca cumple los requisitos de un estatus de residencia.<br>
+Lo importante es comprobar los requisitos antes de pagarle a cualquier intermediario y empezar el trámite migratorio con tiempo en cuanto reciba la oferta de trabajo.<br>
 HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias

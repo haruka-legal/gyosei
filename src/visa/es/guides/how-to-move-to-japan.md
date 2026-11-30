@@ -4,7 +4,7 @@ lang: es
 title: "Cómo mudarse a Japón: 5 vías de visa para trabajar, estudiar, vivir en familia y más"
 description: "Para vivir en Japón a largo plazo, necesita un estatus de residencia acorde con lo que hará aquí. Guía para principiantes sobre las 5 vías principales: trabajo, estudios, familia, negocio y opciones temporales como el Working Holiday."
 date: 2026-10-29
-updated: 2026-11-26
+updated: 2026-11-30
 tags: ["moving-to-japan", "status-of-residence", "work-visa", "student-visa", "spouse-visa", "business-manager-visa", "permanent-residency"]
 excerptText: "Para vivir en Japón a largo plazo, necesita un estatus de residencia acorde con lo que hará aquí. Una estancia turística no sirve. Esta guía explica las 5 vías principales para mudarse a Japón, para que encuentre la que se ajusta a su situación."
 faq:
@@ -49,7 +49,7 @@ Para vivir en Japón a largo plazo, necesita un **estatus de residencia** acorde
 <li><a href="#short-term">Vía 5: Working Holiday y estancias de nómada digital</a></li>
 <li><a href="#stay-longer">Cómo seguir viviendo en Japón: renovación y residencia permanente</a></li>
 <li><a href="#steps">Cómo venir a Japón para trabajar: los pasos habituales</a></li>
-<li><a href="#choose">¿No sabe qué vía le conviene?</a></li>
+<li><a href="#choose">¿Tiene una oferta de trabajo, familia en Japón o planes de abrir un negocio?</a></li>
 </ol>
 </nav>
 
@@ -118,9 +118,28 @@ El trámite varía según el estatus de residencia. Estos son los pasos habitual
 
 La Agencia de Servicios de Inmigración indica un plazo estándar de 1 a 3 meses para el Certificado de Elegibilidad, pero según el caso puede tardar más.
 
-<h2 id="choose">¿No sabe qué vía le conviene?</h2>
+<h2 id="choose">¿Tiene una oferta de trabajo, familia en Japón o planes de abrir un negocio?</h2>
 
-Aunque quiera vivir en Japón, los tipos y condiciones de los estatus de residencia son complejos, y puede ser difícil saber qué vía tiene a su alcance. Lo más importante es elegir desde el principio el estatus de residencia que se ajusta a su situación. HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a elegir su estatus de residencia y a preparar sus documentos para vivir en Japón, todo por correo electrónico o chat. Para conocer nuestros honorarios, consulte [Nuestros Honorarios](https://haruka-legal.com/visa/es/#fees).
+Su estatus de residencia en Japón depende de lo que vaya a hacer aquí. Cuando su trabajo, su situación familiar o sus planes de negocio están definidos, queda mucho más claro qué estatus puede solicitar y qué debe preparar.
+
+Consúltenos si:
+
+- Ha recibido una oferta de trabajo de una empresa japonesa
+- Está casado con una persona japonesa o con un residente permanente, o quiere vivir con un familiar que trabaja en Japón
+- Quiere crear y dirigir una empresa en Japón
+- Ya vive en Japón y está pensando en cambiar su estatus de residencia o solicitar la residencia permanente
+
+Revisamos su situación y le ayudamos desde la elección del estatus de residencia hasta la preparación de los documentos de solicitud.
+
+- **Revisión inicial gratuita de su situación**
+- **Plan de investigación y orientación inicial**: desde 5,000 yenes
+
+Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. La evaluación no garantiza la obtención del estatus de residencia.
+
+Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
+
+Lo importante es decidir primero qué va a hacer en Japón y, después, elegir el estatus de residencia que corresponde.<br>
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias
 

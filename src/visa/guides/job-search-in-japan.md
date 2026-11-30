@@ -4,6 +4,7 @@ lang: en
 title: "How to Find a Job in Japan as a Foreign Resident: 5 Steps and Free Employment Services"
 description: "A step-by-step guide for foreign residents looking for work in Japan: checking what your status of residence allows, preparing your résumé and improving your Japanese, using free public employment services, checking recruitment agencies, and the immigration procedures after a job offer."
 date: 2026-11-26
+updated: 2026-11-30
 tags: ["job-search", "status-of-residence", "work"]
 excerptText: "Five steps for finding a job in Japan, from checking what your status of residence allows to free public employment services and the immigration procedures after a job offer."
 altUrls:
@@ -31,7 +32,7 @@ Instead, this article explains the steps for finding a job on your own. After yo
 <li><a href="#public">Step 3: Use the free public employment services</a></li>
 <li><a href="#agency">Step 4: If you use a recruitment agency, check its license</a></li>
 <li><a href="#offer">Step 5: After a job offer, check your status of residence</a></li>
-<li><a href="#help">Ask us: "Which status of residence could I get?"</a></li>
+<li><a href="#help">Got a job offer? Contact us about your status of residence</a></li>
 </ol>
 </nav>
 
@@ -95,16 +96,26 @@ International students who have not found a job by graduation may be able to cha
 
 If you live outside Japan and do not yet have a Japanese status of residence, the process is different. Please see [How to Work in Japan as a Foreigner](/visa/guides/work-in-japan-from-abroad/).
 
-<h2 id="help">Ask us: "Which status of residence could I get?"</h2>
+<h2 id="help">Got a job offer? Contact us about your status of residence</h2>
 
-Knowing which status you may be able to get before you start your job search makes it easier to choose where to apply.
+Once you have a job, the next step is your status of residence. Whether you can work under your current status or need to change it depends on the job duties and your current status.
+
+Contact us if:
+
+- You have received a job offer but are not sure whether you can work under your current status of residence
+- You are changing jobs and want to know whether you need a change of status or must file a notification
+- You are an international student preparing to [change your status of residence](/visa/guides/student-to-work-visa-japan/) to work after graduation
+
+We review the job duties and your current status, and help with the necessary procedures and application documents.
 
 - **Initial review of your situation**: Free
 - **Initial Research &amp; Guidance Plan**: From ¥5,000
 
 We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments and research start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The assessment does not guarantee that a status of residence will be granted.
 
-The key is to know what work your status allows before you start looking.<br>
+Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
+
+The key is to check your status of residence as soon as you receive a job offer, before you start the new job.<br>
 HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
 
 ### References

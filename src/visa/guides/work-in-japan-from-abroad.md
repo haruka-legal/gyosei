@@ -4,6 +4,7 @@ lang: en
 title: "How to Work in Japan as a Foreigner: A Step-by-Step Guide for Overseas Applicants"
 description: "The general process for people living outside Japan who want to work for a Japanese company: finding a job, the Certificate of Eligibility, the visa and landing permission. Also covers why you cannot work after coming as a tourist, the main statuses of residence, and how to spot problematic agents."
 date: 2026-11-26
+updated: 2026-11-30
 tags: ["work", "certificate-of-eligibility", "visa"]
 excerptText: "How to move from abroad to a job in Japan: the Certificate of Eligibility, visa and landing permission, the main statuses of residence, and warning signs with agents."
 altUrls:
@@ -31,7 +32,7 @@ This article explains the general process and important things to consider when 
 <li><a href="#status">Which status of residence might fit you?</a></li>
 <li><a href="#search">How can you find a job?</a></li>
 <li><a href="#agents">Be careful with agents who offer jobs in Japan</a></li>
-<li><a href="#help">Ask us: "Which status of residence could I get?"</a></li>
+<li><a href="#help">Received a job offer from a Japanese company? Contact us</a></li>
 </ol>
 </nav>
 
@@ -94,9 +95,17 @@ If you use an agent, check that it has the necessary licenses or approvals. For 
 
 Under the Employment for Skill Development (ESD) program starting in April 2027, the total fees a worker in the supervised type of the program pays during the sending process will be capped at two months of the first-year monthly remuneration for regular working hours (excluding overtime pay) stated in their ESD plan. For example, if the monthly remuneration is ¥200,000, the cap is ¥400,000. Fees paid to educational institutions and intermediaries that effectively work as one with the sending organization also count toward this cap. Any amount above the cap cannot be charged to the worker. This is not a cap on all costs of coming to Japan.
 
-<h2 id="help">Ask us: "Which status of residence could I get?"</h2>
+<h2 id="help">Received a job offer from a Japanese company? Contact us</h2>
 
-Your eligibility to work in Japan depends on factors such as your education, work history, Japanese level and the job you want. Knowing your chances before you pay an agent can help you avoid unnecessary costs and procedures.
+When you are hired by a Japanese company from abroad, the Certificate of Eligibility is generally applied for in Japan by your future employer or a similar party. However, companies hiring a foreign national for the first time may not be familiar with the procedure.
+
+Contact us if:
+
+- You have received a job offer from a Japanese company, but the company has not explained the immigration procedure
+- You are not sure whether your education and work history qualify you for a status of residence for the job
+- You want to bring your family to Japan with you
+
+We review the job duties and your education and work history, and help prepare the application documents.
 
 - **Initial review of your situation**: Free
 - **Initial Research &amp; Guidance Plan**: From ¥5,000
@@ -105,7 +114,7 @@ We offer a free initial review of your situation and tell you whether we can hel
 
 Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
 
-The key is to check whether the job you want meets the requirements for a status of residence before you pay any agent.<br>
+The key is to check the requirements before you pay any agent, and to start the immigration procedure early once you receive a job offer.<br>
 HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
 
 ### References

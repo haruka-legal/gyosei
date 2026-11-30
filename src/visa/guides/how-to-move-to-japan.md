@@ -4,7 +4,7 @@ lang: en
 title: "How to Move to Japan: 5 Visa Pathways for Work, Study, Family and More"
 description: "To live in Japan long-term, you need a status of residence that matches what you will do here. A beginner's guide to the 5 main ways to move to Japan — work, study, family, business, and short-term options like the working holiday."
 date: 2026-10-29
-updated: 2026-11-26
+updated: 2026-11-30
 tags: ["moving-to-japan", "status-of-residence", "work-visa", "student-visa", "spouse-visa", "business-manager-visa", "permanent-residency"]
 excerptText: "To live in Japan long-term, you need a status of residence that fits what you will do here. Tourist status does not allow you to settle in Japan long-term. This guide explains the 5 main ways to move to Japan, so you can find the one that fits your situation."
 faq:
@@ -49,7 +49,7 @@ To live in Japan long-term, you need a **status of residence** that matches what
 <li><a href="#short-term">Way 5: Working holidays and digital nomad stays</a></li>
 <li><a href="#stay-longer">Staying in Japan Long-Term: Extensions and Permanent Residence</a></li>
 <li><a href="#steps">How to come to Japan for a job: the usual steps</a></li>
-<li><a href="#choose">Not sure which option fits you?</a></li>
+<li><a href="#choose">Have a job offer, family in Japan, or plans to start a business?</a></li>
 </ol>
 </nav>
 
@@ -118,9 +118,28 @@ The application process differs by status of residence. Here are the usual steps
 
 The Immigration Services Agency gives a standard processing period of 1 to 3 months for a Certificate of Eligibility, but it can take longer depending on the case.
 
-<h2 id="choose">Not sure which option fits you?</h2>
+<h2 id="choose">Have a job offer, family in Japan, or plans to start a business?</h2>
 
-Japan's residence status categories and eligibility requirements can be complicated, and it can be hard to tell which option is open to you. What matters most is choosing the status of residence that fits your situation from the start. HARUKA Gyoseishoshi Office reviews each person's situation and helps you choose a status of residence and prepare your documents for life in Japan — all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+Your status of residence in Japan depends on what you will do here. Once your job, family situation or business plans are settled, it becomes much clearer which status you can apply for and what you need to prepare.
+
+Contact us if:
+
+- You have received a job offer from a Japanese company
+- You are married to a Japanese national or permanent resident, or want to live with a family member who works in Japan
+- You want to set up and run a company in Japan
+- You already live in Japan and are considering changing your status of residence or applying for permanent residency
+
+We review your situation and help you from choosing a status of residence to preparing your application documents.
+
+- **Initial review of your situation**: Free
+- **Initial Research &amp; Guidance Plan**: From ¥5,000
+
+We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments and research start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The assessment does not guarantee that a status of residence will be granted.
+
+Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
+
+The key is to decide what you will do in Japan first, and then choose the status of residence that fits it.<br>
+HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
 
 ### References
 
