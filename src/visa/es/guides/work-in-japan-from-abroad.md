@@ -37,19 +37,19 @@ En este artículo explicamos el proceso general y los puntos importantes si vive
 
 <h2 id="tourist">Venir a Japón como turista, en principio, no le permite trabajar</h2>
 
-Las personas que llegan a Japón con el estatus de visitante temporal, por ejemplo como turistas, en principio no pueden realizar trabajo remunerado. Durante una estancia corta es posible que pueda asistir a entrevistas de trabajo, pero eso es distinto de trabajar. Además, el cambio de visitante temporal a un estatus de residencia que autorice el trabajo no se aprueba salvo que existan circunstancias especiales e inevitables.
+Las personas que llegan a Japón con el estatus de visitante temporal, por ejemplo como turistas, en principio no pueden realizar trabajo remunerado. Durante una estancia corta es posible que pueda asistir a entrevistas de trabajo, pero eso es distinto de trabajar. Además, el cambio de visitante temporal a otro estatus de residencia no se aprueba salvo que existan circunstancias especiales e inevitables. Encontrar empleo en Japón no significa, por sí solo, que pueda cambiar a un estatus de residencia que permita trabajar.
 
-Aunque sea de un país o región cuyos ciudadanos no necesitan visado para visitar Japón, la exención de visado solo cubre las estancias cortas. Para trabajar en Japón a largo plazo, necesita un estatus de residencia que permita trabajar.
+Aunque sea de un país o región cuyos ciudadanos no necesitan visa para visitar Japón, la exención de visa solo cubre las estancias cortas. Para trabajar en Japón a largo plazo, necesita un estatus de residencia que permita trabajar.
 
 Si quiere trabajar en Japón, por lo general debe conseguir empleo y realizar los trámites mientras aún está fuera de Japón.
 
 <h2 id="process">El proceso para trabajar en Japón desde el extranjero</h2>
 
-1. **Consiga un empleo en Japón**<br>Algunas empresas hacen las entrevistas en línea.
-2. **Solicite en Japón el Certificado de Elegibilidad**<br>El Certificado de Elegibilidad (COE) confirma de antemano que las actividades que piensa realizar en Japón cumplen parte de las condiciones para entrar al país. Cuando el solicitante vive en el extranjero, normalmente un empleado de la empresa contratante u otro representante autorizado presenta la solicitud ante la Agencia de Servicios de Inmigración en Japón.
+1. **Consiga un empleo en Japón**<br>Confirme las funciones del puesto, el salario y las demás condiciones mediante un contrato de trabajo u otro acuerdo equivalente. Algunas empresas hacen las entrevistas en línea.
+2. **Solicite en Japón el Certificado de Elegibilidad**<br>El Certificado de Elegibilidad (COE) confirma de antemano que las actividades que piensa realizar en Japón cumplen parte de las condiciones para entrar al país. Cuando el solicitante vive en el extranjero, normalmente un empleado de la empresa contratante u otro representante autorizado presenta la solicitud ante la Agencia de Servicios de Inmigración en Japón. El COE lo expide la Agencia de Servicios de Inmigración, no la empresa contratante.
 3. **Reciba el Certificado de Elegibilidad**<br>También se puede emitir por correo electrónico. En ese caso, la empresa puede reenviárselo y no tendrá que esperar el envío postal al extranjero. En principio, el COE es válido por tres meses desde la fecha de emisión. Tramite su visa a tiempo para poder entrar a Japón dentro de ese plazo.
 4. **Solicite la visa, en principio, en la embajada o consulado de Japón que corresponda a su lugar de residencia**<br>En algunos países se debe tramitar a través de un centro de solicitud de visas designado.
-5. **Llegue a Japón, reciba la autorización de entrada (permiso de desembarque) en el control migratorio y empiece a trabajar**<br>Solo puede realizar los trabajos permitidos por el estatus de residencia que se le otorgue.
+5. **Llegue a Japón, reciba la autorización de entrada (上陸許可) en el control migratorio y empiece a trabajar**<br>Solo puede realizar los trabajos permitidos por el estatus de residencia que se le otorgue.
 
 Obtener el COE no garantiza que se le conceda la visa ni que se le permita entrar a Japón. Además, el proceso es distinto para algunos estatus y programas, como el de Vacaciones y Trabajo (Working Holiday).
 
@@ -57,18 +57,18 @@ Obtener el COE no garantiza que se le conceda la visa ni que se le permita entra
 
 Fuera de Japón es común llamar "visa" también al derecho a vivir y trabajar en Japón. En Japón son dos cosas distintas.
 
-- **Visa**: la expide una embajada o consulado de Japón y es uno de los requisitos de entrada al país para quienes la necesitan. Tener una visa no garantiza la entrada
+- **Visa**: la expide una embajada o consulado de Japón cuando se necesita una visa para entrar al país. Tener una visa no garantiza la entrada
 - **Estatus de residencia**: la condición legal que le permite permanecer y realizar actividades en Japón. Normalmente se otorga con la autorización de entrada al llegar al país, y en algunos casos se puede cambiar después de la entrada
 
 <h2 id="status">¿Qué estatus de residencia podría corresponderle?</h2>
 
 Los principales estatus y programas para venir a trabajar a Japón son los siguientes. Consulte también [Tipos de visa en Japón](/visa/es/guides/japan-visa-types/).
 
-- **Ingeniero/especialista en humanidades/servicios internacionales**: trabajos profesionales que requieren conocimientos o habilidades especializadas, como interpretación y traducción, ventas internacionales, marketing e ingeniería. En principio, hay requisitos como cierto nivel de estudios o experiencia laboral
-- **Trabajador con Habilidades Específicas (i)**: trabajos en sectores con escasez de mano de obra, como servicios de cuidados, servicios de alimentación y manufactura. En principio, debe aprobar un examen de habilidades del sector y un examen de japonés. Los exámenes y el nivel de japonés exigido varían según el sector. Quienes hayan completado satisfactoriamente las Prácticas Técnicas (ii) pueden quedar exentos de los exámenes si cumplen las condiciones. En algunos países y sectores, los exámenes se pueden presentar fuera de Japón
+- **Ingeniero/especialista en humanidades/servicios internacionales**: trabajos profesionales que requieren conocimientos o habilidades especializadas, como interpretación y traducción, ventas internacionales, marketing e ingeniería. En principio, debe cumplir requisitos de estudios o experiencia laboral adecuados al puesto y recibir una remuneración igual o superior a la que recibiría una persona japonesa por el mismo trabajo
+- **Trabajador con Habilidades Específicas (i)**: trabajos en sectores con escasez de mano de obra, como servicios de cuidados, servicios de alimentación y manufactura. En principio, debe aprobar un examen de habilidades del sector y un examen de japonés. Los exámenes y el nivel de japonés exigido varían según el sector. Quienes hayan completado satisfactoriamente las Prácticas Técnicas (ii) pueden quedar exentos de los exámenes si cumplen las condiciones. En algunos países y sectores, los exámenes se pueden presentar fuera de Japón. Además de aprobar los exámenes o quedar exento de ellos, debe cumplir otros requisitos, como tener un contrato de trabajo con la entidad receptora
 - **Vacaciones y Trabajo (Working Holiday)**: programa que permite a jóvenes de países y regiones con acuerdo con Japón disfrutar de unas vacaciones y trabajar para cubrir sus gastos de estancia. Hay condiciones como la nacionalidad y la edad
 
-A partir del 1 de abril de 2027 comenzará un nuevo programa llamado Empleo para el Desarrollo de Habilidades (ESD, por sus siglas en inglés), que sustituirá al Programa de Prácticas Técnicas.
+A partir del 1 de abril de 2027 comenzará un nuevo programa llamado Empleo para el Desarrollo de Habilidades (ESD, por sus siglas en inglés), que sustituirá al Programa de Prácticas Técnicas. Gracias a las medidas transitorias, los participantes en prácticas técnicas que cumplan ciertas condiciones podrán continuar sus prácticas después de que empiece el nuevo programa.
 
 <h2 id="search">¿Cómo buscar trabajo?</h2>
 
@@ -92,7 +92,7 @@ Tenga cuidado con los intermediarios que:
 
 Si usa un intermediario, compruebe que tenga las licencias o autorizaciones necesarias. Para las Prácticas Técnicas, el estatus de Trabajador con Habilidades Específicas y programas similares, algunos países exigen usar un organismo de envío reconocido mediante un acuerdo entre gobiernos o realizar otros trámites.
 
-En el programa de Empleo para el Desarrollo de Habilidades (ESD), que comenzará en abril de 2027, el total de los costos que paga un trabajador de la modalidad supervisada durante el proceso de envío tendrá un límite de dos meses de la remuneración mensual indicada en su plan ESD. Por ejemplo, si la remuneración mensual es de 200,000 yenes, el límite será de 400,000 yenes. Los pagos a centros educativos e intermediarios que actúan, en la práctica, junto con el organismo de envío también cuentan dentro de este límite. No se puede cobrar al trabajador ninguna cantidad que supere el límite. Este no es un límite para todos los gastos de venir a Japón.
+En el programa de Empleo para el Desarrollo de Habilidades (ESD), que comenzará en abril de 2027, el total de los costos que paga un trabajador de la modalidad supervisada durante el proceso de envío tendrá un límite de dos meses de la remuneración mensual del primer año por la jornada ordinaria (sin horas extra) indicada en su plan ESD. Por ejemplo, si la remuneración mensual es de 200,000 yenes, el límite será de 400,000 yenes. Los pagos a centros educativos e intermediarios que actúan, en la práctica, junto con el organismo de envío también cuentan dentro de este límite. No se puede cobrar al trabajador ninguna cantidad que supere el límite. Este no es un límite para todos los gastos de venir a Japón.
 
 <h2 id="help">Consúltenos: "¿Qué estatus de residencia podría obtener?"</h2>
 
@@ -106,7 +106,7 @@ Realizamos una revisión inicial gratuita de su situación y le indicamos si pod
 Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
 
 Lo importante es comprobar, antes de pagarle a cualquier intermediario, si el trabajo que busca cumple los requisitos de un estatus de residencia.<br>
-HARUKA Gyoseishoshi Office es un despacho de profesionales administrativos acreditados en Japón (Gyoseishoshi), ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias
 
