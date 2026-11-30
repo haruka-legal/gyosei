@@ -114,7 +114,7 @@ breadcrumbs:
 風俗営業の許可を取り直す場合の流れは、[風俗営業許可を取る流れ](../how-to-get-entertainment-permit-tokyo/)で、深夜酒類の届出は[深夜酒類の届出の流れ](../late-night-liquor-notification-tokyo/)で確かめられます。
 
 <div class="article-closing">
-<p>代表自身も長年、夜のお店で働いてきました。現場での経験を生かし、物件の事前確認から許可・届出、開店後の変更手続きまでサポートします。料金の目安は<a href="../../#fees">こちら</a>、ご相談は下記の<a href="#article-contact">お問い合わせ</a>からどうぞ。</p>
+<p>代表は長年、夜のお店で働いてきました。現場での経験を生かし、物件の事前確認から許可・届出、開店後の変更手続きまでサポートします。料金の目安は<a href="../../#fees">こちら</a>、ご相談は下記の<a href="#article-contact">お問い合わせ</a>からどうぞ。</p>
 </div>
 
 ---
