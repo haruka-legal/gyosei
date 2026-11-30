@@ -107,10 +107,7 @@ Contact us if:
 
 We review the job duties and your education and work history, and help prepare the application documents.
 
-- **Initial review of your situation**: Free
-- **Initial Research &amp; Guidance Plan**: From ¥5,000
-
-We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments and research start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The assessment does not guarantee that a status of residence will be granted.
+Your initial review is free.
 
 Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
 

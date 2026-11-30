@@ -108,10 +108,7 @@ Consúltenos si:
 
 Revisamos las funciones del puesto y su estatus actual, y le ayudamos con los trámites necesarios y los documentos de solicitud.
 
-- **Revisión inicial gratuita de su situación**
-- **Plan de investigación y orientación inicial**: desde 5,000 yenes
-
-Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo del plan se descontará de nuestros honorarios. La evaluación no garantiza la obtención del estatus de residencia.
+La revisión inicial de su situación es gratuita.
 
 Las consultas por videollamada están disponibles en japonés. Las consultas en inglés o español se atienden por escrito, por correo electrónico o chat.
 
