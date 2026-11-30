@@ -92,7 +92,7 @@ Be careful with agents who:
 
 If you use an agent, check that it has the necessary licenses or approvals. For Technical Intern Training, Specified Skilled Worker and similar programs, some countries require you to use a sending organization under a government-to-government agreement or to complete other procedures.
 
-Under the Employment for Skill Development (ESD) program starting in April 2027, the total fees a worker in the supervised type of the program pays during the sending process will be capped at two months of the monthly remuneration for regular working hours (excluding overtime pay) stated in their ESD plan. For example, if the monthly remuneration is ¥200,000, the cap is ¥400,000. Fees paid to educational institutions and intermediaries that effectively work as one with the sending organization also count toward this cap. Any amount above the cap cannot be charged to the worker. This is not a cap on all costs of coming to Japan.
+Under the Employment for Skill Development (ESD) program starting in April 2027, the total fees a worker in the supervised type of the program pays during the sending process will be capped at two months of the first-year monthly remuneration for regular working hours (excluding overtime pay) stated in their ESD plan. For example, if the monthly remuneration is ¥200,000, the cap is ¥400,000. Fees paid to educational institutions and intermediaries that effectively work as one with the sending organization also count toward this cap. Any amount above the cap cannot be charged to the worker. This is not a cap on all costs of coming to Japan.
 
 <h2 id="help">Ask us: "Which status of residence could I get?"</h2>
 
