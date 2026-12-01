@@ -23,7 +23,7 @@
     en: {
       name: 'Name', email: 'Email', phone: 'Phone / WhatsApp', topicMulti: 'What is your inquiry about? (select all that apply)',
       message: 'Message', req: 'Required', opt: 'Optional', choose: 'Please select',
-      msgHint: 'Please briefly tell us about your situation and how we can help.', company: 'Company / Organization', phCompany: 'If applicable', source: 'How did you hear about us?', hours: 'When may we email you?', hoursHint: 'Daytime means 9:00–18:00 Japan time.', hoursOpts: ['Any time, incl. nights & weekends', 'Daytime only, weekends OK', 'Weekday daytime only'],
+      msgHint: 'Please briefly tell us about your situation and how we can help.', company: 'Company / Organization', phCompany: 'If applicable', source: 'How did you hear about us?', hours: 'When may we email you?', hoursHint: 'Daytime means 9:00–18:00 Japan time.', hoursOpts: ['Any time is fine', 'Daytime only, weekends OK', 'Weekday daytime only'],
       phPhone: 'e.g. +81 90-1234-5678', phMsg: 'e.g. I need help with my visa, or our company plans to hire foreign employees.',
       sources: ['Google or other search engines', 'Google Maps', 'AI tools (ChatGPT, etc.)', 'An article or guide on our website', 'Social media (Facebook, Instagram, X, YouTube, etc.)', 'Referral (friend or another professional)', 'Networking event', 'Other'],
       agreeA: 'I agree to the ', agreeLink: 'Privacy Policy', agreeB: '', privacy: '/privacy/en/',
