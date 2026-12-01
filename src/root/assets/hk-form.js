@@ -10,7 +10,7 @@
     ja: {
       name: 'お名前', email: 'メールアドレス', phone: '電話番号', topic: 'ご相談の分野', topicMulti: 'ご相談の内容（複数選択可）',
       message: 'ご相談内容', req: '必須', opt: '任意', choose: '選択してください',
-      msgHint: 'ご事情やご希望など、わかる範囲でお聞かせください。その後のご案内がスムーズになります。', company: '会社名・団体名', phCompany: '法人・団体でのご相談の場合', source: '当事務所を知ったきっかけ',
+      msgHint: 'ご事情やご希望など、わかる範囲でお聞かせください。その後のご案内がスムーズになります。', company: '会社名・団体名', phCompany: '法人・団体でのご相談の場合', source: '当事務所を知ったきっかけ', hours: 'ご連絡の時間帯', hoursOpts: ['いつでも可（夜間・休日も可）', '日中のみ（平日9時〜18時）'],
       phPhone: '例）090-1234-5678', phMsg: '例）何から手をつければよいか分からないので、まず相談したい',
       sources: ['検索（Google・Yahoo!など）', 'Googleマップ', 'AI（ChatGPTなど）に聞いて', 'ブログ記事を読んで', 'SNS（X・Instagram・YouTubeなど）', '知人・他の専門家からの紹介', '交流会・イベント', 'その他'],
       agreeA: '', agreeLink: 'プライバシーポリシー', agreeB: 'に同意する', privacy: '/privacy/',
@@ -23,7 +23,7 @@
     en: {
       name: 'Name', email: 'Email', phone: 'Phone / WhatsApp', topicMulti: 'What is your inquiry about? (select all that apply)',
       message: 'Message', req: 'Required', opt: 'Optional', choose: 'Please select',
-      msgHint: 'Please briefly tell us about your situation and how we can help.', company: 'Company / Organization', phCompany: 'If applicable', source: 'How did you hear about us?',
+      msgHint: 'Please briefly tell us about your situation and how we can help.', company: 'Company / Organization', phCompany: 'If applicable', source: 'How did you hear about us?', hours: 'Preferred contact hours', hoursOpts: ['Any time (including late night in Japan)', 'Daytime in Japan only (weekdays 9:00–18:00 JST)'],
       phPhone: 'e.g. +81 90-1234-5678', phMsg: 'e.g. I need help with my visa, or our company plans to hire foreign employees.',
       sources: ['Google or other search engines', 'Google Maps', 'AI tools (ChatGPT, etc.)', 'An article or guide on our website', 'Social media (Facebook, Instagram, X, YouTube, etc.)', 'Referral (friend or another professional)', 'Networking event', 'Other'],
       agreeA: 'I agree to the ', agreeLink: 'Privacy Policy', agreeB: '', privacy: '/privacy/en/',
@@ -36,7 +36,7 @@
     es: {
       name: 'Nombre', email: 'Correo electrónico', phone: 'Teléfono / WhatsApp', topicMulti: '¿Sobre qué es su consulta? (puede elegir varias)',
       message: 'Mensaje', req: 'Obligatorio', opt: 'Opcional', choose: 'Seleccione una opción',
-      msgHint: 'Cuéntenos brevemente su situación y cómo podemos ayudarle.', company: 'Empresa / Organización', phCompany: 'Si corresponde', source: '¿Cómo nos conoció?',
+      msgHint: 'Cuéntenos brevemente su situación y cómo podemos ayudarle.', company: 'Empresa / Organización', phCompany: 'Si corresponde', source: '¿Cómo nos conoció?', hours: 'Horario de contacto preferido', hoursOpts: ['Cualquier hora (incluso de noche en Japón)', 'Solo de día en Japón (días laborables 9:00–18:00, hora de Japón)'],
       phPhone: 'p. ej. +81 90-1234-5678', phMsg: 'p. ej. Necesito ayuda con mi visa, o nuestra empresa desea contratar personal extranjero.',
       sources: ['Google u otros buscadores', 'Google Maps', 'Herramientas de IA (ChatGPT, etc.)', 'Un artículo o guía de nuestra web', 'Redes sociales (Facebook, Instagram, X, YouTube, etc.)', 'Recomendación (amigo u otro profesional)', 'Evento de networking', 'Otro'],
       agreeA: 'Acepto la ', agreeLink: 'Política de privacidad', agreeB: '', privacy: '/privacy/en/',
@@ -78,6 +78,7 @@
       '<div class="hkf-row">' + label('phone', t.phone, false) + '<input id="' + id('phone') + '" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="50" placeholder="' + esc(t.phPhone) + '"></div>' +
       topicHtml +
       '<div class="hkf-row">' + label('message', t.message, false) + '<p class="hkf-hint">' + esc(t.msgHint) + '</p><textarea id="' + id('message') + '" name="message" rows="6" maxlength="5000" placeholder="' + esc(t.phMsg) + '"></textarea><p class="hkf-err" data-for="message"></p></div>' +
+      '<div class="hkf-row">' + label('hours', t.hours, false) + '<select id="' + id('hours') + '" name="hours">' + t.hoursOpts.map(function (o) { return '<option value="' + esc(o) + '">' + esc(o) + '</option>'; }).join('') + '</select></div>' +
       '<div class="hkf-row">' + label('source', t.source, false) + '<select id="' + id('source') + '" name="source"><option value="">' + esc(t.choose) + '</option>' + t.sources.map(function (o) { return '<option value="' + esc(o) + '">' + esc(o) + '</option>'; }).join('') + '</select></div>' +
       '<div class="hkf-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>' +
       '<div class="hkf-row"><label class="hkf-check hkf-agree"><input type="checkbox" name="agree"><span>' + esc(t.agreeA) + '<a href="' + t.privacy + '" target="_blank" rel="noopener">' + esc(t.agreeLink) + '</a>' + esc(t.agreeB) + '</span></label><p class="hkf-err" data-for="agree"></p></div>' +
@@ -113,6 +114,7 @@
       if (co) parts.push('【会社名・団体名】' + co);
       parts.push(v('message') || '（ご相談内容の記入なし）');
       if (src) parts.push('【当事務所を知ったきっかけ】' + src);
+      if (v('hours')) parts.push('【ご連絡の時間帯】' + v('hours'));
       var msg = parts.join('\n\n');
       body.append('topic', topics); body.append('message', msg);
       body.append('site', root.getAttribute('data-site') || ''); body.append('lang', lang); body.append('page', location.href);
