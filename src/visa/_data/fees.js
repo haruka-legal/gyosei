@@ -27,7 +27,7 @@ module.exports = {
           note: { en: "The same fees apply to Intra-company Transferee and Highly Skilled Professional (i)(a)/(i)(b).", es: "Los mismos honorarios se aplican a Traslado Intraempresarial y Profesional Altamente Calificado (i)(a)/(i)(b).", ja: "企業内転勤・高度専門職1号イ・ロも同じ料金です。" },
         },
         {
-          caption: { en: "Specified Skilled Worker (SSW) / Employment for Skill Development", es: "Trabajador con Habilidades Específicas (SSW) / Empleo para el Desarrollo de Habilidades", ja: "特定技能・育成就労" },
+          caption: { en: "Specified Skilled Worker (SSW)", es: "Trabajador con Habilidades Específicas (SSW)", ja: "特定技能" },
           rows: [
             { label: { en: "Certificate of Eligibility", es: "Certificado de Elegibilidad", ja: "在留資格認定証明書" }, jpy: 165000 },
             { label: { en: "Change of status of residence", es: "Cambio de estatus de residencia", ja: "在留資格変更" }, jpy: 154000 },
@@ -35,7 +35,7 @@ module.exports = {
             { label: { en: "Annual regular notification (up to 3 workers)", es: "Notificación periódica anual (hasta 3 trabajadores)", ja: "定期届出（年1回・3名まで）" }, jpy: 33000, from: true },
             { label: { en: "Ad-hoc notification (per notification)", es: "Notificación ocasional (por notificación)", ja: "随時届出（1件）" }, jpy: 22000, from: true },
           ],
-          note: { en: "Annual regular notification: ¥5,500 is added per worker from the 4th.", es: "Notificación periódica anual: se añaden ¥5,500 por cada trabajador a partir del cuarto.", ja: "定期届出は、4名以降1名につき5,500円を加算します。" },
+          note: { en: "Annual regular notification: ¥5,500 is added per worker from the 4th. Employment for Skill Development (starting April 2027) is quoted individually.", es: "Notificación periódica anual: se añaden ¥5,500 por cada trabajador a partir del cuarto. El Empleo para el Desarrollo de Habilidades (a partir de abril de 2027) se presupuesta de forma individual.", ja: "定期届出は、4名以降1名につき5,500円を加算します。育成就労（2027年4月開始）は、個別にお見積りします。" },
         },
         {
           kind: "extra",
