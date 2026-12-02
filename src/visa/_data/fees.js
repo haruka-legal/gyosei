@@ -146,6 +146,7 @@ module.exports = {
     title: { en: "Common Terms", es: "Condiciones Generales", ja: "共通事項" },
     items: {
       en: [
+        "Fees: the amounts shown are the total of our fee (no consumption tax is added). Actual costs such as revenue stamps and certificate fees are charged separately.",
         "Payment: the full fee is paid in advance when you engage us. Work begins after payment is confirmed.",
         "Payment methods: bank transfer in Japan (Japanese yen). From outside Japan: credit card or Wise. Transfer fees are paid by the sender.",
         "Out-of-pocket costs are separate: translation, certificates, postage, etc. We quote these in advance.",
@@ -153,6 +154,7 @@ module.exports = {
         "If you would like us to travel to meet you: travel, accommodation and other related expenses are charged separately (quoted in advance).",
       ],
       es: [
+        "Honorarios: los importes indicados son el total de nuestros honorarios (no se añade el impuesto al consumo). Los gastos reales, como timbres fiscales y certificados, se cobran aparte.",
         "Pago: el honorario completo se paga por adelantado al contratar. El trabajo comienza tras confirmar el pago.",
         "Métodos de pago: transferencia bancaria en Japón (en yenes). Desde el extranjero: tarjeta de crédito o Wise. Las comisiones de envío corren a cargo del remitente.",
         "Gastos aparte: traducciones, certificados, envíos, etc. Se los presupuestamos por adelantado.",
@@ -160,6 +162,7 @@ module.exports = {
         "Si desea que viajemos para reunirnos con usted: los gastos de viaje, alojamiento y otros gastos relacionados se cobran aparte (con presupuesto previo).",
       ],
       ja: [
+        "料金：表示の金額が報酬のお支払い総額です（消費税はかかりません）。収入印紙代・証明書の取得費用などの実費は別途ご負担いただきます",
         "お支払い：ご依頼確定時に報酬の全額をお支払いいただき、ご入金を確認してから業務を始めます",
         "お支払い方法：日本国内からは銀行振込（日本円）、海外からはクレジットカードまたはWise。送金・振込の手数料はお客様のご負担となります",
         "別途実費：翻訳料・証明書取得費用・郵送料など（事前にお見積りします）",
