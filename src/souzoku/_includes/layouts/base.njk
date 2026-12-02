@@ -54,6 +54,7 @@
   "@context": "https://schema.org",
   "@type": "LegalService",
   "@id": "{{ site.url }}/#office",
+  "parentOrganization": { "@id": "https://haruka-legal.com/#office" },
   "name": "{{ site.name }}",
   "alternateName": "{{ site.nameEn }}",
   "url": "{{ site.url }}/",
@@ -83,6 +84,8 @@
   "name": "{{ site.representative.name }}",
   "jobTitle": "{{ site.representative.jobTitle }}",
   "worksFor": { "@id": "{{ site.url }}/#office" },
+  "identifier": { "@type": "PropertyValue", "name": "行政書士登録番号", "value": "26083037" },
+  "memberOf": { "@type": "Organization", "name": "東京都行政書士会", "url": "https://www.tokyo-gyosei.or.jp/" },
   "image": "{{ site.url }}/images/profile_main.jpg",
   "url": "{{ site.url }}/#profile"{% if site.representative.sameAs %},
   "sameAs": {{ site.representative.sameAs | dump | safe }}{% endif %}

@@ -32,11 +32,14 @@
 {
   "@context": "https://schema.org",
   "@type": "LegalService",
+  "@id": "https://haruka-legal.com/visa/#office",
+  "parentOrganization": { "@id": "https://haruka-legal.com/#office" },
   "name": "{{ site.brandName }}",
   "alternateName": "{{ site.brandNameJa }}",
   "url": "{{ site.url }}{{ '/' | url }}",
-  "description": {{ description | dump | safe }},
-  "areaServed": "JP",
+  "description": "Visa and residence status support in Japan for individuals and companies: work visas, spouse visas, permanent residency and naturalization. A Gyoseishoshi Lawyer office in Chiyoda, Tokyo, serving clients across Japan and overseas.",
+  "email": "info@haruka-legal.com",
+  "areaServed": ["JP", "Worldwide"],
   "priceRange": "¥¥",
   "address": { "@type": "PostalAddress", "streetAddress": "神田錦町3-6-4", "addressLocality": "千代田区", "addressRegion": "東京都", "postalCode": "101-0054", "addressCountry": "JP" },
   "founder": { "@type": "Person", "name": "Haruka Kishi", "alternateName": "岸 はるか", "jobTitle": "Gyoseishoshi Lawyer (行政書士)", "sameAs": ["https://www.linkedin.com/in/haruka-kishi"] }
