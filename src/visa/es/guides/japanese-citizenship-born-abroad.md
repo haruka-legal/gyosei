@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "La nacionalidad japonesa de los hijos nacidos en EE. UU.: el plazo de 3 meses para la reserva de nacionalidad y su recuperación"
 description: "Para conservar la nacionalidad japonesa de un hijo nacido en EE. UU. que adquirió la nacionalidad japonesa y la estadounidense, hay que presentar la reserva de nacionalidad dentro de los 3 meses siguientes al nacimiento. También explicamos la recuperación, la naturalización, la elección de nacionalidad y el estatus de residencia para mudarse a Japón."
+seoTitle: "Hijos nacidos en EE. UU.: conservar la nacionalidad japonesa"
+seoDescription: "Para conservar la nacionalidad japonesa de un hijo nacido en EE. UU., hay que presentar la reserva de nacionalidad en 3 meses. Qué hacer si venció el plazo."
 date: 2026-07-14
 updated: 2026-11-26
 tags: ["nationality", "dual-citizenship", "family-register", "united-states"]

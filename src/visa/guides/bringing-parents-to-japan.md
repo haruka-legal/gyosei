@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "Can Foreign Nationals Bring Their Parents to Live in Japan? Rules for Highly Skilled Professionals and Support for Elderly Parents"
 description: "Can foreign nationals living in Japan bring their parents to live with them? Learn why parents are not eligible for Dependent status, the requirements for Highly Skilled Professionals, the exceptional treatment of elderly parents, and the rules for short visits."
+seoTitle: "Bringing Your Parents to Live in Japan: What Is Possible"
+seoDescription: "Japan has no general status for bringing your parents to live with you. The rules for parents of Highly Skilled Professionals and for elderly parents."
 date: 2026-11-16
 updated: 2026-11-26
 tags: ["parents", "family", "designated-activities", "status-of-residence"]

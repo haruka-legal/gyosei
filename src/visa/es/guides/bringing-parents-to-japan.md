@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "¿Pueden los extranjeros traer a sus padres a vivir a Japón? Requisitos para profesionales altamente calificados y padres de edad avanzada"
 description: "¿Pueden los extranjeros residentes en Japón traer a sus padres para vivir juntos? Conozca por qué los padres no pueden obtener el estatus de Dependiente, las condiciones aplicables a los profesionales altamente calificados, los casos excepcionales de manutención de padres de edad avanzada y las normas para visitas de corta duración."
+seoTitle: "Traer a sus padres a vivir a Japón: qué es posible"
+seoDescription: "Japón no tiene un estatus general para traer a los padres. Las reglas para padres de profesionales altamente calificados y para padres de edad avanzada."
 date: 2026-11-16
 updated: 2026-11-26
 tags: ["parents", "family", "designated-activities", "status-of-residence"]

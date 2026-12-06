@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "Tipos de visa en Japón: los 29 estatus de residencia explicados en 4 grupos"
 description: "Japón tiene 29 estatus de residencia, a menudo llamados tipos de visa. Guía para principiantes sobre los 4 grupos, cuáles permiten trabajar y cómo comprobar lo que permite su tarjeta de residencia."
+seoTitle: "Tipos de visa en Japón: 29 estatus en 4 grupos"
+seoDescription: "Japón tiene 29 estatus de residencia, llamados tipos de visa. Los 4 grupos, cuáles permiten trabajar y cómo leer su tarjeta de residencia."
 date: 2026-11-10
 updated: 2026-11-26
 tags: ["status-of-residence", "visa-types", "work-visa", "residence-card", "part-time-work"]

@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "Japanese Citizenship for Children Born in the U.S.: The 3-Month Nationality Reservation Deadline and Reacquisition"
 description: "To keep Japanese nationality for a child born in the U.S. who acquired both Japanese and U.S. nationality, a nationality reservation must be filed within 3 months of birth. This guide also covers reacquisition, naturalization, choosing a nationality and the status of residence for moving to Japan."
+seoTitle: "Children Born in the U.S.: Keeping Japanese Nationality"
+seoDescription: "To keep a U.S.-born child's Japanese nationality, file a nationality reservation within 3 months of birth. Here is what to do if the deadline was missed."
 date: 2026-07-14
 updated: 2026-11-26
 tags: ["nationality", "dual-citizenship", "family-register", "united-states"]

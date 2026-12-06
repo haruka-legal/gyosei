@@ -37,7 +37,8 @@
   "dateModified": "{{ (dateModified or datePublished) | isoDate }}",
   "inLanguage": "ja",
   "url": "{{ site.url }}{{ page.url }}",
-  "author": { "@type": "Person", "name": "{{ site.representative.name }}", "jobTitle": "{{ site.representative.jobTitle }}", "url": "{{ site.url }}/#profile", "worksFor": { "@type": "LegalService", "name": "{{ site.name }}" } },
+  "image": "{{ site.url }}{{ ogImage or image or '/images/og-image.jpg' }}",
+  "author": { "@type": "Person", "@id": "https://haruka-legal.com/#representative", "sameAs": ["https://www.linkedin.com/in/haruka-kishi"], "name": "{{ site.representative.name }}", "jobTitle": "{{ site.representative.jobTitle }}", "url": "{{ site.url }}/#profile", "worksFor": { "@type": "LegalService", "name": "{{ site.name }}" } },
   "publisher": {
     "@type": "LegalService",
     "name": "{{ site.name }}",

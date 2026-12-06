@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "Changing from a Student Visa to a Work Visa in Japan: When to Apply for an April Start and What to Ask Your Employer"
 description: "For international students in Japan who have received a job offer: when to apply to change your status of residence, what to confirm with your future employer, points to check if you are worried about approval, and what to watch out for after graduation."
+seoTitle: "Student Visa to Work Visa in Japan: When to Apply"
+seoDescription: "For an April start, apply between December 1 and the end of January. What to confirm with your future employer and what to watch for after graduation."
 date: 2026-11-30
 tags: ["students", "status-of-residence", "work"]
 excerptText: "For an April start, apply between December 1 and the end of January. What to confirm with your future employer, points to check if you are worried about approval, and what to watch out for after graduation."

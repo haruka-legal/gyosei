@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "Requirements for Permanent Residency in Japan: What Changes with the October 2026 Guideline Revision"
 description: "A beginner's guide to the requirements for permanent residency in Japan: the three legal requirements, the general 10-year residence rule, the exceptions that allow a shorter stay, the new income, pension and Japanese-language standards in the guideline revised on October 1, 2026, and when the new standards apply."
+seoTitle: "Japan Permanent Residency Requirements: 2026 Revision"
+seoDescription: "The three requirements for permanent residency in Japan, the 10-year rule and its exceptions, and what changes with the guideline revised in October 2026."
 date: 2026-11-15
 updated: 2026-11-26
 tags: ["permanent-residency", "status-of-residence", "guideline-2026"]

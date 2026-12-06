@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "Can Your Family Join You When You Work in Japan? Dependent Status Requirements and Procedures"
 description: "Whether a foreign national working in Japan can bring their spouse and children depends on their own status of residence. This guide explains which family members the Dependent status covers, which statuses do not allow you to bring your family, the application steps, and the differences between company transfers and self-employment."
+seoTitle: "Bringing Your Family to Japan: Dependent Visa Guide"
+seoDescription: "Can your spouse and children join you in Japan? Who the Dependent status covers, which statuses cannot bring family, and the application steps."
 date: 2026-11-15
 updated: 2026-11-26
 tags: ["dependent-visa", "family", "status-of-residence", "work-visa"]

@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "How to Move to Japan: 5 Visa Pathways for Work, Study, Family and More"
 description: "To live in Japan long-term, you need a status of residence that matches what you will do here. A beginner's guide to the 5 main ways to move to Japan — work, study, family, business, and short-term options like the working holiday."
+seoTitle: "How to Move to Japan: 5 Visa Pathways Explained"
+seoDescription: "To live in Japan long-term, you need a status of residence that fits what you will do. The 5 main ways to move: work, study, family, business and more."
 date: 2026-10-29
 updated: 2026-11-30
 tags: ["moving-to-japan", "status-of-residence", "work-visa", "student-visa", "spouse-visa", "business-manager-visa", "permanent-residency"]

@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "¿Puede su familia acompañarle si trabaja en Japón? Requisitos y trámites del estatus de Dependiente"
 description: "Que una persona extranjera que trabaja en Japón pueda traer a su cónyuge e hijos depende de su propio estatus de residencia. Esta guía explica qué familiares cubre el estatus de Dependiente, con qué estatus no se puede traer a la familia, los pasos del trámite y las diferencias entre un traslado de empresa y el trabajo por cuenta propia."
+seoTitle: "Traer a su familia a Japón: la visa de Dependiente"
+seoDescription: "¿Pueden su cónyuge e hijos acompañarle en Japón? A quién cubre el estatus de Dependiente, qué estatus no lo permiten y cómo se solicita."
 date: 2026-11-15
 updated: 2026-11-26
 tags: ["dependent-visa", "family", "status-of-residence", "work-visa"]

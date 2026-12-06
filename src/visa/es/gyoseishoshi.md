@@ -5,6 +5,8 @@ permalink: /es/gyoseishoshi/
 title: "¿Qué es un gyoseishoshi? Cómo elegirlo para sus trámites de inmigración en Japón | HARUKA Gyoseishoshi Office"
 heading: "¿Qué es un gyoseishoshi?"
 description: "Qué es un gyoseishoshi, cómo elegir uno para sus trámites de inmigración en Japón (visa y estatus de residencia) y cuáles son las ventajas y limitaciones de contratarlo."
+seoTitle: "¿Qué es un gyoseishoshi? Cómo elegirlo para visas en Japón"
+seoDescription: "Qué es un gyoseishoshi, cómo elegir uno para sus trámites de visa en Japón y cuáles son las ventajas y limitaciones de contratarlo."
 altUrls:
   en: /gyoseishoshi/
   es: /es/gyoseishoshi/

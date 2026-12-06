@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "Cambiar de visa de estudiante a visa de trabajo en Japón: cuándo solicitarlo para empezar en abril y qué confirmar con la empresa"
 description: "Para estudiantes internacionales en Japón que han recibido una oferta de trabajo: cuándo solicitar el cambio de estatus de residencia, qué confirmar con la empresa que lo contrata, qué revisar si le preocupa la aprobación y qué tener en cuenta después de graduarse."
+seoTitle: "De visa de estudiante a visa de trabajo en Japón"
+seoDescription: "Para empezar en abril, solicite entre el 1 de diciembre y fin de enero. Qué confirmar con la empresa y qué tener en cuenta tras graduarse."
 date: 2026-11-30
 tags: ["students", "status-of-residence", "work"]
 excerptText: "Si empieza a trabajar en abril, solicite el cambio entre el 1 de diciembre y finales de enero. Qué confirmar con la empresa, qué revisar si le preocupa la aprobación y qué tener en cuenta después de graduarse."
