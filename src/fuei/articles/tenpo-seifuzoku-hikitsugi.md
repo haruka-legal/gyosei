@@ -94,4 +94,4 @@ breadcrumbs:
 **参考**
 
 - [風俗営業等の規制及び業務の適正化等に関する法律（e-Gov法令検索）](https://laws.e-gov.go.jp/law/323AC0000000122)
-- [風俗営業等の規制及び業務の適正化等に関する法律等の解釈運用基準について（警察庁）](https://www.npa.go.jp/laws/notification/seian/hoan/hoantsutatsu/kaisyaku0401.pdf)
+- [風俗営業等の規制及び業務の適正化等に関する法律等の解釈運用基準（警察庁、令和8年7月1日）](https://www.npa.go.jp/laws/notification/seian/hoan/hoantsutatu2/R080701kaisiyaku.pdf)

@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "Cómo buscar trabajo en Japón si ya reside en el país: 5 pasos y servicios gratuitos de empleo"
 description: "Guía paso a paso para extranjeros que viven en Japón y buscan trabajo: qué permite su estatus de residencia, cómo preparar su currículum y su japonés, los servicios públicos gratuitos de empleo, cómo comprobar una agencia de colocación y los trámites migratorios tras recibir una oferta."
+seoTitle: "Cómo buscar trabajo en Japón si ya vive aquí: 5 pasos"
+seoDescription: "Cinco pasos para encontrar trabajo en Japón: qué permite su estatus, servicios públicos de empleo gratuitos y los trámites de inmigración tras la oferta."
 date: 2026-11-26
 updated: 2026-11-30
 tags: ["job-search", "status-of-residence", "work"]

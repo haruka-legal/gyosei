@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "Opciones de visa para freelancers, emprendedores y trabajadores remotos en Japón"
 description: "Japón no tiene una visa de freelancer. Guía para principiantes sobre los estatus de residencia para trabajar en Japón como freelancer, emprender o trabajar a distancia: Gestión Empresarial, la visa de startup, Ingeniero/Especialista en Humanidades/Servicios Internacionales, Nómada Digital y Artista."
+seoTitle: "Visas en Japón para freelancers y emprendedores"
+seoDescription: "Japón no tiene visa de freelancer. Los estatus para trabajar por cuenta propia, emprender o teletrabajar: Gestión Empresarial, visa de startup, Nómada Digital y más."
 date: 2026-11-12
 updated: 2026-11-26
 tags: ["freelance", "business-manager-visa", "startup-visa", "digital-nomad", "status-of-residence"]

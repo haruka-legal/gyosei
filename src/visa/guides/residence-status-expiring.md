@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "Your Period of Stay in Japan Is About to Expire: What to Do Now"
 description: "If your period of stay in Japan is about to end, the most important thing is to apply for an extension or change before the expiry date. This guide explains when you can apply, the special period that lets you stay during review, what happens if you are denied, and what to do if your stay has already expired."
+seoTitle: "Period of Stay in Japan About to Expire? What to Do Now"
+seoDescription: "Apply to immigration before your period of stay expires. When you can apply, the special period during review, and what to do if your stay has already expired."
 date: 2026-11-14
 updated: 2026-11-26
 tags: ["extension-of-stay", "change-of-status", "special-period", "overstay", "status-of-residence"]

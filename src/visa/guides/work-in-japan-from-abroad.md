@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "How to Work in Japan as a Foreigner: A Step-by-Step Guide for Overseas Applicants"
 description: "The general process for people living outside Japan who want to work for a Japanese company: finding a job, the Certificate of Eligibility, the visa and landing permission. Also covers why you cannot work after coming as a tourist, the main statuses of residence, and how to spot problematic agents."
+seoTitle: "How to Work in Japan from Abroad: Step-by-Step Guide"
+seoDescription: "How to move from abroad to a job in Japan: the Certificate of Eligibility, visa and landing permission, the main statuses of residence, and agent warning signs."
 date: 2026-11-26
 updated: 2026-11-30
 tags: ["work", "certificate-of-eligibility", "visa"]

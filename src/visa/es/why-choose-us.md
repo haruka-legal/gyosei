@@ -5,6 +5,8 @@ permalink: /es/why-choose-us/
 title: "Por qué elegirnos | HARUKA Gyoseishoshi Office (trámites de inmigración en Japón)"
 heading: "Por qué elegirnos"
 description: "Atención directa y personalizada por una gyoseishoshi con cualificación oficial, comunicación por escrito en inglés, español y japonés, y consultas en línea desde todo Japón y el extranjero."
+seoTitle: "Por qué elegirnos | HARUKA Gyoseishoshi Office"
+seoDescription: "Atención directa de una gyoseishoshi con cualificación oficial, comunicación por escrito en inglés, español y japonés, y consultas en línea desde cualquier lugar."
 altUrls:
   en: /why-choose-us/
   es: /es/why-choose-us/

@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "Requisitos para la residencia permanente en Japón: qué cambia con la revisión de las directrices de octubre de 2026"
 description: "Guía para principiantes sobre los requisitos de la residencia permanente en Japón: los tres requisitos legales, la regla general de 10 años de residencia, las excepciones que permiten una estancia más corta, los nuevos criterios de ingresos, pensión y japonés de las directrices revisadas el 1 de octubre de 2026, y desde cuándo se aplican."
+seoTitle: "Residencia permanente en Japón: requisitos y cambios 2026"
+seoDescription: "Los tres requisitos de la residencia permanente en Japón, la regla de 10 años y sus excepciones, y qué cambia con las directrices revisadas en octubre de 2026."
 date: 2026-11-15
 updated: 2026-11-26
 tags: ["permanent-residency", "status-of-residence", "guideline-2026"]

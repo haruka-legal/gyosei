@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "Cómo mudarse a Japón: 5 vías de visa para trabajar, estudiar, vivir en familia y más"
 description: "Para vivir en Japón a largo plazo, necesita un estatus de residencia acorde con lo que hará aquí. Guía para principiantes sobre las 5 vías principales: trabajo, estudios, familia, negocio y opciones temporales como el Working Holiday."
+seoTitle: "Cómo mudarse a Japón: 5 vías de visa explicadas"
+seoDescription: "Para vivir en Japón a largo plazo necesita un estatus de residencia acorde con lo que hará. Las 5 vías principales: trabajo, estudio, familia, negocio y más."
 date: 2026-10-29
 updated: 2026-11-30
 tags: ["moving-to-japan", "status-of-residence", "work-visa", "student-visa", "spouse-visa", "business-manager-visa", "permanent-residency"]

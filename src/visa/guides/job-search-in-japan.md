@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "How to Find a Job in Japan as a Foreign Resident: 5 Steps and Free Employment Services"
 description: "A step-by-step guide for foreign residents looking for work in Japan: checking what your status of residence allows, preparing your résumé and improving your Japanese, using free public employment services, checking recruitment agencies, and the immigration procedures after a job offer."
+seoTitle: "How to Find a Job in Japan as a Foreign Resident: 5 Steps"
+seoDescription: "Five steps to finding a job in Japan: what your status of residence allows, free public employment services, and the immigration procedures after an offer."
 date: 2026-11-26
 updated: 2026-11-30
 tags: ["job-search", "status-of-residence", "work"]

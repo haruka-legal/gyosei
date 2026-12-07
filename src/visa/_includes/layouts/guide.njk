@@ -7,12 +7,15 @@ isGuide: true
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "{{ title }}",
-  "description": "{{ description }}",
+  "headline": {{ title | dump | safe }},
+  "description": {{ description | dump | safe }},
   "datePublished": "{{ date | dateISO }}",
   "dateModified": "{{ (updated or date) | dateISO }}",
-  "author": { "@type": "Person", "name": "Haruka Kishi", "alternateName": "岸 はるか", "jobTitle": "Gyoseishoshi Lawyer (行政書士)", "worksFor": { "@type": "LegalService", "name": "{{ site.brandName }}" }, "sameAs": ["https://www.linkedin.com/in/haruka-kishi"] },
-  "publisher": { "@type": "Organization", "name": "{{ site.brandName }}", "logo": { "@type": "ImageObject", "url": "{{ site.url }}{{ site.logo | url }}" } },
+  "inLanguage": "{{ lang or 'en' }}",
+  "url": "{{ site.url }}{{ page.url | url }}",
+  "image": "https://haruka-legal.com/gyosei/images/og-image.jpg",
+  "author": { "@type": "Person", "@id": "https://haruka-legal.com/#representative", "name": "Haruka Kishi", "alternateName": "岸 はるか", "jobTitle": "Gyoseishoshi Lawyer (行政書士)", "url": "https://haruka-legal.com/", "worksFor": { "@type": "LegalService", "@id": "https://haruka-legal.com/visa/#office", "name": "{{ site.brandName }}" }, "sameAs": ["https://www.linkedin.com/in/haruka-kishi"] },
+  "publisher": { "@type": "Organization", "@id": "https://haruka-legal.com/#office", "name": "{{ site.brandName }}", "logo": { "@type": "ImageObject", "url": "{{ site.url }}{{ site.logo | url }}" } },
   "mainEntityOfPage": "{{ site.url }}{{ page.url | url }}"
 }
 </script>
@@ -23,7 +26,7 @@ isGuide: true
   "@type": "FAQPage",
   "mainEntity": [
     {% for item in faq %}
-    { "@type": "Question", "name": "{{ item.q }}", "acceptedAnswer": { "@type": "Answer", "text": "{{ item.a }}" } }{% if not loop.last %},{% endif %}
+    { "@type": "Question", "name": {{ item.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | dump | safe }} } }{% if not loop.last %},{% endif %}
     {% endfor %}
   ]
 }

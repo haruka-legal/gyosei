@@ -5,6 +5,8 @@ permalink: /gyoseishoshi/
 title: "What Is a Gyoseishoshi (Administrative Scrivener)? How to Choose One for Japanese Immigration Procedures | HARUKA Gyoseishoshi Office"
 heading: "What Is a Gyoseishoshi?"
 description: "What a gyoseishoshi (often translated as \"administrative scrivener\") is, how to choose one for Japanese visa and status of residence applications, and the benefits and limitations of hiring one."
+seoTitle: "What Is a Gyoseishoshi? Choosing One for Japan Visas"
+seoDescription: "What a gyoseishoshi (administrative scrivener) is, how to choose one for Japanese visa applications, and the benefits and limits of hiring one."
 altUrls:
   en: /gyoseishoshi/
   es: /es/gyoseishoshi/

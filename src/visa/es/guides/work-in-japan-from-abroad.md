@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: es
 title: "Cómo trabajar en Japón siendo extranjero: guía paso a paso para quienes viven fuera de Japón"
 description: "El proceso general para quienes viven fuera de Japón y quieren trabajar en una empresa japonesa: conseguir empleo, el Certificado de Elegibilidad, la visa y la autorización de entrada. También explicamos por qué no se puede trabajar tras entrar como turista, los principales estatus de residencia y las señales de alerta con los intermediarios."
+seoTitle: "Cómo trabajar en Japón desde el extranjero: guía paso a paso"
+seoDescription: "Cómo pasar del extranjero a un empleo en Japón: el Certificado de Elegibilidad, la visa, la autorización de entrada y las señales de alerta con intermediarios."
 date: 2026-11-26
 updated: 2026-11-30
 tags: ["work", "certificate-of-eligibility", "visa"]

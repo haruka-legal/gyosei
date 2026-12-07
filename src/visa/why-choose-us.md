@@ -5,6 +5,8 @@ permalink: /why-choose-us/
 title: "Why Choose Us | HARUKA Gyoseishoshi Office (Japanese Visa & Immigration Support)"
 heading: "Why Choose Us"
 description: "Personalized support directly from a licensed gyoseishoshi, written communication in English, Spanish and Japanese, and online consultations from anywhere in Japan or abroad, even across time zones."
+seoTitle: "Why Choose Us | HARUKA Gyoseishoshi Office"
+seoDescription: "Direct support from a licensed gyoseishoshi, written communication in English, Spanish and Japanese, and online consultations from anywhere."
 altUrls:
   en: /why-choose-us/
   es: /es/why-choose-us/

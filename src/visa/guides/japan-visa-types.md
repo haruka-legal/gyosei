@@ -3,6 +3,8 @@ layout: layouts/guide.njk
 lang: en
 title: "Japan Visa Types: All 29 Statuses of Residence Explained in 4 Groups"
 description: "Japan has 29 statuses of residence, often called visa types. A beginner's guide to the 4 groups, which ones allow you to work, and how to check what your residence card allows."
+seoTitle: "Japan Visa Types: 29 Statuses of Residence in 4 Groups"
+seoDescription: "Japan has 29 statuses of residence, often called visa types. The 4 groups, which ones allow you to work, and how to read your residence card."
 date: 2026-11-10
 updated: 2026-11-26
 tags: ["status-of-residence", "visa-types", "work-visa", "residence-card", "part-time-work"]
