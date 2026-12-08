@@ -58,7 +58,7 @@ module.exports = {
             { label: { en: "6–10 foreign employees", es: "6–10 empleados extranjeros", ja: "外国人6〜10名在籍" }, jpy: 88000, from: true },
             { label: { en: "11 or more", es: "11 o más", ja: "外国人11名以上" }, text: { en: "Quote on request", es: "Presupuesto a medida", ja: "別途お見積り" } },
           ],
-          note: { en: "Includes: questions about visas and residence status by chat, as often as you need; tracking of visa expiry dates with advance reminders; updates on law changes; and reminders and document lists for Specified Skilled Worker notifications. Reviewing documents to give an answer, research, preparing notifications, and visa applications are charged separately (retainer clients get 10% off application fees).", es: "Incluye: consultas sobre estatus de residencia por chat, todas las veces que necesite; control de fechas de vencimiento con avisos previos; información sobre cambios legales; y avisos de plazos y lista de documentos para las notificaciones del Trabajador con Habilidades Específicas. La revisión de documentos para responder, las investigaciones, la preparación de notificaciones y las solicitudes de visado se cobran aparte (10% de descuento en los honorarios de solicitud para clientes del plan mensual).", ja: "含まれるもの：在留資格に関するご相談（LINEで何度でも）・在留期限の管理と更新時期の事前通知・法改正情報の共有・特定技能の届出時期のお知らせと必要書類のご案内。書類を確認して判断するご相談や調査、届出書類の作成、在留資格の申請は別料金です（顧問先は申請の報酬から10%お引きします）。" },
+          note: { en: "Includes: questions about visas and employing foreign staff by chat; tracking of visa expiry dates with advance reminders; tracking of notification deadlines with document lists; updates on relevant law changes; and preparing the annual regular notification for Specified Skilled Workers. Ad-hoc notifications, visa applications (Certificate of Eligibility, change, extension) and complex individual research are charged separately (retainer clients get 10% off application fees). The scope, number of employees and contract period are set in each individual contract. We are not a Registered Support Organization, so the support services required of one are not included.", es: "Incluye: consultas por chat sobre el estatus de residencia y la contratación de personal extranjero; control de fechas de vencimiento con avisos previos; control de los plazos de notificación con lista de documentos; información sobre cambios legales relevantes; y preparación de la notificación periódica anual del Trabajador con Habilidades Específicas. Las notificaciones ocasionales, las solicitudes de visa (Certificado de Elegibilidad, cambio, renovación) y las investigaciones individuales complejas se cobran aparte (10% de descuento en los honorarios de solicitud para clientes del plan mensual). El alcance, el número de empleados y la duración se fijan en cada contrato. No somos una Organización de Apoyo Registrada, por lo que no se incluyen los servicios de apoyo que corresponden a esas organizaciones.", ja: "含まれるもの：在留資格・外国人雇用に関するご相談（LINE）・在留期限の管理と事前通知・届出期限の管理と必要書類のご案内・関連する法改正の情報提供・特定技能の定期届出（年1回）の書類作成。随時届出の書類作成、在留資格の申請（認定・変更・更新）、複雑な個別調査は別料金です（顧問先は申請の報酬から10%お引きします）。業務の範囲・対象人数・契約期間は個別の契約で定めます。当事務所は登録支援機関ではないため、登録支援機関が行う支援業務は含みません。" },
         },
       ],
     },
@@ -148,7 +148,7 @@ module.exports = {
       en: [
         "Fees: the amounts shown are the total of our fee (no consumption tax is added). Actual costs such as revenue stamps and certificate fees are charged separately.",
         "Payment: the full fee is paid in advance when you engage us. Work begins after payment is confirmed.",
-        "Payment methods: bank transfer in Japan (Japanese yen). From outside Japan: international bank transfer, or a money transfer service such as Wise. Transfer fees are paid by the sender.",
+        "Payment methods: bank transfer (Japanese yen). If you are paying from outside Japan, we will explain the payment method individually. Transfer fees are paid by the sender.",
         "Out-of-pocket costs are separate: translation, certificates, postage, etc. We quote these in advance.",
         "Government fees paid to Immigration are separate (from October 2026: ¥10,000–¥75,000 depending on the period of stay granted; ¥200,000 for permanent residency).",
         "If you would like us to travel to meet you: travel, accommodation and other related expenses are charged separately (quoted in advance).",
@@ -156,7 +156,7 @@ module.exports = {
       es: [
         "Honorarios: los importes indicados son el total de nuestros honorarios (no se añade el impuesto al consumo). Los gastos reales, como timbres fiscales y certificados, se cobran aparte.",
         "Pago: el honorario completo se paga por adelantado al contratar. El trabajo comienza tras confirmar el pago.",
-        "Métodos de pago: transferencia bancaria en Japón (en yenes). Desde el extranjero: transferencia bancaria internacional o un servicio de envío de dinero como Wise. Las comisiones de envío corren a cargo del remitente.",
+        "Métodos de pago: transferencia bancaria (en yenes). Si paga desde el extranjero, le indicaremos el método de pago de forma individual. Las comisiones de envío corren a cargo del remitente.",
         "Gastos aparte: traducciones, certificados, envíos, etc. Se los presupuestamos por adelantado.",
         "Las tasas oficiales que se pagan a Inmigración son aparte (desde octubre de 2026: de ¥10,000 a ¥75,000 según el período de estancia concedido; ¥200,000 para la residencia permanente).",
         "Si desea que viajemos para reunirnos con usted: los gastos de viaje, alojamiento y otros gastos relacionados se cobran aparte (con presupuesto previo).",
@@ -164,7 +164,7 @@ module.exports = {
       ja: [
         "料金：表示の金額が報酬のお支払い総額です（消費税はかかりません）。収入印紙代・証明書の取得費用などの実費は別途ご負担いただきます",
         "お支払い：ご依頼確定時に報酬の全額をお支払いいただき、ご入金を確認してから業務を始めます",
-        "お支払い方法：日本国内からは銀行振込（日本円）、海外からは銀行への海外送金、またはWiseなどの送金サービス。送金・振込の手数料はお客様のご負担となります",
+        "お支払い方法：銀行振込（日本円）。海外からのお支払い方法は個別にご案内します。送金・振込の手数料はお客様のご負担となります",
         "別途実費：翻訳料・証明書取得費用・郵送料など（事前にお見積りします）",
         "入管に納める手数料は別途：2026年10月から、許可される在留期間に応じて10,000〜75,000円、永住許可は200,000円です",
         "出張の費用：対面でのご相談で伺う場合は、交通費・宿泊費などの諸費用を別途いただきます（事前にお見積りします）",
