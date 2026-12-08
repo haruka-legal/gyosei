@@ -156,13 +156,13 @@ Contact us before you apply if:
 - You have worked part-time beyond the hours you were permitted
 - You are worried about applying by the end of January
 
-Under our Initial Research &amp; Guidance Plan, we review your job duties, education and residence record, and tell you whether your case appears to meet the requirements and what you need to prepare. You can also ask us to support you with the application itself.
+Under our Initial Eligibility Assessment, we review your job duties, education and residence record, and tell you whether your case appears to meet the requirements and what you need to prepare. You can also ask us to support you with the application itself.
 
 - **Initial review of your situation**: Free
-- **Initial Research &amp; Guidance Plan**: From ¥5,000
+- **Initial Eligibility Assessment**: From ¥5,000
 - **Application for change to Engineer/Specialist in Humanities/International Services**: ¥121,000
 
-We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the plan fee will be credited toward our service fee. The government fee paid to Immigration is separate. The amount depends on the period of stay granted and how you apply (¥10,000 to ¥75,000 for in-person applications; slightly less for online applications). Neither the assessment nor our application support guarantees that a status of residence will be granted.
+We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the assessment fee will be credited toward our service fee. The government fee paid to Immigration is separate. The amount depends on the period of stay granted and how you apply (¥10,000 to ¥75,000 for in-person applications; slightly less for online applications). Neither the assessment nor our application support guarantees that a status of residence will be granted.
 
 Consultations in English and Spanish are handled in writing, by email or chat (LINE or WhatsApp). Consultations in Japanese are also available by video call.
 

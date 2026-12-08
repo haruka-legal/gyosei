@@ -193,13 +193,13 @@ Consúltenos antes de presentar la solicitud si:
 | Servicio | Tarifa |
 |---|---|
 | Revisión inicial de su situación y presupuesto | Gratuita |
-| Plan de investigación y orientación inicial | Desde 5,000 yenes |
+| Evaluación inicial de elegibilidad | Desde 5,000 yenes |
 | Certificado de Elegibilidad (traer a su cónyuge desde el extranjero) | 121,000 yenes |
 | Cambio de estatus de residencia | 121,000 yenes |
 | Prórroga del periodo de estancia | 55,000 yenes |
 | Apoyo con los trámites de matrimonio internacional | Desde 55,000 yenes |
 
-La revisión inicial de su situación y el presupuesto son gratuitos. Si necesita una evaluación detallada de los requisitos o de las posibilidades de su solicitud, la realizamos dentro del Plan de investigación y orientación inicial (de pago).<br>
+La revisión inicial de su situación y el presupuesto son gratuitos. Si necesita una evaluación detallada de los requisitos o de las posibilidades de su solicitud, la realizamos dentro de la Evaluación inicial de elegibilidad (de pago).<br>
 Pueden aplicarse honorarios adicionales según sus circunstancias. Le facilitaremos un presupuesto antes de formalizar la contratación de nuestros servicios.<br>
 La expedición del COE no está sujeta a tasas oficiales. Cuando se aprueba un cambio o una prórroga, se paga a inmigración una tasa oficial según el periodo de estancia concedido (de 18,000 a 75,000 yenes en ventanilla; las solicitudes en línea están sujetas a tasas oficiales más bajas). La solicitud de la visa en el extranjero y la obtención de certificados también pueden generar gastos.<br>
 Nuestros servicios no garantizan la obtención del estatus de residencia ni la aprobación de la prórroga.
@@ -207,7 +207,7 @@ Nuestros servicios no garantizan la obtención del estatus de residencia ni la a
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat. Las consultas en japonés también pueden hacerse por videollamada.
 
 Lo importante es explicar en los documentos, de forma clara y veraz, su relación y cómo vivirán en Japón.<br>
-HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional administrativo registrado en Japón) ubicado en Tokio. Ayudamos con los trámites de matrimonio internacional y preparamos los documentos de solicitud de la visa de cónyuge. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Ayudamos con los trámites de matrimonio internacional y preparamos los documentos de solicitud de la visa de cónyuge. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias
 
