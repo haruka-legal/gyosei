@@ -19,6 +19,7 @@ module.exports = [
   { title: "申請と雇ったあとの手続き", lead: "入管・ハローワーク", items: [
     ["zairyu-nintei-shomeisho", "在留資格認定証明書（海外から呼ぶ）"],
     ["zairyu-online-shinsei", "在留申請オンラインシステム"],
+    ["zairyu-koshin-kanri", "外国人社員の更新の管理"],
     ["zairyu-shinsa-kikan", "審査にかかる期間"],
     ["fukyoka-saishinsei", "不許可になったら（再申請）"],
     ["shuro-shikaku-shomeisho", "就労資格証明書（転職してきた人を雇う）"],
