@@ -22,6 +22,7 @@ module.exports = [
     ["zairyu-koshin-kanri", "外国人社員の更新の管理"],
     ["zairyu-shinsa-kikan", "審査にかかる期間"],
     ["fukyoka-saishinsei", "不許可になったら（再申請）"],
+    ["chuto-saiyo", "転職してきた外国人を雇う（中途採用）"],
     ["shuro-shikaku-shomeisho", "就労資格証明書（転職してきた人を雇う）"],
     ["gaikokujin-koyo-todokede", "雇ったあとの届出"],
   ]},
