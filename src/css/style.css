@@ -2038,7 +2038,6 @@ footer p.footer-souzoku a {
 
 .conclusion-box {
   background: var(--sky-light);
-  border-left: 4px solid var(--blue);
   border-radius: var(--radius);
   padding: 22px 24px;
   font-size: 16.5px;

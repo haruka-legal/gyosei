@@ -370,7 +370,7 @@ footer { background: #121213; color: var(--gray); text-align: center; font-size:
 .byline-link { text-decoration: underline; text-underline-offset: 3px; }
 .article-main { background: var(--paper); padding: 56px 0 80px; }
 .article-inner { max-width: 720px; margin: 0 auto; padding: 0 24px; }
-.conclusion-box { padding: 22px 24px; margin-bottom: 36px; border-left: 3px solid var(--ink); background: var(--mist); font-size: 17px; line-height: 2; }
+.conclusion-box { padding: 22px 24px; margin-bottom: 36px; background: var(--mist); font-size: 17px; line-height: 2; }
 .article-toc { margin: 8px 0 44px; padding: 22px 26px; border: 1px solid var(--line); }
 .article-toc-title { font-size: 15px; font-weight: 700; letter-spacing: .1em; margin-bottom: 8px; }
 .article-toc ol { list-style: decimal; padding-left: 1.4em; }

@@ -534,7 +534,7 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 @media (prefers-reduced-motion:reduce){.fab-contact{transition:none}}
 
 /* Guide summary box (replaces the 結論 / In short / En resumen label) */
-.guide-summary{background:var(--pale);border-left:4px solid var(--blue);border-radius:var(--radius);padding:18px 22px;margin:0 0 30px;}
+.guide-summary{background:var(--pale);border-radius:var(--radius);padding:18px 22px;margin:0 0 30px;}
 .guide-summary p{margin:0 !important;}
 /* Guide tables: 3+ columns become stacked cards on phones */
 @media(max-width:640px){
