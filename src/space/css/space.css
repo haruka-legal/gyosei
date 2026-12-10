@@ -27,7 +27,6 @@
   font-size: clamp(14px, 1.35vw, 17px); letter-spacing: .1em; line-height: 1.8;
   color: rgba(255,255,255,.92); margin: 0 0 clamp(18px, 3vh, 30px);
 }
-.hs-sub::before { content: ""; display: block; width: 40px; height: 1px; background: rgba(255,255,255,.55); margin: 0 auto clamp(16px, 2.6vh, 26px); }
 .hs-desc {
   font-family: 'Noto Sans JP', sans-serif; font-weight: 400;
   font-size: clamp(14px, 1.15vw, 15.5px); line-height: clamp(1.8, 0.25vh + 1.6, 2.1); letter-spacing: .04em;
@@ -63,8 +62,7 @@
   .hs-inner { padding: clamp(96px, 15svh, 140px) 22px 0; }
   .hs-title { font-size: clamp(28px, 8.6vw, 34px); line-height: 1.6; letter-spacing: .14em; padding-left: .14em; margin-bottom: 20px; }
   .hs-sub { letter-spacing: .06em; margin-bottom: 22px; }
-  .hs-sub::before { margin-bottom: 20px; }
-  .hs-desc { font-size: 13.5px; line-height: 2; margin-bottom: 32px; }
+    .hs-desc { font-size: 13.5px; line-height: 2; margin-bottom: 32px; }
   .hs-btns { flex-direction: column; gap: 10px; padding: 0 10px; }
   .hx-btn { width: 100%; }
   .hx-btn:not(.hx-btn--main) { background: rgba(0,8,24,.5); }
@@ -74,8 +72,7 @@
   .hero-moon { top: 78px; width: 22px; }
   .hs-title { font-size: 27px; margin-bottom: 14px; }
   .hs-sub { font-size: 13.5px; margin-bottom: 16px; }
-  .hs-sub::before { margin-bottom: 14px; }
-  .hs-desc { font-size: 13px; line-height: 1.85; margin-bottom: 22px; }
+    .hs-desc { font-size: 13px; line-height: 1.85; margin-bottom: 22px; }
   .hx-btn { padding: 11px 24px; }
 }
 
