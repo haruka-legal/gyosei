@@ -107,3 +107,19 @@
   .law-table td:last-child { font-size: 13.5px; color: var(--blue); }
   .law-table td:last-child::before { content: "窓口："; }
 }
+
+/* ---------- 拡大する宇宙ビジネス（数字のカード） ---------- */
+.market-section { padding: 88px 0; background: linear-gradient(180deg, #071832 0%, #0c2a56 100%); color: #fff; }
+.market-section .section-title { color: #fff; }
+.market-section .section-desc { color: rgba(255,255,255,.8); }
+.market-section .space-note { color: rgba(255,255,255,.8); }
+.market-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
+.market-card { background: rgba(255,255,255,.06); border: 1px solid rgba(159,196,235,.3); border-radius: 12px; padding: 26px 24px; display: flex; flex-direction: column; }
+.market-label { font-size: 14px; color: var(--sky); font-weight: 700; letter-spacing: .04em; margin-bottom: 8px; }
+.market-num { font-family: 'Noto Serif JP', serif; font-size: 40px; line-height: 1.3; color: #fff; margin-bottom: 14px; white-space: nowrap; }
+.market-num span { font-size: 18px; margin-left: 4px; }
+.market-num .market-arrow { font-size: 24px; margin: 0 6px; color: var(--sky); }
+.market-text { font-size: 15px; line-height: 1.9; color: rgba(255,255,255,.88); flex: 1; }
+.market-src { font-size: 12px; line-height: 1.7; color: rgba(255,255,255,.6); margin-top: 14px; }
+@media (max-width: 899px) { .market-grid { grid-template-columns: 1fr; } .market-num { font-size: 36px; } }
+@media (max-width: 680px) { .market-section { padding: 64px 0; } }
