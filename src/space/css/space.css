@@ -32,7 +32,7 @@
   font-size: clamp(14px, 1.15vw, 15.5px); line-height: clamp(1.8, 0.25vh + 1.6, 2.1); letter-spacing: .04em;
   color: rgba(255,255,255,.8); margin: 0 auto clamp(22px, 4vh, 44px); max-width: 640px;
 }
-.hs-line { display: inline-block; }
+.hs-item { display: block; }
 .hs-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .hx-btn {
   display: inline-flex; align-items: center; justify-content: center;
