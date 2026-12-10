@@ -43,6 +43,9 @@ jobs:
       - name: Build Fuei site
         run: npx @11ty/eleventy --config=.eleventy-fuei.js
 
+      - name: Build Space site
+        run: npx @11ty/eleventy --config=.eleventy-space.js
+
       - name: Build Minpaku blog (記事が1本以上あるときだけ)
         run: |
           if ls src/minpaku/articles/*.md >/dev/null 2>&1; then

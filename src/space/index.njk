@@ -1,0 +1,486 @@
+---
+layout: layouts/base.njk
+title: "宇宙ビジネスの許認可・外国人技術者の在留資格｜遥か行政書士事務所"
+description: "人工衛星の管理やロケットの打上げの許可（宇宙活動法）、衛星リモートセンシング法の許可・認定、無線局の免許、輸出管理の手続、海外から迎える技術者・研究者の在留資格、海外の宇宙関連企業の日本進出まで、宇宙ビジネスの行政手続をお手伝いします。千代田区（神保町・御茶ノ水）の行政書士事務所。全国・海外からのご相談に対応。"
+permalink: /
+navActive: top
+faq:
+  - q: "会社設立前や、事業の構想段階でも相談できますか？"
+    a: "はい。事業を始める前に、どのような許可や届出が必要になりそうか、いつ頃から準備を始めればよいかを確認するためのご相談もお受けしています。"
+  - q: "ロケットや人工衛星の技術的な書類も作ってもらえますか？"
+    a: "設計や安全性の評価など、技術的な判断が必要な部分は、事業者さまの技術担当の方が作成する資料や評価結果をもとにします。当事務所は、それらの資料を行政手続に必要な形に整理し、申請書類の作成や行政機関とのやり取りをお手伝いします。"
+  - q: "海外の企業からも依頼できますか？"
+    a: "はい。海外の企業からのご相談にも対応しています。英語でのやり取りは、メール・WhatsApp などの文章（テキスト）で承ります。ビデオ通話でのご相談は日本語のみとなります。"
+  - q: "相談は無料ですか？"
+    a: "初回のご相談は無料です。お話を伺い、必要になりそうな手続と費用の目安をご案内します。資料を確認したうえでの個別の調査・回答は「調査・回答プラン」（10,000円〜）となります。"
+  - q: "東京以外の企業でも依頼できますか？"
+    a: "はい。オンラインと郵送で、日本全国・海外からのご相談をお受けしています。射場や事業所など現地へ伺うことも可能です（交通費などの実費は別途いただきます）。"
+  - q: "契約書の作成や登記、税金の相談もできますか？"
+    a: "法律上の紛争や契約交渉は弁護士、会社の登記は司法書士、税務は税理士の業務のため、当事務所では行えません。必要な場合はその旨をお伝えし、専門家へご相談いただけるようご案内します。"
+---
+{% set root = page.url | relRoot %}
+
+<!-- ===================== HERO ===================== -->
+<section class="hero hero--space">
+  <div class="hero-content">
+    <p class="hero-eyebrow-space">SPACE BUSINESS SUPPORT</p>
+    <h1 class="hero-title serif">
+      <span class="hero-line">宇宙ビジネスの許認可・</span><br><span class="hero-line">外国人技術者の在留資格</span>
+    </h1>
+    <p class="hero-catch serif"><span>宇宙への挑戦を<br class="sp-only"><span class="pc-gap" aria-hidden="true"></span>手続きの面から支える</span></p>
+    <div class="hero-desc hero-desc--long">
+      <p><span class="hero-line">人工衛星の運用、ロケットの打上げ、衛星データの活用。</span><span class="hero-line">海外からの技術者の採用や、日本への進出。</span></p>
+      <p><span class="hero-line">宇宙ビジネスに関わる行政手続を、</span><span class="hero-line">ひとつの窓口でお手伝いします。</span></p>
+    </div>
+    <div class="hero-btns">
+      <a href="{{ site.lineUrl }}" class="btn-secondary btn-secondary-main" target="_blank" rel="noopener">
+        LINEで無料相談
+        <span class="btn-sub">24時間受付</span>
+      </a>
+      <a href="#contact" class="btn-secondary">フォームで相談</a>
+    </div>
+    <p class="hero-area"><span class="hero-line">千代田区（神保町・御茶ノ水）の行政書士事務所です。</span><br><span class="hero-line">日本全国・海外からのご相談に対応しています。</span><span class="hero-line">English inquiries are welcome by email or chat.</span></p>
+    <a href="#services" class="hero-services-link">
+      業務内容を見る
+      <span class="hero-services-icon">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== WORRIES ===================== -->
+<div class="worries-section" id="worries">
+  <div class="container reveal">
+    <h2 class="section-title">このようなお悩みはありませんか？</h2>
+    <p class="section-desc" style="margin-bottom:36px">事業の構想段階からご相談いただけます。</p>
+
+    <div class="tab-buttons" role="tablist">
+      <button class="tab-btn active" onclick="switchTab('domestic')" id="tab-domestic" role="tab" aria-selected="true">国内の宇宙関連企業・<br class="sp-only">スタートアップ</button>
+      <button class="tab-btn" onclick="switchTab('overseas')" id="tab-overseas" role="tab" aria-selected="false">日本に進出したい<br class="sp-only">海外の宇宙関連企業</button>
+    </div>
+
+    <div id="panel-domestic" class="tab-panel active" role="tabpanel">
+      <div class="worries-grid">
+        <div class="worry-item">人工衛星を打ち上げる予定だが、どの許可がいつまでに必要かわからない</div>
+        <div class="worry-item">ロケットの試験打上げを計画している。宇宙活動法の改正で何が変わるのか知りたい</div>
+        <div class="worry-item">地球観測衛星のデータを扱う事業を始めたい。衛星リモートセンシング法の手続が不安</div>
+        <div class="worry-item">衛星や地上局の電波の手続を、何から進めればよいかわからない</div>
+        <div class="worry-item">部品や技術を海外に出すときに、輸出の許可が必要か確認したい</div>
+        <div class="worry-item">海外から技術者・研究者を採用したいが、在留資格の手続がわからない</div>
+      </div>
+    </div>
+    <div id="panel-overseas" class="tab-panel" role="tabpanel">
+      <div class="worries-grid">
+        <div class="worry-item">日本に拠点を設けたいが、会社設立と在留資格の手続の流れを知りたい</div>
+        <div class="worry-item">日本の射場や地上局を使いたい。日本でどのような許可が必要か確認したい</div>
+        <div class="worry-item">本国の社員を日本の拠点に派遣したい（企業内転勤など）</div>
+        <div class="worry-item">日本の宇宙関連企業との協業にあたり、必要な行政手続を整理したい</div>
+        <div class="worry-item">日本語での申請書類の作成や、行政機関とのやり取りを任せたい</div>
+        <div class="worry-item">英語で、メールやチャットで相談したい</div>
+      </div>
+    </div>
+
+    <div class="section-cta-wrap">
+      <a href="{{ site.lineUrl }}" class="btn-navy" target="_blank" rel="noopener">
+        まずは無料でお問い合わせ
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== FEATURES ===================== -->
+<div class="features-section" id="features">
+  <div class="container reveal">
+    <h2 class="section-title">当事務所の特徴</h2>
+    <ol class="ft-list">
+      <li class="ft-item"><span class="ft-num">01</span><h3 class="ft-title">許認可と在留資格を、ひとつの窓口で</h3><p class="ft-body">事業の許可・認定と、海外から迎える技術者や経営者の在留資格。別々に依頼しがちな手続を、まとめてご相談いただけます。</p></li>
+      <li class="ft-item"><span class="ft-num">02</span><h3 class="ft-title">海外の企業にも、英語の文章で対応</h3><p class="ft-body">英語でのやり取りは、メール・WhatsApp・LINEなどの文章で承ります。時差のある海外の企業とも、記録の残る形で進められます。</p></li>
+      <li class="ft-item"><span class="ft-num">03</span><h3 class="ft-title">事業の構想段階から相談できます</h3><p class="ft-body">「この計画にはどの手続が必要か」「いつから準備すればよいか」といった段階から、一緒に整理します。</p></li>
+      <li class="ft-item"><span class="ft-num">04</span><h3 class="ft-title">24時間受付、すばやくお返事</h3><p class="ft-body">LINE・WhatsApp・お問い合わせフォームは24時間受付。原則24時間以内にお返事します。</p></li>
+    </ol>
+  </div>
+</div>
+
+<!-- ===================== SERVICES ===================== -->
+<div class="services-section" id="services">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">業務内容</h2>
+      <p class="section-desc">宇宙ビジネスに関わる許可・認定から、海外の人材と企業の受け入れまで。</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2c3 2.5 4.5 6 4.5 10.5L12 17l-4.5-4.5C7.5 8 9 4.5 12 2z"/><path d="M7.5 12.5L5 15l2 2"/><path d="M16.5 12.5L19 15l-2 2"/><path d="M10 19.5l2 2.5 2-2.5"/><circle cx="12" cy="9" r="1.5"/></svg>
+        </div>
+        <div class="service-name">ロケットの打上げ・人工衛星の管理の許可</div>
+        <div class="service-desc">宇宙活動法に基づく打上げの許可、人工衛星の管理の許可、ロケットの型式認定・打上げ施設の適合認定などの申請をお手伝いします。</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+        </div>
+        <div class="service-name">衛星リモートセンシングの許可・認定</div>
+        <div class="service-desc">地球観測衛星の装置を国内から操作する場合の使用許可や、衛星の観測データ（記録）を扱う事業者の認定の申請をお手伝いします。</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M5 19a9 9 0 0 1 0-14"/><path d="M8.5 15.5a4 4 0 0 1 0-7"/><circle cx="12" cy="12" r="1.5"/><path d="M15.5 8.5a4 4 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/></svg>
+        </div>
+        <div class="service-name">衛星・地上局の無線局の免許</div>
+        <div class="service-desc">人工衛星と通信する地上局（地球局）や、衛星に設ける無線局（人工衛星局）の免許申請など、電波法の手続をお手伝いします。</div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 12h18"/></svg>
+        </div>
+        <div class="service-name">輸出管理（外為法）の手続</div>
+        <div class="service-desc">人工衛星やロケットの部品・技術を海外へ出す場合や、外国の技術者に技術を提供する場合の、輸出許可・役務取引許可の申請をお手伝いします。</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg>
+        </div>
+        <div class="service-name">外国人技術者・研究者の在留資格</div>
+        <div class="service-desc">海外から技術者や研究者を採用する場合の「技術・人文知識・国際業務」「高度専門職」などの在留資格の手続をお手伝いします。</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>
+        </div>
+        <div class="service-name">海外の宇宙関連企業の日本進出</div>
+        <div class="service-desc">日本での会社設立（定款の作成）、経営者の「経営・管理」、社員を派遣する「企業内転勤」の在留資格など、進出に必要な手続をお手伝いします。</div>
+      </div>
+    </div>
+
+    <p class="space-note reveal">ロケットや人工衛星の設計、安全性の評価など、技術的な判断が必要な部分は、事業者さまの技術担当の方が作成する資料や評価結果をもとに、行政手続に必要な書類の準備を進めます。</p>
+
+    <div class="fee-note-box reveal" style="margin-top:24px">
+      <strong>行政書士が対応できない業務について</strong><br>
+      法律上の紛争や契約交渉は弁護士、会社の登記は司法書士、税務は税理士の業務です。これらが必要な場合は、その旨をお伝えし、専門家へご相談いただけるようご案内します。
+    </div>
+  </div>
+</div>
+
+<!-- ===================== LAW ===================== -->
+<div class="law-section" id="law">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">宇宙ビジネスに関わる主な法律と手続</h2>
+      <p class="section-desc">事業の内容によって、関わる法律と窓口になる行政機関が変わります。</p>
+    </div>
+    <div class="law-table-wrap reveal">
+      <table class="fees-table law-table">
+        <thead>
+          <tr><th>法律</th><th>主な手続</th><th>窓口</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>宇宙活動法</td><td>ロケットの打上げの許可、人工衛星の管理の許可、ロケットの型式認定、打上げ施設の適合認定</td><td>内閣府</td></tr>
+          <tr><td>衛星リモートセンシング法</td><td>衛星リモートセンシング装置の使用の許可、衛星リモートセンシング記録を取り扱う者の認定</td><td>内閣府</td></tr>
+          <tr><td>電波法</td><td>人工衛星局・地球局などの無線局の免許</td><td>総務省</td></tr>
+          <tr><td>外国為替及び外国貿易法（外為法）</td><td>貨物の輸出許可、技術の提供（役務取引）の許可</td><td>経済産業省</td></tr>
+          <tr><td>出入国管理及び難民認定法（入管法）</td><td>外国人技術者・研究者・経営者などの在留資格の手続</td><td>出入国在留管理庁</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="space-note reveal">このほか、事業の内容によって別の許可や届出が必要になる場合があります。必要な手続は、事業計画を伺ったうえでご案内します。</p>
+
+    <div class="law-news reveal">
+      <p class="law-news-label">2026年6月 宇宙活動法の改正</p>
+      <p>2026年6月17日に宇宙活動法の改正法が公布されました。改正部分は、公布の日から1年以内に施行されます。</p>
+      <p>今回の改正では、ダミーの搭載物を載せた開発段階の試験打上げなど、人工衛星の搭載や分離を伴わないロケットの打上げも許可の対象に加わります。法律の名前も「宇宙ロケットの打上げ及び特定人工衛星の管理に関する法律」に変わります。</p>
+      <p>現在、施行規則や審査基準、ガイドラインの改正に向けた検討も進んでいます。当事務所では、こうした改正の動きを踏まえて、事業計画に合わせた手続の準備をお手伝いします。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== FLOW ===================== -->
+<div class="flow-section" id="flow">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">ご相談から受任までの流れ</h2>
+      <p class="section-desc">はじめての方も、お気軽にご連絡ください。</p>
+    </div>
+
+    <div class="flow-steps">
+
+      <div class="flow-step reveal reveal-delay-1">
+        <div class="flow-step-header">
+          <div class="flow-num">01</div>
+          <div class="flow-step-title">LINE・WhatsApp・お問い合わせフォームよりご連絡</div>
+        </div>
+        <div class="flow-step-body">
+          <p class="flow-text">お問い合わせと初回のご相談は無料です。以下のいずれかからご連絡ください。</p>
+          <ul class="flow-list">
+            <li><a href="{{ site.lineUrl }}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">LINE</a></li>
+            <li><a href="{{ site.whatsappUrl }}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">WhatsApp</a>（英語の方はこちらが便利です）</li>
+            <li><a href="#contact" style="color:var(--blue);font-weight:700">お問い合わせフォーム</a></li>
+          </ul>
+          <p class="flow-text">事業の内容、計画の時期、ご相談になりたい手続など、わかる範囲でお知らせください。</p>
+          <p class="flow-note">※ この段階では正式な回答・判断は行っておりません</p>
+        </div>
+      </div>
+
+      <div class="flow-connector reveal"></div>
+
+      <div class="flow-step reveal reveal-delay-1">
+        <div class="flow-step-header">
+          <div class="flow-num">02</div>
+          <div class="flow-step-title">内容確認</div>
+        </div>
+        <div class="flow-step-body">
+          <p class="flow-text">いただいた内容をもとに、以下を確認いたします。</p>
+          <ul class="flow-list">
+            <li>当事務所で対応できる内容か</li>
+            <li>契約交渉・登記・税務など、他の専門家の対応が必要な内容が含まれていないか</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="flow-connector reveal"></div>
+
+      <div class="flow-step reveal reveal-delay-1">
+        <div class="flow-step-header">
+          <div class="flow-num">03</div>
+          <div class="flow-step-title">調査・回答プラン</div>
+          <div class="flow-price-badge">10,000円〜</div>
+        </div>
+        <div class="flow-step-body">
+          <p class="flow-text">事業計画や資料を確認し、必要になる手続・提出先・準備の時期などを整理してご案内いたします。必要に応じて、オンライン会議（Google Meet・Zoom）やお電話で追加の確認を行う場合があります（ビデオ通話・お電話は日本語のみ）。</p>
+          <div class="flow-notes">
+            <p>※ 本プランは事前決済制となります</p>
+            <p>※ 内容に応じて個別見積となる場合があります（ご依頼前に金額をお伝えします）</p>
+            <p>※ 当事務所で対応困難と判断した場合は返金いたします</p>
+            <p>※ 優先対応をご希望の場合は、10,000円〜の追加料金がかかります（対応可能な場合に限ります）</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flow-connector reveal"></div>
+
+      <div class="flow-step flow-step-final reveal reveal-delay-1">
+        <div class="flow-step-header">
+          <div class="flow-num">04</div>
+          <div class="flow-step-title">正式受任</div>
+        </div>
+        <div class="flow-step-body">
+          <p class="flow-text">申請書類の作成などをご希望の場合は、業務の範囲・期間・費用をご案内したうえで、正式にご依頼を承ります。</p>
+          <p class="flow-text" style="color:var(--text-mid);font-size:14px;margin-top:8px;">調査結果をお送りした日から3か月以内に同じ案件を正式にご依頼いただいた場合は、調査・回答プランの料金のうち5,000円を当事務所の報酬から差し引きます。</p>
+          <div class="flow-infobox">
+            <div class="flow-infobox-label">ご確認事項</div>
+            <ul class="flow-list">
+              <li>正確なご案内のため、ご回答までお時間をいただく場合があります</li>
+              <li>内容に応じて追加の資料をお願いする場合があります</li>
+              <li>継続的な無料相談は承っておりません</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="section-cta-wrap cta-pair reveal">
+      <a href="{{ site.lineUrl }}" class="btn-navy" target="_blank" rel="noopener">
+        LINEで相談する
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#contact" class="btn-outline-navy">フォームで相談する</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== FEES ==================== -->
+<div class="fees-section" id="fees">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">料金のご案内</h2>
+      <p class="section-desc">事業の内容と業務の範囲に応じて、お引き受けする前にお見積りします。</p>
+    </div>
+
+    <div class="fees-category reveal">
+      <h3 class="fees-cat-title">ご相談・調査</h3>
+      <table class="fees-table">
+        <thead><tr><th>業務</th><th>料金</th></tr></thead>
+        <tbody>
+          <tr><td>初回のご相談（お話を伺い、必要になりそうな手続と費用の目安をご案内）</td><td>無料</td></tr>
+          <tr><td>調査・回答プラン（資料を確認して、必要な手続・準備の時期などを整理）</td><td>¥10,000〜</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="fees-category reveal">
+      <h3 class="fees-cat-title">許認可・在留資格の手続</h3>
+      <table class="fees-table">
+        <thead><tr><th>業務</th><th>料金</th></tr></thead>
+        <tbody>
+          <tr><td>宇宙活動法の許可・認定の申請</td><td>お見積り</td></tr>
+          <tr><td>衛星リモートセンシング法の許可・認定の申請</td><td>お見積り</td></tr>
+          <tr><td>無線局の免許申請</td><td>お見積り</td></tr>
+          <tr><td>輸出許可・役務取引許可の申請</td><td>お見積り</td></tr>
+          <tr><td>外国人技術者・研究者・経営者の在留資格</td><td><a href="{{ site.internationalUrl }}#fees" style="color:var(--blue);text-decoration:underline">ビザの料金表</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="fee-note-box reveal">
+      <strong>【共通事項】</strong><br>
+      ・料金：表示の金額が報酬のお支払い総額です（消費税はかかりません）<br>
+      ・お支払い：報酬は業務に着手する前にお支払いいただきます（銀行振込）。振込先はお見積り・請求書でご案内します<br>
+      ・別途実費：官公署に支払う手数料・証明書の取得費用・郵送料・翻訳を外部に依頼する場合の費用など（事前にお見積りします）<br>
+      ・海外からのお支払い：送金手数料はご依頼者さまのご負担となります<br>
+      ・訪問の費用：オンライン・永田町の面談室でのご相談は不要です。訪問の場合、東京都内は交通費の実費、東京都外は交通費の実費と日当、日帰りが難しい遠方・海外は宿泊費の実費もいただきます（事前にお見積りします）
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ARTICLES ===================== -->
+<div class="articles-section" id="articles">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">お役立ち記事</h2>
+      <p class="section-desc">宇宙ビジネスに関わる法律や手続を、はじめての方にもわかりやすく解説します。</p>
+    </div>
+    {% if collections.articles.length %}
+    <ul class="post-list">
+      {% for article in collections.articles | slice(0, 6) %}
+      <li class="post-item">
+        <a href="{{ root }}{{ article.url | noLeadSlash }}">
+          <span class="post-meta"><time datetime="{{ article.data.datePublished | isoDate }}">{{ article.data.datePublished | cardDate }}</time>{% if article.data.category %}<span class="post-cat">{{ article.data.category }}</span>{% endif %}</span>
+          <span class="post-title">{{ article.data.title }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <div style="text-align:center;margin-top:32px;">
+      <a href="{{ root }}articles/" class="btn-outline-navy" style="display:inline-flex;align-items:center;gap:6px;">
+        過去の記事はこちら
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    {% else %}
+    <p class="section-desc" style="text-align:center;margin-top:24px">記事は準備中です。</p>
+    {% endif %}
+  </div>
+</div>
+
+<!-- ===================== PROFILE ===================== -->
+<section class="profile-section" id="profile">
+  <div class="profile-inner">
+    <div class="profile-content reveal">
+      <h2 class="section-title">代表挨拶</h2>
+      <div class="profile-name">岸 はるか</div>
+      <div class="profile-role">遥か行政書士事務所 代表行政書士</div>
+      <div class="profile-reg">{{ site.representative.association }} 所属{% if site.representative.registrationNumber %}　登録番号 第{{ site.representative.registrationNumber }}号{% endif %}</div>
+
+      <div class="profile-split">
+        <div class="profile-img-wrap single reveal reveal-delay-1">
+          <div class="profile-photo-item main">
+            <img src="{{ root }}images/profile_main.jpg" alt="岸はるか 代表行政書士 遥か行政書士事務所" width="600" height="800" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <p class="profile-desc">
+          はじめまして。代表の岸です。<br><br>
+          宇宙ビジネスは、ロケットや人工衛星の技術だけで成り立っているわけではありません。打上げや衛星の運用の許可、電波の免許、輸出の管理、そして海外から迎える技術者の在留資格。多くの行政手続が、その挑戦を支えています。<br><br>
+          2026年には宇宙活動法が改正され、制度も大きく動いています。新しい分野だからこそ、手続の全体像が見えにくく、何から始めればよいか迷われる方も多いはずです。<br><br>
+          当事務所は、外国人の在留資格を中心とする国際業務に取り組んでいます。その経験を活かし、国内の事業者さまにも、日本に進出する海外の企業さまにも、手続の面から事業を支える存在でありたいと思っています。<br><br>
+          技術の挑戦に集中していただけるよう、誠実にお手伝いしてまいります。
+        </p>
+      </div>
+
+      <details class="profile-quote">
+        <summary class="profile-quote-label">事務所名「遥か」に込めた思い</summary>
+        <p class="profile-quote-text">
+          「はるか」は、私自身の名前でもあります。<em>両親から「広い心を持った子に」という願いを込めてつけてもらいました。</em>遠くまで広がる海や大地、そして宇宙。「遥か」という言葉には、果てしない広がりを感じさせるものがあり、私はこの言葉をとても気に入っています。<br><br>
+          受け継いだものを大切にしながら、人と人、過去と未来をつなぐ。受け継ぎ、つなぎ、遥か未来へ。それが、遥か行政書士事務所の理念です。
+        </p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACCESS ===================== -->
+<div class="access-section" id="access" style="padding-top:56px;padding-bottom:56px;">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">事務所案内</h2>
+    </div>
+    <div class="reveal reveal-delay-1" style="max-width:640px;">
+      <p class="access-label">事務所名</p>
+      <p class="access-hours">遥か行政書士事務所<br><span style="font-size:14px;color:var(--text-light)">HARUKA Gyoseishoshi Office</span></p>
+      <p class="access-label">代表</p>
+      <p class="access-hours">行政書士　岸 はるか<br>
+        <span style="font-size:14px;color:var(--text-light)">{{ site.representative.association }} 所属{% if site.representative.registrationNumber %}　登録番号 第{{ site.representative.registrationNumber }}号{% endif %}</span></p>
+      <p class="access-label">所在地</p>
+      <p class="access-hours">{{ site.address }}</p>
+      <p class="access-label">対応エリア</p>
+      <p class="access-hours">千代田区の神保町・御茶ノ水を拠点に、日本全国・海外からのご相談を承ります。<br><br>ご相談は、次の3つの方法から選べます。<br>
+        ・オンライン（全国・海外から。英語は文章でのやり取りのみ）<br>
+        ・永田町駅近くの面談室で対面（他社オフィスの一室をお借りしています。事前予約制）<br>
+        ・ご指定の場所へ訪問（射場・事業所など。遠方・海外もご相談ください）<br>
+        <span style="font-size:14px;color:var(--text-light)">訪問の場合は、交通費などの実費を別途いただきます（くわしくは<a href="#fees">料金</a>をご覧ください）。</span></p>
+      <p class="access-label">営業時間・連絡先</p>
+      <p class="access-hours">
+        LINE・WhatsApp・お問い合わせフォーム：24時間365日受付<br>
+        <span style="font-size:14px;color:var(--text-light)">（原則24時間以内に返信いたします）</span><br>
+        メール：<a href="mailto:info@haruka-legal.com" style="color:inherit;text-decoration:underline;text-underline-offset:3px">info@haruka-legal.com</a>
+      </p>
+      <p class="access-label" style="margin-top:28px">ホームページ</p>
+      <p class="access-hours"><a href="https://haruka-legal.com/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">https://haruka-legal.com/</a><br>
+        <span style="font-size:14px;color:var(--text-light)">（国際業務・相続・風俗営業許可・宇宙ビジネス支援の各サイトの入口です）</span></p>
+      <a href="{{ site.lineUrl }}" class="btn-navy" target="_blank" rel="noopener" style="display:inline-flex;margin-top:16px">
+        無料でお問い合わせ
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== FAQ ===================== -->
+<div class="faq-section" id="faq">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">よくあるご質問</h2>
+      <p class="section-desc">お問い合わせ前にご確認ください。</p>
+    </div>
+    <div class="faq-list reveal reveal-delay-1">
+      {% for item in faq %}
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+          <span>{{ item.q }}</span>
+          <svg class="faq-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">
+          <p>{{ item.a }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <h2 class="section-title">お問い合わせ</h2>
+      <p class="contact-desc"><strong>LINE・WhatsApp・フォームから、お気軽にどうぞ。</strong><br>お問い合わせ・初回のご相談は無料です。24時間受付。<br><span style="font-size:14px">English inquiries: please contact us via WhatsApp or the form below.</span></p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px">
+        <a href="{{ site.lineUrl }}" target="_blank" rel="noopener" class="btn-navy" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#06c755,#00a040);box-shadow:0 4px 16px rgba(6,199,85,.3)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 5.92 2 10.72c0 3.1 1.7 5.84 4.3 7.52l-.7 2.62 2.92-1.44c1.1.3 2.27.46 3.48.46 5.52 0 10-3.92 10-8.72S17.52 2 12 2z"/></svg>
+          LINEで無料相談
+        </a>
+        <a href="{{ site.whatsappUrl }}" target="_blank" rel="noopener" class="btn-navy" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#25d366,#128c7e);box-shadow:0 4px 16px rgba(37,211,102,.3)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="form-wrap reveal reveal-delay-1">
+      <div class="hk-form" data-hk-lang="ja" data-topic="uchu" data-site="space"></div>
+      <noscript><p>フォームを表示できません。<a href="mailto:info@haruka-legal.com">info@haruka-legal.com</a> までメールでご連絡ください。</p></noscript>
+      <p class="form-footer">お問い合わせ後、原則24時間以内にメールにてご返信いたします。</p>
+    </div>
+  </div>
+</section>

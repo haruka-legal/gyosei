@@ -1,0 +1,46 @@
+---
+layout: layouts/base.njk
+title: "宇宙ビジネスのお役立ち記事一覧"
+description: "宇宙活動法・衛星リモートセンシング法などの許可や認定、電波・輸出管理の手続、外国人技術者の在留資格、海外の宇宙関連企業の日本進出について、はじめての方にもわかりやすく解説した記事の一覧です。"
+permalink: /articles/
+navActive: articles
+---
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":{{ title | dump | safe }},"description":{{ description | dump | safe }},"url":"{{ site.url }}/articles/","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"遥か行政書士事務所","url":"{{ site.url }}/"},"mainEntity":{"@type":"ItemList","numberOfItems":{{ collections.articles.length }},"itemListElement":[{% for article in collections.articles %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ article.url }}","name":{{ article.data.title | dump | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"お役立ち記事一覧","item":"{{ site.url }}/articles/"}]}
+</script>
+
+{% set root = page.url | relRoot %}
+<div class="article-hero">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="{{ root }}">トップ</a> ／ お役立ち記事一覧
+    </div>
+    <h1 class="article-hero-title">お役立ち記事一覧</h1>
+    <div class="article-hero-meta">
+      <span>宇宙ビジネスに関わる法律や手続を、はじめての方にもわかりやすく解説しています。</span>
+    </div>
+  </div>
+</div>
+
+<div class="services-section" id="articles">
+  <div class="container">
+    {% if collections.articles.length %}
+    <ul class="post-list post-list--full">
+      {% for article in collections.articles %}
+      <li class="post-item">
+        <a href="{{ root }}{{ article.url | noLeadSlash }}">
+          <span class="post-meta"><time datetime="{{ article.data.datePublished | isoDate }}">{{ article.data.datePublished | cardDate }}</time>{% if article.data.category %}<span class="post-cat">{{ article.data.category }}</span>{% endif %}</span>
+          <span class="post-title">{{ article.data.title }}</span>
+          {% if article.data.description %}<span class="post-desc">{{ article.data.description }}</span>{% endif %}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="section-desc" style="text-align:center">記事は準備中です。</p>
+    {% endif %}
+  </div>
+</div>

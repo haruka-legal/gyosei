@@ -1,0 +1,109 @@
+/* =========================================================
+   宇宙ビジネス支援サイトだけの上書き（style.css は相続サイトと同じ型）
+   色は 紺・青・水色・白・黒 のみ（金色・黄色は使わない）
+   ========================================================= */
+
+/* ---------- ヒーロー：夜空の紺＋地球の写真＋小さな星 ---------- */
+.hero.hero--space {
+  background: #030b1c url("/images/uchu.jpg") center 62% / cover no-repeat;
+}
+.hero.hero--space::before {
+  display: block;
+  background: linear-gradient(180deg,
+    rgba(3,10,26,.92) 0%,
+    rgba(5,18,44,.84) 45%,
+    rgba(8,30,70,.70) 80%,
+    rgba(10,40,90,.62) 100%);
+}
+.hero.hero--space::after {
+  display: block;
+  background-image:
+    radial-gradient(1px 1px at 8% 14%, rgba(255,255,255,.9), transparent 60%),
+    radial-gradient(1px 1px at 22% 32%, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 37% 9%, rgba(255,255,255,.85), transparent 60%),
+    radial-gradient(1px 1px at 52% 22%, rgba(255,255,255,.6), transparent 60%),
+    radial-gradient(1px 1px at 64% 6%, rgba(255,255,255,.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 78% 18%, rgba(255,255,255,.9), transparent 60%),
+    radial-gradient(1px 1px at 91% 30%, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(1px 1px at 14% 58%, rgba(255,255,255,.5), transparent 60%),
+    radial-gradient(1px 1px at 86% 54%, rgba(255,255,255,.55), transparent 60%),
+    radial-gradient(1px 1px at 46% 44%, rgba(255,255,255,.45), transparent 60%),
+    radial-gradient(ellipse 70% 45% at 50% 40%, rgba(74,176,232,.10), transparent 65%);
+}
+.hero-eyebrow-space {
+  font-size: 13px;
+  letter-spacing: .32em;
+  color: var(--sky);
+  margin: 0 auto 20px;
+  text-align: center;
+}
+.hero--space .hero-title { color: #fff; text-shadow: 0 2px 24px rgba(0,0,0,.45); }
+.hero--space .hero-catch { color: #cfe6fb; }
+.hero--space .hero-desc--long {
+  background: rgba(3,12,32,.55);
+  border-color: rgba(159,196,235,.45);
+  outline-color: rgba(159,196,235,.45);
+  color: rgba(255,255,255,.92);
+  backdrop-filter: blur(2px);
+}
+.hero--space .hero-area { color: rgba(255,255,255,.78); }
+.hero--space .btn-secondary { background: transparent; color: #fff; border-color: rgba(255,255,255,.7); }
+.hero--space .btn-secondary:hover { background: rgba(255,255,255,.10); border-color: #fff; }
+.hero--space .btn-secondary-main { background: var(--blue); border-color: var(--blue); color: #fff; }
+.hero--space .btn-secondary-main:hover { background: var(--sky); border-color: var(--sky); }
+.hero--space .hero-services-link { color: #fff; border-color: rgba(255,255,255,.4); }
+.hero--space .hero-services-link:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+.hero--space .hero-services-icon { background: var(--blue); }
+.hero-content > .hero-eyebrow-space { animation-name: heroFade; animation-delay: 0s; }
+
+/* ---------- 法律の一覧 ---------- */
+.law-section { padding: 88px 0; background: var(--off-white); }
+.law-table-wrap { background: #fff; border-radius: 12px; box-shadow: var(--shadow-sm); padding: 8px 4px; overflow-x: auto; }
+.law-table td:first-child { font-weight: 700; color: var(--navy); white-space: normal; min-width: 9em; }
+.law-table td:last-child { white-space: nowrap; font-weight: 500; color: var(--text-mid); }
+.law-news {
+  margin-top: 40px;
+  background: linear-gradient(135deg, #071832 0%, #0f2f60 100%);
+  color: rgba(255,255,255,.92);
+  border-radius: 12px;
+  padding: 28px 30px;
+  line-height: 1.9;
+  font-size: 16px;
+}
+.law-news p { margin: 0 0 12px; }
+.law-news p:last-child { margin-bottom: 0; }
+.law-news-label { display: inline-block; font-weight: 700; color: #fff; border-bottom: 2px solid var(--sky); padding-bottom: 4px; margin-bottom: 16px !important; letter-spacing: .04em; }
+
+.space-note { font-size: 15px; color: var(--text-light); line-height: 1.9; margin-top: 24px; }
+
+@media (max-width: 680px) {
+  .law-section { padding: 64px 0; }
+  .law-table { font-size: 14.5px; }
+  .law-table td, .law-table th { padding: 10px; }
+  .law-news { padding: 22px 18px; font-size: 15px; }
+}
+
+/* ---------- 業務内容：6枚を3列×2段に（相続サイトは5枚の並び） ---------- */
+@media (min-width: 900px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 600px) and (max-width: 899px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---------- スマホ：ヒーローの長い行が画面からはみ出さないよう折り返す ---------- */
+@media (max-width: 680px) {
+  .hero--space .hero-desc--long .hero-line,
+  .hero--space .hero-area .hero-line { white-space: normal; display: inline; }
+  .hero--space .hero-desc--long { padding: 22px 16px; font-size: 15.5px; text-align: left; }
+  .hero--space .hero-area { font-size: 13.5px; padding: 0 8px; }
+}
+
+/* ---------- スマホ：法律の表は1件ずつ縦に積む ---------- */
+@media (max-width: 680px) {
+  .law-table-wrap { padding: 4px 0; overflow: visible; }
+  .law-table thead { display: none; }
+  .law-table, .law-table tbody, .law-table tr, .law-table td { display: block; width: 100%; }
+  .law-table tr { padding: 14px 16px; border-bottom: 1px solid rgba(26,106,181,.12); }
+  .law-table tr:last-child { border-bottom: none; }
+  .law-table td { padding: 2px 0 !important; border: none !important; white-space: normal !important; min-width: 0 !important; }
+  .law-table td:first-child { font-size: 16px; margin-bottom: 4px; }
+  .law-table td:last-child { font-size: 13.5px; color: var(--blue); }
+  .law-table td:last-child::before { content: "窓口："; }
+}
