@@ -3,39 +3,80 @@
    色は 紺・青・水色・白・黒 のみ（金色・黄色は使わない）
    ========================================================= */
 
-/* ---------- ヒーロー：NASAの写真（PCは横長、スマホは縦長）＋白い文字 ---------- */
+/* ---------- ファーストビュー：宇宙の暗闇＋画面下部の地球（NASA）＋静かな中央揃えの文字 ---------- */
 .hero.hero--space {
-  background: #000 url("../images/hero-pc.jpg") center bottom / cover no-repeat;
+  background: #000 url("../images/hero-pc.jpg") center top / cover no-repeat;
   min-height: 100vh;
+  display: flex; align-items: flex-start; justify-content: center;
 }
-.hero.hero--space::before { display: block; background: linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 45%); }
+.hero.hero--space::before { display: block; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.1) 45%, rgba(0,0,0,0) 60%); }
 .hero.hero--space::after { display: none; }
-.hero--space .hero-content { padding: 170px 24px 280px; }
-.hero-eyebrow-space { font-size: 12.5px; letter-spacing: .42em; color: rgba(255,255,255,.85); margin: 0 auto 26px; text-align: center; }
-.hero--space .hero-title { color: #fff; font-weight: 300; text-shadow: 0 2px 24px rgba(0,0,0,.5); margin-bottom: 18px; }
-.hero--space .hero-title b { font-weight: 700; }
-.hero--space .hero-catch { display: block; color: rgba(255,255,255,.9); font-size: clamp(15px, 1.6vw, 18px); letter-spacing: .2em; margin: 0 auto 44px; }
+.hs-inner {
+  position: relative; z-index: 2; width: 100%; max-width: 920px; margin: 0 auto;
+  padding: clamp(84px, 13vh, 220px) 24px 0;
+  text-align: center; color: #fff;
+}
+.hs-title {
+  font-family: 'Noto Serif JP', serif; font-weight: 400;
+  font-size: clamp(32px, min(4.4vw, 6.4vh), 64px); line-height: 1.5;
+  letter-spacing: .14em; color: #fff; margin: 0 0 clamp(16px, 2.8vh, 28px);
+  padding-left: .14em; /* 字間の分だけ中央をそろえる */
+}
+.hs-sub {
+  font-family: 'Noto Sans JP', sans-serif; font-weight: 500;
+  font-size: clamp(14px, 1.35vw, 17px); letter-spacing: .1em; line-height: 1.8;
+  color: rgba(255,255,255,.92); margin: 0 0 clamp(18px, 3vh, 30px);
+}
+.hs-sub::before { content: ""; display: block; width: 40px; height: 1px; background: rgba(255,255,255,.55); margin: 0 auto clamp(16px, 2.6vh, 26px); }
+.hs-desc {
+  font-family: 'Noto Sans JP', sans-serif; font-weight: 400;
+  font-size: clamp(14px, 1.15vw, 15.5px); line-height: clamp(1.8, 0.25vh + 1.6, 2.1); letter-spacing: .04em;
+  color: rgba(255,255,255,.8); margin: 0 auto clamp(22px, 4vh, 44px); max-width: 640px;
+}
+.hs-line { display: inline-block; }
+.hs-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .hx-btn {
   display: inline-flex; align-items: center; justify-content: center;
-  min-width: 190px; padding: 16px 32px; border-radius: 2px;
-  font-size: 15px; font-weight: 700; letter-spacing: .06em;
-  border: 1.5px solid rgba(255,255,255,.85); color: #fff; background: rgba(0,0,0,.15);
-  transition: background var(--transition), color var(--transition);
+  min-width: 190px; padding: clamp(11px, 1.7vh, 15px) 32px; border-radius: 2px;
+  font-family: 'Noto Sans JP', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: .08em;
+  border: 1px solid rgba(255,255,255,.7); color: #fff; background: transparent;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
 }
-.hx-btn:hover { background: rgba(255,255,255,.12); }
+.hx-btn:hover { background: rgba(255,255,255,.08); border-color: #fff; }
 .hx-btn--main { background: #fff; color: #0a1f40; border-color: #fff; }
-.hx-btn--main:hover { background: #daf0fb; color: #0a1f40; }
-.hero-moon { position: absolute; z-index: 1; right: 13%; top: 230px; width: clamp(44px, 4.2vw, 72px); height: auto; border-radius: 50%; pointer-events: none; }
-.hero-credit { position: absolute; right: 16px; bottom: 10px; z-index: 3; font-size: 11px; color: rgba(255,255,255,.7); }
-.hero-content > .hero-eyebrow-space { animation-name: heroFade; animation-delay: 0s; }
+.hx-btn--main:hover { background: #e6f2fb; color: #0a1f40; }
+.hero-moon { position: absolute; z-index: 1; right: 13%; top: 230px; width: clamp(40px, 3.6vw, 64px); height: auto; border-radius: 50%; pointer-events: none; opacity: .9; }
+.hero-credit { position: absolute; right: 16px; bottom: 10px; z-index: 3; font-size: 11px; color: rgba(255,255,255,.6); }
+
+/* 表示時に、文字が静かに浮かび上がる */
+@keyframes hsRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.hs-title, .hs-sub, .hs-desc, .hs-btns { opacity: 0; animation: hsRise 1.6s cubic-bezier(.2,.6,.2,1) forwards; }
+.hs-title { animation-delay: .3s; }
+.hs-sub   { animation-delay: .9s; }
+.hs-desc  { animation-delay: 1.3s; }
+.hs-btns  { animation-delay: 1.7s; }
+@media (prefers-reduced-motion: reduce) { .hs-title, .hs-sub, .hs-desc, .hs-btns { animation: none; opacity: 1; } }
+
 @media (max-width: 680px) {
-  .hero.hero--space { background-image: url("../images/hero-sp.jpg"); min-height: 100svh; }
-  .hero-moon { display: none; }
-  .hero--space .hero-content { padding: 150px 18px 260px; }
-  .hero-eyebrow-space { font-size: 11px; letter-spacing: .3em; }
-  .hero--space .hero-catch { letter-spacing: .08em; }
-  .hero--space .hero-btns { flex-direction: column; gap: 10px; }
+  .hero.hero--space { background-image: url("../images/hero-sp.jpg"); background-position: center bottom; min-height: 100svh; }
+  .hero-moon { right: 9%; top: 92px; width: 26px; }
+  .hs-inner { padding: clamp(96px, 15svh, 140px) 22px 0; }
+  .hs-title { font-size: clamp(28px, 8.6vw, 34px); line-height: 1.6; letter-spacing: .14em; padding-left: .14em; margin-bottom: 20px; }
+  .hs-sub { letter-spacing: .06em; margin-bottom: 22px; }
+  .hs-sub::before { margin-bottom: 20px; }
+  .hs-desc { font-size: 13.5px; line-height: 2; margin-bottom: 32px; }
+  .hs-btns { flex-direction: column; gap: 10px; padding: 0 10px; }
   .hx-btn { width: 100%; }
+  .hx-btn:not(.hx-btn--main) { background: rgba(0,8,24,.5); }
+}
+@media (max-width: 680px) and (max-height: 720px) {
+  .hs-inner { padding-top: 72px; }
+  .hero-moon { top: 78px; width: 22px; }
+  .hs-title { font-size: 27px; margin-bottom: 14px; }
+  .hs-sub { font-size: 13.5px; margin-bottom: 16px; }
+  .hs-sub::before { margin-bottom: 14px; }
+  .hs-desc { font-size: 13px; line-height: 1.85; margin-bottom: 22px; }
+  .hx-btn { padding: 11px 24px; }
 }
 
 /* ---------- 法律の一覧 ---------- */
