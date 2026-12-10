@@ -98,3 +98,8 @@
 .market-src { font-size: 12px; line-height: 1.7; color: rgba(255,255,255,.6); margin-top: 14px; }
 @media (max-width: 899px) { .market-grid { grid-template-columns: 1fr; } .market-num { font-size: 36px; } }
 @media (max-width: 680px) { .market-section { padding: 64px 0; } }
+
+/* ---------- 記事の参考資料（事務所紹介のあとに表示） ---------- */
+.article-refs ul { list-style: none; padding: 0; margin: 0 0 32px; }
+.article-refs li { font-size: 14.5px; line-height: 1.8; padding: 6px 0; border-bottom: 1px solid rgba(26,106,181,.1); }
+.article-refs a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; word-break: break-all; }

@@ -64,6 +64,7 @@ const ALLOWED_HOSTS = [
   "sp.m.jiji.com", // 時事通信
   "www.dir.co.jp", // 大和総研
   "www.shugiin.go.jp", // 衆議院（法律の原文）
+  "www.sangiin.go.jp", // 参議院（議案情報・成立法律）
   "www.city.kasama.lg.jp", // 笠間市
   "tir-navicenter.metro.tokyo.lg.jp", // 東京外国人材採用ナビセンター（東京都）
   "www.isa.go.jp",

@@ -37,6 +37,16 @@ ogType: article
 
     {{ content | withToc | safe }}
 
+    {# 宇宙サイトだけ：参考資料は事務所紹介（本文の最後）のあとに表示する #}
+    {% if references %}
+    <section class="article-refs">
+      <h2 class="article-h2">参考資料</h2>
+      <ul>
+        {% for r in references %}<li><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a></li>{% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
     {% if checklist %}
     <h2 class="article-h2">{{ checklistTitle or "確認しておきたいこと" }}</h2>
     <ul class="check-list" style="margin-bottom:24px;">
