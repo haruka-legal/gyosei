@@ -3,58 +3,40 @@
    色は 紺・青・水色・白・黒 のみ（金色・黄色は使わない）
    ========================================================= */
 
-/* ---------- ヒーロー：夜空の紺＋地球の写真＋小さな星 ---------- */
+/* ---------- ヒーロー：NASAの写真（PCは横長、スマホは縦長）＋白い文字 ---------- */
 .hero.hero--space {
-  background: #030b1c url("/images/uchu.jpg") center 62% / cover no-repeat;
+  background: #000 url("../images/hero-pc.jpg") center bottom / cover no-repeat;
+  min-height: 100vh;
 }
-.hero.hero--space::before {
-  display: block;
-  background: linear-gradient(180deg,
-    rgba(3,10,26,.92) 0%,
-    rgba(5,18,44,.84) 45%,
-    rgba(8,30,70,.70) 80%,
-    rgba(10,40,90,.62) 100%);
+.hero.hero--space::before { display: block; background: linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 45%); }
+.hero.hero--space::after { display: none; }
+.hero--space .hero-content { padding: 170px 24px 280px; }
+.hero-eyebrow-space { font-size: 12.5px; letter-spacing: .42em; color: rgba(255,255,255,.85); margin: 0 auto 26px; text-align: center; }
+.hero--space .hero-title { color: #fff; font-weight: 300; text-shadow: 0 2px 24px rgba(0,0,0,.5); margin-bottom: 18px; }
+.hero--space .hero-title b { font-weight: 700; }
+.hero--space .hero-catch { display: block; color: rgba(255,255,255,.9); font-size: clamp(15px, 1.6vw, 18px); letter-spacing: .2em; margin: 0 auto 44px; }
+.hx-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 190px; padding: 16px 32px; border-radius: 2px;
+  font-size: 15px; font-weight: 700; letter-spacing: .06em;
+  border: 1.5px solid rgba(255,255,255,.85); color: #fff; background: rgba(0,0,0,.15);
+  transition: background var(--transition), color var(--transition);
 }
-.hero.hero--space::after {
-  display: block;
-  background-image:
-    radial-gradient(1px 1px at 8% 14%, rgba(255,255,255,.9), transparent 60%),
-    radial-gradient(1px 1px at 22% 32%, rgba(255,255,255,.7), transparent 60%),
-    radial-gradient(1.5px 1.5px at 37% 9%, rgba(255,255,255,.85), transparent 60%),
-    radial-gradient(1px 1px at 52% 22%, rgba(255,255,255,.6), transparent 60%),
-    radial-gradient(1px 1px at 64% 6%, rgba(255,255,255,.8), transparent 60%),
-    radial-gradient(1.5px 1.5px at 78% 18%, rgba(255,255,255,.9), transparent 60%),
-    radial-gradient(1px 1px at 91% 30%, rgba(255,255,255,.7), transparent 60%),
-    radial-gradient(1px 1px at 14% 58%, rgba(255,255,255,.5), transparent 60%),
-    radial-gradient(1px 1px at 86% 54%, rgba(255,255,255,.55), transparent 60%),
-    radial-gradient(1px 1px at 46% 44%, rgba(255,255,255,.45), transparent 60%),
-    radial-gradient(ellipse 70% 45% at 50% 40%, rgba(74,176,232,.10), transparent 65%);
-}
-.hero-eyebrow-space {
-  font-size: 13px;
-  letter-spacing: .32em;
-  color: var(--sky);
-  margin: 0 auto 20px;
-  text-align: center;
-}
-.hero--space .hero-title { color: #fff; text-shadow: 0 2px 24px rgba(0,0,0,.45); }
-.hero--space .hero-catch { color: #cfe6fb; }
-.hero--space .hero-desc--long {
-  background: rgba(3,12,32,.55);
-  border-color: rgba(159,196,235,.45);
-  outline-color: rgba(159,196,235,.45);
-  color: rgba(255,255,255,.92);
-  backdrop-filter: blur(2px);
-}
-.hero--space .hero-area { color: rgba(255,255,255,.78); }
-.hero--space .btn-secondary { background: transparent; color: #fff; border-color: rgba(255,255,255,.7); }
-.hero--space .btn-secondary:hover { background: rgba(255,255,255,.10); border-color: #fff; }
-.hero--space .btn-secondary-main { background: var(--blue); border-color: var(--blue); color: #fff; }
-.hero--space .btn-secondary-main:hover { background: var(--sky); border-color: var(--sky); }
-.hero--space .hero-services-link { color: #fff; border-color: rgba(255,255,255,.4); }
-.hero--space .hero-services-link:hover { border-color: #fff; background: rgba(255,255,255,.08); }
-.hero--space .hero-services-icon { background: var(--blue); }
+.hx-btn:hover { background: rgba(255,255,255,.12); }
+.hx-btn--main { background: #fff; color: #0a1f40; border-color: #fff; }
+.hx-btn--main:hover { background: #daf0fb; color: #0a1f40; }
+.hero-moon { position: absolute; z-index: 1; right: 13%; top: 230px; width: clamp(44px, 4.2vw, 72px); height: auto; border-radius: 50%; pointer-events: none; }
+.hero-credit { position: absolute; right: 16px; bottom: 10px; z-index: 3; font-size: 11px; color: rgba(255,255,255,.7); }
 .hero-content > .hero-eyebrow-space { animation-name: heroFade; animation-delay: 0s; }
+@media (max-width: 680px) {
+  .hero.hero--space { background-image: url("../images/hero-sp.jpg"); min-height: 100svh; }
+  .hero-moon { display: none; }
+  .hero--space .hero-content { padding: 150px 18px 260px; }
+  .hero-eyebrow-space { font-size: 11px; letter-spacing: .3em; }
+  .hero--space .hero-catch { letter-spacing: .08em; }
+  .hero--space .hero-btns { flex-direction: column; gap: 10px; }
+  .hx-btn { width: 100%; }
+}
 
 /* ---------- 法律の一覧 ---------- */
 .law-section { padding: 88px 0; background: var(--off-white); }
@@ -87,13 +69,6 @@
 @media (min-width: 900px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 600px) and (max-width: 899px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
 
-/* ---------- スマホ：ヒーローの長い行が画面からはみ出さないよう折り返す ---------- */
-@media (max-width: 680px) {
-  .hero--space .hero-desc--long .hero-line,
-  .hero--space .hero-area .hero-line { white-space: normal; display: inline; }
-  .hero--space .hero-desc--long { padding: 22px 16px; font-size: 15.5px; text-align: left; }
-  .hero--space .hero-area { font-size: 13.5px; padding: 0 8px; }
-}
 
 /* ---------- スマホ：法律の表は1件ずつ縦に積む ---------- */
 @media (max-width: 680px) {
