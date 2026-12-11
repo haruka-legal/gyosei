@@ -10,7 +10,6 @@ module.exports = {
     hero: {
       title: "宇宙を目指す<br>者たちへ。",
       sub: "宇宙ビジネスの許認可・外国人雇用支援",
-      items: ["宇宙産業への新規参入", "海外からの技術者・研究者の受入れ", "事業拡大に伴う行政手続き など"],
       msg: "遥か行政書士事務所は、<br>宇宙を目指す企業の挑戦を支えます。",
       cta: "お問い合わせ",
       more: "業務内容を見る",
@@ -217,7 +216,6 @@ module.exports = {
     hero: {
       title: "For Those Who<br>Reach for Space.",
       sub: "Licensing and Immigration Support for Space Businesses in Japan",
-      items: ["Entering Japan’s space industry", "Bringing engineers and researchers to Japan", "Regulatory procedures as your business grows"],
       msg: "HARUKA Gyoseishoshi Office supports<br>companies taking on the challenge of space.",
       cta: "Contact Us",
       more: "Our Services",

@@ -8,9 +8,10 @@
   <div class="hs-inner">
     <h1 class="hs-title">{{ t.hero.title | safe }}</h1>
     <p class="hs-sub">{{ t.hero.sub }}</p>
-    <ul class="hs-items">
+    {% if t.hero.items %}<ul class="hs-items">
       {% for it in t.hero.items %}<li>{{ it }}</li>{% endfor %}
-    </ul>
+    </ul>{% endif %}
+    <span class="hs-rule" aria-hidden="true"></span>
     <p class="hs-msg">{{ t.hero.msg | safe }}</p>
     <div class="hs-actions">
       <a href="#contact" class="hs-cta">{{ t.hero.cta }}</a>

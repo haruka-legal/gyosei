@@ -13,37 +13,32 @@
 .hero.hero--space::after { display: none; }
 .hs-inner {
   position: relative; z-index: 2; width: 100%; max-width: 920px; margin: 0 auto;
-  padding: clamp(72px, 11vh, 180px) 24px 0;
+  padding: clamp(150px, 19vh, 250px) 24px 0;
   text-align: center; color: #fff;
 }
-/* メインコピー：明朝・字間はそのまま、2行の行間を少し詰める */
+/* メインコピー：明朝・字間はそのまま。文字を大きくして余白を埋めない */
 .hs-title {
   font-family: 'Noto Serif JP', serif; font-weight: 400;
-  font-size: clamp(32px, min(4.2vw, 6vh), 60px); line-height: 1.38;
-  letter-spacing: .14em; padding-left: .14em; color: #fff;
-  margin: 0 0 clamp(18px, 3vh, 30px);
+  font-size: clamp(32px, min(3.8vw, 5.6vh), 54px); line-height: 1.5;
+  letter-spacing: .16em; padding-left: .16em; color: #fff;
+  margin: 0 0 clamp(26px, 3.8vh, 40px);
 }
-/* 小見出し：ゴシック・やや細め */
+/* 小見出し：ゴシック・細め・字間を広めに */
 .hs-sub {
-  font-family: 'Noto Sans JP', sans-serif; font-weight: 400;
-  font-size: clamp(14px, 1.3vw, 17px); letter-spacing: .12em; line-height: 1.7;
-  color: rgba(255,255,255,.92); margin: 0 0 clamp(12px, 1.8vh, 18px);
-}
-/* 具体的な支援内容：小見出しより小さく控えめに、一つのまとまりとして */
-.hs-items {
-  list-style: none; padding: 0; margin: 0 auto clamp(20px, 3.2vh, 32px);
   font-family: 'Noto Sans JP', sans-serif; font-weight: 300;
-  font-size: clamp(12.5px, 1.05vw, 14px); line-height: 1.85; letter-spacing: .08em;
-  color: rgba(255,255,255,.68);
+  font-size: clamp(13.5px, 1.1vw, 15.5px); letter-spacing: .2em; padding-left: .2em; line-height: 1.7;
+  color: rgba(255,255,255,.86); margin: 0;
 }
-.hs-items li { margin: 0; }
+.hs-items { display: none; }
+/* 小見出しとメッセージのあいだの、短く細い線（静かな区切り） */
+.hs-rule { display: block; width: 1px; height: clamp(32px, 5vh, 52px); margin: clamp(26px, 3.8vh, 40px) auto; background: linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,.45), rgba(255,255,255,0)); }
 /* 事務所のメッセージ：白・上品・主張しすぎない */
 .hs-msg {
   font-family: 'Noto Serif JP', serif; font-weight: 400;
-  font-size: clamp(14px, 1.2vw, 16px); line-height: 1.9; letter-spacing: .1em;
-  color: #fff; margin: 0 0 clamp(22px, 3.6vh, 36px);
+  font-size: clamp(14px, 1.1vw, 15.5px); line-height: 2.05; letter-spacing: .12em;
+  color: rgba(255,255,255,.95); margin: 0 0 clamp(34px, 5vh, 52px);
 }
-.hs-actions { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.hs-actions { display: flex; flex-direction: column; align-items: center; gap: 18px; }
 .hs-cta {
   display: inline-flex; align-items: center; justify-content: center;
   min-width: 168px; padding: 11px 30px; border-radius: 2px;
@@ -65,48 +60,45 @@
 
 /* 表示時に、文字が静かに浮かび上がる */
 @keyframes hsRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-.hs-title, .hs-sub, .hs-items, .hs-msg, .hs-actions { opacity: 0; animation: hsRise 1.6s cubic-bezier(.2,.6,.2,1) forwards; }
+.hs-title, .hs-sub, .hs-rule, .hs-msg, .hs-actions { opacity: 0; animation: hsRise 1.6s cubic-bezier(.2,.6,.2,1) forwards; }
 .hs-title { animation-delay: .3s; }
 .hs-sub     { animation-delay: .9s; }
-.hs-items   { animation-delay: 1.2s; }
-.hs-msg     { animation-delay: 1.5s; }
+.hs-rule    { animation-delay: 1.2s; }
+.hs-msg     { animation-delay: 1.4s; }
 .hs-actions { animation-delay: 1.8s; }
-@media (prefers-reduced-motion: reduce) { .hs-title, .hs-sub, .hs-items, .hs-msg, .hs-actions { animation: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .hs-title, .hs-sub, .hs-rule, .hs-msg, .hs-actions { animation: none; opacity: 1; } }
 
 @media (max-width: 680px) {
   .hero.hero--space { background-image: url("../images/hero-sp.jpg"); background-position: center bottom; min-height: 100svh; }
   .hero-moon { right: 9%; top: 92px; width: 26px; }
-  .hs-inner { padding: clamp(84px, 13svh, 120px) 20px 0; }
-  .hs-title { font-size: clamp(28px, 8.4vw, 33px); line-height: 1.42; margin-bottom: 18px; }
-  .hs-sub { font-size: 13.5px; letter-spacing: .08em; margin-bottom: 10px; }
-  .hs-items { font-size: 12px; line-height: 1.8; letter-spacing: .06em; margin-bottom: 20px; }
-  .hs-msg { font-size: 13.5px; line-height: 1.85; letter-spacing: .08em; margin-bottom: 24px; }
-  .hs-actions { gap: 14px; }
+  .hs-inner { padding: clamp(100px, 16svh, 150px) 20px 0; }
+  .hs-title { font-size: clamp(28px, 8.2vw, 32px); line-height: 1.55; margin-bottom: 22px; }
+  .hs-sub { font-size: 13px; letter-spacing: .12em; padding-left: .12em; }
+  .hs-rule { height: 30px; margin: 22px auto; }
+  .hs-msg { font-size: 13.5px; line-height: 2; letter-spacing: .08em; margin-bottom: 30px; }
+  .hs-actions { gap: 16px; }
   .hs-cta { min-width: 150px; padding: 10px 26px; font-size: 13.5px; }
   .hs-more { font-size: 12.5px; }
 }
 @media (max-width: 680px) and (max-height: 720px) {
-  .hs-inner { padding-top: 70px; }
+  .hs-inner { padding-top: 66px; }
   .hero-moon { top: 78px; width: 22px; }
-  .hs-title { font-size: 26px; margin-bottom: 14px; }
-  .hs-items { margin-bottom: 16px; }
-  .hs-msg { margin-bottom: 18px; }
+  .hs-title { font-size: 26px; margin-bottom: 16px; }
+  .hs-rule { height: 20px; margin: 14px auto; }
+  .hs-msg { margin-bottom: 20px; }
+  .hs-actions { gap: 12px; }
 }
 
-/* PC で画面の高さが低いとき（ノートPCなど）：文字を少し小さくして、宇宙の暗い部分に収める */
+/* PC で画面の高さが低いとき（ノートPCなど）：宇宙の暗い部分に収める */
 @media (min-width: 681px) and (max-height: 860px) {
-  .hs-inner { padding-top: 108px; }
-  .hs-title { font-size: 36px; line-height: 1.34; margin-bottom: 12px; }
-  .hs-sub { font-size: 14px; margin-bottom: 8px; }
-  .hs-items { font-size: 12.5px; line-height: 1.7; margin-bottom: 14px; }
-  .hs-msg { font-size: 14px; line-height: 1.75; margin-bottom: 16px; }
-  .hs-actions { gap: 10px; }
+  .hs-inner { padding-top: 104px; }
+  .hs-title { font-size: 37px; margin-bottom: 20px; }
+  .hs-rule { height: 26px; margin: 16px auto; }
+  .hs-msg { margin-bottom: 24px; }
+  .hs-actions { gap: 14px; }
   .hs-cta { padding: 9px 26px; font-size: 13.5px; }
   .hs-more { font-size: 12.5px; }
   .hero-moon { top: 220px; }
-}
-@media (min-width: 681px) and (min-height: 861px) {
-  .hs-inner { padding-top: clamp(140px, 16vh, 220px); }
 }
 
 /* ---------- 法律の一覧 ---------- */
@@ -175,18 +167,30 @@
 .article-refs li { font-size: 14.5px; line-height: 1.8; padding: 6px 0; border-bottom: 1px solid rgba(26,106,181,.1); }
 .article-refs a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; word-break: break-all; }
 
-/* ===== 言語切替（JP / EN）：ヘッダー右上。スマホでもハンバーガーの左に常に表示 ===== */
-.lang-sw{display:flex;align-items:center;gap:6px;margin-left:18px;font-family:'Noto Sans JP',sans-serif;font-size:13px;letter-spacing:.08em;white-space:nowrap}
-.lang-sw a{color:#8a97ab;text-decoration:none;padding:4px 2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
-.lang-sw a:hover,.lang-sw a:focus-visible{color:var(--navy);outline:none}
-.lang-sw a.is-on{color:var(--navy);font-weight:700;border-bottom-color:var(--navy)}
-.lang-sw-sep{color:#c3ccd8}
+/* ===== 言語切替（JP / EN）：ヘッダー右上。押して選べるとわかる、つまみ型の切替。スマホでもハンバーガーの左に常に表示 ===== */
+.lang-sw{display:flex;align-items:center;gap:8px;margin-left:18px;flex-shrink:0;font-family:'Noto Sans JP',sans-serif;white-space:nowrap}
+.lang-sw-globe{width:17px;height:17px;color:#5d7393;flex-shrink:0}
+.lang-sw-group{display:inline-flex;align-items:center;padding:3px;border:1px solid #b9c7da;border-radius:999px;background:#fff}
+.lang-sw a{display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:30px;padding:0 10px;border-radius:999px;
+  font-size:12.5px;font-weight:700;letter-spacing:.08em;color:#3f5a80;text-decoration:none;transition:background .2s,color .2s}
+.lang-sw a:hover,.lang-sw a:focus-visible{background:#e8f1fb;color:var(--navy);outline:none}
+.lang-sw a.is-on{background:var(--navy);color:#fff;cursor:default}
+.lang-sw a.is-on:hover{background:var(--navy);color:#fff}
+.lang-sw-sep{display:none}
 @media (min-width:681px) and (max-width:1000px){.lang-sw{margin-left:16px}}
-@media (max-width:680px){.lang-sw{margin-left:auto;font-size:13px;gap:5px}.lang-sw a{padding:8px 3px}.hamburger{margin-left:10px}}
+@media (max-width:680px){
+  .lang-sw{margin-left:auto}
+  .lang-sw-globe{display:none}
+  .lang-sw a{min-width:36px;min-height:30px;padding:0 8px;font-size:12px}
+  .hamburger{margin-left:10px}
+}
+
+/* 英語版ヘッダー：所在地（Jimbocho, Tokyo）は事務所名の下に左寄せ */
+html[lang="en"] .logo-sub{text-align:left}
 
 /* 英語版：見出しの字間を英文向けに調整（日本語版はそのまま） */
-html[lang="en"] .hs-title{letter-spacing:.03em;padding-left:0;line-height:1.24}
-html[lang="en"] .hs-sub,html[lang="en"] .hs-items{letter-spacing:.03em}
+html[lang="en"] .hs-title{letter-spacing:.03em;padding-left:0;line-height:1.3}
+html[lang="en"] .hs-sub{letter-spacing:.06em;padding-left:0}
 html[lang="en"] .hs-msg{letter-spacing:.01em}
 html[lang="en"] .section-title,html[lang="en"] .ft-title,html[lang="en"] .service-name{letter-spacing:.01em}
 .header-inner .header-cta-wrap{margin-left:auto}
@@ -195,6 +199,14 @@ html[lang="en"] .section-title,html[lang="en"] .ft-title,html[lang="en"] .servic
   .header-inner .logo{min-width:0;flex-shrink:1}
   html[lang="en"] .logo-text{font-size:14px;line-height:1.3;white-space:normal;max-width:12em}
   .lang-sw,.hamburger{flex-shrink:0}
-  html[lang="en"] .logo-sub{display:none}
+  html[lang="en"] .logo-sub{font-size:11px;letter-spacing:.06em;margin-top:2px}
 }
 @media (max-width:380px){html[lang="en"] .logo-text{font-size:13px}}
+/* スマホ：言語切替が事務所名に重ならないよう、事務所名と切替を少しだけ小さく */
+@media (max-width:420px){
+  html[lang="ja"] body .logo-text{font-size:15px;letter-spacing:.03em}
+  html[lang="ja"] body .logo-sub{font-size:11px}
+  .lang-sw{margin-left:auto;padding-left:8px}
+  .lang-sw a{min-width:32px;min-height:28px;padding:0 7px;font-size:11.5px}
+  .header-inner{padding-left:12px!important;padding-right:12px!important}
+}
