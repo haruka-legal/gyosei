@@ -118,16 +118,14 @@ module.exports = {
           <ul class="flow-list"><li>当事務所で対応できる内容か</li><li>契約交渉・登記・税務など、他の専門家の対応が必要な内容が含まれていないか</li></ul>`,
         },
         {
-          title: "調査・回答プラン",
-          price: "10,000円〜",
+          title: "調査・ご提案",
           body: `<p class="flow-text">事業計画や資料を確認し、必要になる手続・提出先・準備の時期などを整理してご案内いたします。必要に応じて、オンライン会議（Google Meet・Zoom）やお電話で追加の確認を行う場合があります（ビデオ通話・お電話は日本語のみ）。</p>
-          <div class="flow-notes"><p>※ 本プランは事前決済制となります</p><p>※ 内容に応じて個別見積となる場合があります（ご依頼前に金額をお伝えします）</p><p>※ 当事務所で対応困難と判断した場合は返金いたします</p><p>※ 優先対応をご希望の場合は、10,000円〜の追加料金がかかります（対応可能な場合に限ります）</p></div>`,
+          <div class="flow-notes"><p>※ 費用がかかる場合は、事前にお見積りをお伝えします</p></div>`,
         },
         {
           title: "正式受任",
           final: true,
           body: `<p class="flow-text">申請書類の作成などをご希望の場合は、業務の範囲・期間・費用をご案内したうえで、正式にご依頼を承ります。</p>
-          <p class="flow-text" style="color:var(--text-mid);font-size:14px;margin-top:8px;">調査結果をお送りした日から3か月以内に同じ案件を正式にご依頼いただいた場合は、調査・回答プランの料金のうち5,000円を当事務所の報酬から差し引きます。</p>
           <div class="flow-infobox"><div class="flow-infobox-label">ご確認事項</div><ul class="flow-list"><li>正確なご案内のため、ご回答までお時間をいただく場合があります</li><li>内容に応じて追加の資料をお願いする場合があります</li><li>継続的な無料相談は承っておりません</li></ul></div>`,
         },
       ],
@@ -135,19 +133,11 @@ module.exports = {
       ctaSub: "フォームで相談する",
     },
     fees: {
-      title: "料金のご案内",
-      desc: "事業の内容と業務の範囲に応じて、お引き受けする前にお見積りします。",
-      head: ["業務", "料金"],
-      groups: [
-        { title: "ご相談・調査", rows: [["初回のご相談（お話を伺い、必要になりそうな手続と費用の目安をご案内）", "無料"], ["調査・回答プラン（資料を確認して、必要な手続・準備の時期などを整理）", "¥10,000〜"]] },
-        { title: "許認可・在留資格の手続", rows: [["宇宙活動法の許可・認定の申請", "お見積り"], ["衛星リモートセンシング法の許可・認定の申請", "お見積り"], ["無線局の免許申請", "お見積り"], ["輸出許可・役務取引許可の申請", "お見積り"], ["外国人技術者・研究者・経営者の在留資格", `<a href="${site.internationalUrl}#fees" style="color:var(--blue);text-decoration:underline">ビザの料金表</a>`]] },
-      ],
-      note: `<strong>【共通事項】</strong><br>
-      ・料金：表示の金額が報酬のお支払い総額です（消費税はかかりません）<br>
-      ・お支払い：報酬は業務に着手する前にお支払いいただきます（銀行振込）。振込先はお見積り・請求書でご案内します<br>
-      ・別途実費：官公署に支払う手数料・証明書の取得費用・郵送料・翻訳を外部に依頼する場合の費用など（事前にお見積りします）<br>
-      ・海外からのお支払い：送金手数料はご依頼者さまのご負担となります<br>
-      ・訪問の費用：オンライン・永田町の面談室でのご相談は不要です。訪問の場合、東京都内は交通費の実費、東京都外は交通費の実費と日当、日帰りが難しい遠方・海外は宿泊費の実費もいただきます（事前にお見積りします）`,
+      title: "料金について",
+      desc: "宇宙関連の手続きは、事業の内容によって必要な作業が大きく異なります。料金はご相談の内容を伺ったうえで、お引き受けする前にお見積りします。",
+      head: [],
+      groups: [],
+      note: "初回のご相談は無料です。官公署に支払う手数料などの実費は、報酬とは別にお願いしています。",
     },
     articles: {
       title: "お役立ち記事",
@@ -191,7 +181,7 @@ module.exports = {
         ・オンライン（全国・海外から。英語は文章でのやり取りのみ）<br>
         ・永田町駅近くの面談室で対面（他社オフィスの一室をお借りしています。事前予約制）<br>
         ・ご指定の場所へ訪問（射場・事業所など。遠方・海外もご相談ください）<br>
-        <span style="font-size:14px;color:var(--text-light)">訪問の場合は、交通費などの実費を別途いただきます（くわしくは<a href="#fees">料金</a>をご覧ください）。</span>`],
+        <span style="font-size:14px;color:var(--text-light)">訪問の場合は、交通費などの実費を別途いただきます。</span>`],
         ["営業時間・連絡先", `LINE・WhatsApp・お問い合わせフォーム：24時間365日受付<br>
         <span style="font-size:14px;color:var(--text-light)">（原則24時間以内に返信いたします）</span><br>
         メール：<a href="mailto:info@haruka-legal.com" style="color:inherit;text-decoration:underline;text-underline-offset:3px">info@haruka-legal.com</a>`],
@@ -206,7 +196,7 @@ module.exports = {
       { q: "会社設立前や、事業の構想段階でも相談できますか？", a: "はい。事業を始める前に、どのような許可や届出が必要になりそうか、いつ頃から準備を始めればよいかを確認するためのご相談もお受けしています。" },
       { q: "ロケットや人工衛星の技術的な書類も作ってもらえますか？", a: "設計や安全性の評価など、技術的な判断が必要な部分は、事業者さまの技術担当の方が作成する資料や評価結果をもとにします。当事務所は、それらの資料を行政手続に必要な形に整理し、申請書類の作成や行政機関とのやり取りをお手伝いします。" },
       { q: "海外の企業からも依頼できますか？", a: "はい。海外の企業からのご相談にも対応しています。英語でのやり取りは、メール・WhatsApp などの文章（テキスト）で承ります。ビデオ通話でのご相談は日本語のみとなります。" },
-      { q: "相談は無料ですか？", a: "初回のご相談は無料です。お話を伺い、必要になりそうな手続と費用の目安をご案内します。資料を確認したうえでの個別の調査・回答は「調査・回答プラン」（10,000円〜）となります。" },
+      { q: "相談は無料ですか？", a: "初回のご相談は無料です。お話を伺い、必要になりそうな手続をご案内します。資料の確認や調査が必要な場合は、事前にお見積りをお伝えします。" },
       { q: "東京以外の企業でも依頼できますか？", a: "はい。オンラインと郵送で、日本全国・海外からのご相談をお受けしています。射場や事業所など現地へ伺うことも可能です（交通費などの実費は別途いただきます）。" },
       { q: "契約書の作成や登記、税金の相談もできますか？", a: "法律上の紛争や契約交渉は弁護士、会社の登記は司法書士、税務は税理士の業務のため、当事務所では行えません。必要な場合はその旨をお伝えし、専門家へご相談いただけるようご案内します。" },
     ],
@@ -334,16 +324,14 @@ module.exports = {
           <ul class="flow-list"><li>Whether the matter is within the scope of our practice</li><li>Whether it includes matters that require another professional, such as contract negotiation, company registration or tax</li></ul>`,
         },
         {
-          title: "Research and Advice Plan",
-          price: "From JPY 10,000",
+          title: "Research and proposal",
           body: `<p class="flow-text">We review your business plan and documents and send you a written summary of the procedures required, where to file and when to start preparing. If needed we may follow up by video call (Google Meet or Zoom) or phone; please note that calls are available in Japanese only.</p>
-          <div class="flow-notes"><p>* Payment is required in advance.</p><p>* Some matters may require an individual quote, which we will provide before you commit.</p><p>* If we find that we cannot handle the matter, we will refund the fee.</p><p>* Priority handling is available for an additional fee from JPY 10,000, where possible.</p></div>`,
+          <div class="flow-notes"><p>* If any fees apply, we will provide a quote in advance.</p></div>`,
         },
         {
           title: "Formal engagement",
           final: true,
           body: `<p class="flow-text">If you would like us to prepare applications or handle other work, we will set out the scope, timeline and fees before formally accepting the engagement.</p>
-          <p class="flow-text" style="color:var(--text-mid);font-size:14px;margin-top:8px;">If you formally engage us for the same matter within three months of receiving our research results, JPY 5,000 of the Research and Advice Plan fee will be credited against our fees.</p>
           <div class="flow-infobox"><div class="flow-infobox-label">Please note</div><ul class="flow-list"><li>To ensure accuracy, our answers may take some time</li><li>We may ask for additional documents depending on the matter</li><li>We do not offer ongoing free consultations</li></ul></div>`,
         },
       ],
@@ -352,18 +340,10 @@ module.exports = {
     },
     fees: {
       title: "Fees",
-      desc: "We provide a quote before accepting any engagement, based on your business and the scope of work.",
-      head: ["Service", "Fee"],
-      groups: [
-        { title: "Consultation and research", rows: [["Initial consultation (we listen to your plans and outline the likely procedures and costs)", "Free"], ["Research and Advice Plan (we review your documents and set out the required procedures and timeline)", "From JPY 10,000"]] },
-        { title: "Licensing and visa procedures", rows: [["Space Activities Act permissions and certifications", "Quote"], ["Remote Sensing Act licenses and certification", "Quote"], ["Radio station license applications", "Quote"], ["Export and technology transfer license applications", "Quote"], ["Visas for foreign engineers, researchers and executives", `<a href="${site.visaUrl}#fees" style="color:var(--blue);text-decoration:underline">Visa fee table</a>`]] },
-      ],
-      note: `<strong>General terms</strong><br>
-      ・Fees: The amounts shown are the total professional fees payable. No consumption tax is added.<br>
-      ・Payment: Fees are payable in Japanese yen by bank transfer before work begins. Bank details are provided with our quote or invoice.<br>
-      ・Expenses: Government fees, certificate costs, postage and outside translation costs are charged separately at cost (quoted in advance).<br>
-      ・Payments from abroad: International transfer fees are borne by the client.<br>
-      ・Visits: No travel charge for online meetings or meetings at our room near Nagatacho Station. For visits we charge actual travel costs within Tokyo; outside Tokyo, travel costs plus a daily allowance; and accommodation where a same-day return is not possible, including overseas (quoted in advance).`,
+      desc: "Space-related procedures vary widely depending on the nature of your business. We will provide a quote after hearing about your plans and before accepting any engagement.",
+      head: [],
+      groups: [],
+      note: "The initial consultation is free. Government fees and other out-of-pocket expenses are charged separately from our professional fees.",
     },
     articles: {
       title: "Insights",
@@ -407,7 +387,7 @@ module.exports = {
         ・Online, from anywhere in Japan or abroad (in English, by written communication only)<br>
         ・In person at a meeting room near Nagatacho Station (a room we use in another company’s office; by appointment)<br>
         ・At a location of your choice, such as a launch site or your office (including remote areas and overseas)<br>
-        <span style="font-size:14px;color:var(--text-light)">Travel and other expenses for visits are charged separately (see <a href="#fees">Fees</a>).</span>`],
+        <span style="font-size:14px;color:var(--text-light)">Travel and other expenses for visits are charged separately.</span>`],
         ["Hours and contact", `WhatsApp, LINE and contact form: open 24 hours, 365 days a year<br>
         <span style="font-size:14px;color:var(--text-light)">(We aim to reply within 24 hours.)</span><br>
         Email: <a href="mailto:info@haruka-legal.com" style="color:inherit;text-decoration:underline;text-underline-offset:3px">info@haruka-legal.com</a>`],
@@ -422,7 +402,7 @@ module.exports = {
       { q: "Can we consult you before our company is set up, or while our plans are still at the concept stage?", a: "Yes. We regularly advise on which licenses and notifications are likely to be needed and when to start preparing, before a business is launched." },
       { q: "Can you prepare the technical documents for our rocket or satellite?", a: "Technical judgments such as design and safety assessment are based on materials and evaluations prepared by your engineering team. We organize those materials into the form required for the government procedures, prepare the applications and handle communication with the authorities." },
       { q: "Do you work with companies based outside Japan?", a: "Yes. We work with overseas companies in English by email, WhatsApp and other written channels. Video consultations are available in Japanese only." },
-      { q: "Is the consultation free?", a: "The initial consultation is free. We listen to your plans and outline the likely procedures and costs. Individual research and written advice based on your documents is provided under our Research and Advice Plan (from JPY 10,000)." },
+      { q: "Is the consultation free?", a: "The initial consultation is free. We listen to your plans and outline the likely procedures. If further research or document review is needed, we will provide a quote in advance." },
       { q: "Can companies outside Tokyo work with you?", a: "Yes. We work with clients throughout Japan and overseas online and by post. We can also visit launch sites, offices and other locations (travel and other expenses are charged separately)." },
       { q: "Can you also handle contracts, company registration or tax?", a: "Disputes and contract negotiations are handled by attorneys, company registration by judicial scriveners and tax by certified tax accountants, so these are outside our practice. When they are needed we will let you know and refer you to the appropriate professional." },
     ],
