@@ -20,6 +20,15 @@
   <p class="hero-credit">{{ t.hero.credit }}</p>
 </section>
 
+<!-- ===================== MISSION（事業理念） ===================== -->
+<section class="mission-section" id="mission" aria-labelledby="mission-title">
+  <div class="mission-inner reveal">
+    <h2 class="mission-title" id="mission-title">{{ t.mission.title }}</h2>
+    {% for b in t.mission.blocks %}<p class="mission-text{% if loop.last %} mission-text--last{% endif %}">{% for line in b %}<span class="mission-line">{{ line }}</span>{% endfor %}</p>
+    {% endfor %}
+  </div>
+</section>
+
 <!-- ===================== WORRIES ===================== -->
 <div class="worries-section" id="worries">
   <div class="container reveal">
@@ -214,30 +223,29 @@
   </div>
 </div>
 
-<!-- ===================== PROFILE ===================== -->
+<!-- ===================== PROFILE（代表挨拶） ===================== -->
 <section class="profile-section" id="profile">
   <div class="profile-inner">
     <div class="profile-content reveal">
       <h2 class="section-title">{{ t.profile.title }}</h2>
-      <div class="profile-name">{{ t.profile.name }}</div>
-      <div class="profile-role">{{ t.profile.role }}</div>
-      <div class="profile-reg">{{ t.profile.reg }}</div>
       <div class="profile-split">
         <div class="profile-img-wrap single reveal reveal-delay-1">
           <div class="profile-photo-item main">
             <img src="{{ root }}images/profile_main.jpg" alt="{{ t.profile.photoAlt }}" width="600" height="800" loading="lazy" decoding="async">
           </div>
         </div>
-        <p class="profile-desc">
-          {{ t.profile.body | safe }}
-        </p>
+        <div class="profile-desc pm-body">
+          {% for para in t.profile.paras %}<p>{{ para }}</p>
+          {% endfor %}
+        </div>
       </div>
-      <details class="profile-quote">
-        <summary class="profile-quote-label">{{ t.profile.quoteLabel }}</summary>
-        <p class="profile-quote-text">
-          {{ t.profile.quote | safe }}
-        </p>
-      </details>
+      <figure class="pm-quote">
+        <blockquote lang="en"><p>“{{ t.profile.quote | replace("“","") | replace("”","") }}”</p></blockquote>
+        <figcaption class="pm-cite">— {{ t.profile.quoteCite }}</figcaption>
+        {% if t.profile.quoteTrans %}<p class="pm-trans">{{ t.profile.quoteTrans }}</p>{% endif %}
+      </figure>
+      <p class="pm-closing">{{ t.profile.closing }}</p>
+      <p class="pm-sign">{% for line in t.profile.sign %}<span{% if loop.index0 == t.profile.signNameIndex %} class="pm-sign-name"{% endif %}>{{ line }}</span>{% endfor %}</p>
     </div>
   </div>
 </section>
