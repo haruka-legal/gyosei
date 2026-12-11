@@ -148,7 +148,7 @@ module.exports = {
       en: [
         "Fees: the amounts shown are the total of our fee (no consumption tax is added). Actual costs such as revenue stamps and certificate fees are charged separately.",
         "Payment: the full fee is paid in advance when you engage us. Work begins after payment is confirmed.",
-        "Payment methods: bank transfer (Japanese yen). If you are paying from outside Japan, we will explain the payment method individually. Transfer fees are paid by the sender.",
+        "Payment methods: bank transfer in Japanese yen. If you are paying from outside Japan, you can also pay in your own currency via Wise. We will send the payment details with your invoice. Transfer fees are paid by the sender.",
         "Visa Assessment: from ¥10,000, depending on what needs to be researched. If, within 3 months of receiving the results, you formally hire us for the same case and our fee is ¥100,000 or more, we deduct the ¥10,000 base fee from our fee (additional fees, such as for further research or priority service, are not deducted).",
         "Out-of-pocket costs are separate: translation, certificates, postage, etc. We quote these in advance.",
         "Government fees paid to Immigration are separate (from October 2026: ¥10,000–¥75,000 depending on the period of stay granted; ¥200,000 for permanent residency).",
@@ -157,7 +157,7 @@ module.exports = {
       es: [
         "Honorarios: los importes indicados son el total de nuestros honorarios (no se añade el impuesto al consumo). Los gastos reales, como timbres fiscales y certificados, se cobran aparte.",
         "Pago: el honorario completo se paga por adelantado al contratar. El trabajo comienza tras confirmar el pago.",
-        "Métodos de pago: transferencia bancaria (en yenes). Si paga desde el extranjero, le indicaremos el método de pago de forma individual. Las comisiones de envío corren a cargo del remitente.",
+        "Métodos de pago: transferencia bancaria en yenes. Si paga desde el extranjero, también puede pagar en su propia moneda a través de Wise. Le enviaremos los datos de pago junto con la factura. Las comisiones de envío corren a cargo del remitente.",
         "Evaluación migratoria: desde ¥10,000, según lo que haya que investigar. Si, dentro de los 3 meses siguientes al envío de los resultados, nos contrata formalmente para el mismo caso y nuestros honorarios son de ¥100,000 o más, descontamos de ellos la tarifa base de ¥10,000 (no se descuentan los cargos adicionales, como los de investigación adicional o atención prioritaria).",
         "Gastos aparte: traducciones, certificados, envíos, etc. Se los presupuestamos por adelantado.",
         "Las tasas oficiales que se pagan a Inmigración son aparte (desde octubre de 2026: de ¥10,000 a ¥75,000 según el período de estancia concedido; ¥200,000 para la residencia permanente).",
@@ -166,7 +166,7 @@ module.exports = {
       ja: [
         "料金：表示の金額が報酬のお支払い総額です（消費税はかかりません）。収入印紙代・証明書の取得費用などの実費は別途ご負担いただきます",
         "お支払い：ご依頼確定時に報酬の全額をお支払いいただき、ご入金を確認してから業務を始めます",
-        "お支払い方法：銀行振込（日本円）。海外からのお支払い方法は個別にご案内します。送金・振込の手数料はお客様のご負担となります",
+        "お支払い方法：銀行振込（日本円）。海外からは、Wise（ワイズ）を通じて外貨でお支払いいただくこともできます。振込先は、ご依頼時にお送りする請求書でご案内します。送金・振込の手数料はお客様のご負担となります",
         "調査・回答プラン：10,000円〜（調べる内容によって決まります）。調査結果をお送りした日から3か月以内に、同じ案件で報酬が10万円以上の手続きを正式にご依頼いただいた場合は、基本料金10,000円を報酬から差し引きます（追加調査・優先対応などの追加料金は対象外）",
         "別途実費：翻訳料・証明書取得費用・郵送料など（事前にお見積りします）",
         "入管に納める手数料は別途：2026年10月から、許可される在留期間に応じて10,000〜75,000円、永住許可は200,000円です",
