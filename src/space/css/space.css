@@ -225,3 +225,59 @@ html[lang="en"] .section-title,html[lang="en"] .ft-title,html[lang="en"] .servic
 @media (max-width:680px) and (max-height:720px){.hs-sub{margin-bottom:14px}.hs-title{margin-bottom:20px}}
 @media (min-width:681px) and (max-height:860px){.hs-sub{margin-bottom:20px}.hs-title{margin-bottom:28px}}
 html[lang="en"] .hs-sub{letter-spacing:.1em;padding-left:.1em}
+
+/* ヘッダーのボタン：下の小さな説明（24時間受付・日本語/English）をやめて1行に。ヘッダーを低くする */
+body .header-cta{padding:9px 18px;font-size:14.5px;justify-content:center}
+/* 「24時間受付」は上の細い帯に小さく添える */
+.sitebar-hours{margin-left:14px;padding-left:14px;border-left:1px solid rgba(255,255,255,.3)}
+
+/* ===== 角の形：枠・ボタンはできるだけ四角に（角をほんの少し落とす程度）。
+   言語切替（JP / EN）・月の写真・ロゴの丸は残す ===== */
+:root{--radius:3px}
+.article-card,.btn-cta-large,.btn-navy,.btn-outline-navy,.header-cta,.mobile-cta-btn,
+.tab-btn,.flow-price-badge,.post-cat,.post-filter-btn,.chapter-nav-list a,.start-here-box,
+.article-toc,.conclusion-box,.faq-list,.fee-note-box,.fees-category,.flow-step,
+.form-wrap,.law-news,.law-table-wrap,.market-card,.profile-img-wrap,.service-card,.service-icon,
+.worry-item,.ft-item,.space-note,.nav-dd-menu,.nav-dd-menu a,.fab-btn,
+.hkf,.hkf-done,.hkf-submit,.hkf input,.hkf select,.hkf textarea,
+.contact-section input,.contact-section select,.contact-section textarea{border-radius:3px!important}
+
+/* ===== 事業理念（宇宙への挑戦を支えるもの。）：囲みなし・余白を広く・静かに ===== */
+.mission-section{background:#fff;padding:clamp(96px,12vw,160px) 24px}
+.mission-inner{max-width:1040px;margin:0 auto;text-align:center}
+.mission-title{font-family:'Noto Serif JP',serif;font-weight:400;color:var(--navy);
+  font-size:clamp(24px,2.4vw,32px);letter-spacing:.14em;line-height:1.6;margin:0 0 clamp(44px,5vw,64px)}
+.mission-text{font-family:'Noto Serif JP',serif;font-size:16px;line-height:2.15;letter-spacing:.04em;color:#2a3a52;margin:0 0 2.2em}
+.mission-line{display:block}
+.mission-text--last{margin:clamp(40px,4.5vw,56px) 0 0;color:var(--navy);font-size:17px}
+html[lang="en"] .mission-title{letter-spacing:.03em}
+html[lang="en"] .mission-text{letter-spacing:.01em;line-height:1.95}
+@media (max-width:680px){
+  .mission-section{padding:80px 22px}
+  .mission-inner{text-align:left}
+  .mission-title{text-align:center;font-size:22px;letter-spacing:.08em}
+  .mission-text{font-size:15px;line-height:2;letter-spacing:.03em}
+  .mission-line{display:inline}
+  .mission-text--last{font-size:15.5px}
+}
+
+/* ===== 代表挨拶：本文・引用・結び・署名 ===== */
+.pm-body p{margin:0 0 1.3em}
+.pm-body p:last-child{margin-bottom:0}
+.pm-quote{margin:clamp(56px,6vw,80px) auto 0;max-width:720px;text-align:center;padding:0}
+.pm-quote blockquote{margin:0}
+.pm-quote blockquote p{font-family:'Noto Serif JP',serif;font-style:italic;font-weight:400;
+  font-size:clamp(17px,1.6vw,21px);line-height:1.7;letter-spacing:.02em;color:var(--navy);margin:0}
+.pm-cite{margin-top:14px;font-size:13px;letter-spacing:.08em;color:#6b7a90}
+.pm-trans{margin:18px 0 0;font-family:'Noto Serif JP',serif;font-size:14px;letter-spacing:.06em;color:#4a5a72;line-height:1.9}
+.pm-closing{max-width:720px;margin:clamp(40px,4.5vw,56px) auto 0;text-align:center;
+  font-family:'Noto Serif JP',serif;font-size:clamp(16px,1.35vw,18px);line-height:2;letter-spacing:.06em;color:var(--navy)}
+html[lang="en"] .pm-closing{letter-spacing:.01em}
+.pm-sign{margin:clamp(48px,5vw,64px) 0 0;text-align:right;font-size:14px;line-height:1.9;color:#4a5a72;letter-spacing:.04em}
+.pm-sign span{display:block}
+.pm-sign .pm-sign-name{font-family:'Noto Serif JP',serif;font-size:18px;color:var(--navy);letter-spacing:.1em}
+@media (max-width:680px){
+  .pm-quote{text-align:left;margin-top:48px}
+  .pm-closing{text-align:left}
+  .pm-sign{text-align:left;margin-top:40px}
+}

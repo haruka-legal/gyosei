@@ -6,6 +6,7 @@ description: "Para personas extranjeras casadas con una persona de nacionalidad 
 seoTitle: "Visa de cónyuge en Japón: requisitos y documentos"
 seoDescription: "¿Está casado con una persona japonesa o con un residente permanente? Requisitos de la visa de cónyuge, cómo solicitarla, documentos y qué saber después."
 date: 2026-12-08
+updated: 2026-12-11
 tags: ["spouse-visa", "family", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "Si está casado con una persona de nacionalidad japonesa o con un residente permanente, puede solicitar el estatus de residencia de cónyuge. Requisitos, procedimiento, documentos y qué saber una vez concedido."
 altUrls:
@@ -193,13 +194,13 @@ Consúltenos antes de presentar la solicitud si:
 | Servicio | Tarifa |
 |---|---|
 | Revisión inicial de su situación y presupuesto | Gratuita |
-| Evaluación inicial de elegibilidad | Desde 5,000 yenes |
+| Evaluación migratoria | Desde 10,000 yenes |
 | Certificado de Elegibilidad (traer a su cónyuge desde el extranjero) | 121,000 yenes |
 | Cambio de estatus de residencia | 121,000 yenes |
 | Prórroga del periodo de estancia | 55,000 yenes |
 | Apoyo con los trámites de matrimonio internacional | Desde 55,000 yenes |
 
-La revisión inicial de su situación y el presupuesto son gratuitos. Si necesita una evaluación detallada de los requisitos o de las posibilidades de su solicitud, la realizamos dentro de la Evaluación inicial de elegibilidad (de pago).<br>
+La revisión inicial de su situación y el presupuesto son gratuitos. Si necesita una evaluación detallada de los requisitos o de las posibilidades de su solicitud, la realizamos dentro de la Evaluación migratoria (de pago).<br>
 Pueden aplicarse honorarios adicionales según sus circunstancias. Le facilitaremos un presupuesto antes de formalizar la contratación de nuestros servicios.<br>
 La expedición del COE no está sujeta a tasas oficiales. Cuando se aprueba un cambio o una prórroga, se paga a inmigración una tasa oficial según el periodo de estancia concedido (de 18,000 a 75,000 yenes en ventanilla; las solicitudes en línea están sujetas a tasas oficiales más bajas). La solicitud de la visa en el extranjero y la obtención de certificados también pueden generar gastos.<br>
 Nuestros servicios no garantizan la obtención del estatus de residencia ni la aprobación de la prórroga.

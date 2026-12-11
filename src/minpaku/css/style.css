@@ -541,3 +541,18 @@ footer { background: #121213; color: var(--gray); text-align: center; font-size:
 .area-list { margin-top: 8px; }
 .area-list li { font-size: 14px; line-height: 1.9; padding: 6px 0; border-bottom: 1px solid var(--line-soft); }
 .area-ward { display: inline-block; min-width: 8.5em; color: var(--mute); font-size: 13px; }
+
+/* ---------- 民泊トップ：青系のヒーローと3つの方法の比較表 ---------- */
+.hero--minpaku { background: linear-gradient(160deg, #10324f 0%, #0b2238 55%, #081827 100%); }
+.hero--minpaku::after { background: linear-gradient(to bottom, transparent, #2c4a66 30%, #2c4a66 70%, transparent); }
+.compare-wrap { margin-top: 40px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.compare-table { min-width: 640px; }
+.compare-table th, .compare-table td { vertical-align: top; }
+.compare-table td:last-child, .compare-table th:last-child { text-align: left; white-space: normal; }
+.compare-table tbody th { font-weight: 500; width: 22%; background: var(--mist); font-size: 13px; }
+.compare-table thead th { text-align: center; }
+.compare-sub { font-size: 12px; opacity: .75; }
+#tokyo .flow-list { margin-top: 32px; }
+#tokyo .flow-list li { margin-bottom: 10px; line-height: 1.9; }
+.compare-hint { display: none; margin-top: 32px; font-size: 12px; color: var(--gray); }
+@media (max-width: 700px) { .compare-hint { display: block; } .compare-wrap { margin-top: 8px; } }

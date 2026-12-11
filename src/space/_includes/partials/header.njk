@@ -11,7 +11,7 @@
 
 <!-- ===================== HEADER ===================== -->
 <header id="site-header">
-  <div class="sitebar"><div class="sitebar-in"><span class="sitebar-here">{{ u.sitebarHere | safe }}</span><a class="sitebar-home" href="{{ u.sitebarHome.href }}">{{ u.sitebarHome.lead | safe }}<span class="sitebar-arr" aria-hidden="true">→</span><span class="sitebar-top">{{ u.sitebarHome.main | safe }}</span></a></div></div>
+  <div class="sitebar"><div class="sitebar-in"><span class="sitebar-here">{{ u.sitebarHere | safe }}<span class="sitebar-hours">{{ u.sitebarHours }}</span></span><a class="sitebar-home" href="{{ u.sitebarHome.href }}">{{ u.sitebarHome.lead | safe }}<span class="sitebar-arr" aria-hidden="true">→</span><span class="sitebar-top">{{ u.sitebarHome.main | safe }}</span></a></div></div>
   <div class="header-inner">
     <a class="logo" href="{{ homeHref }}" aria-label="{{ u.logoAria }}">
       <div class="logo-img-wrap">
@@ -25,11 +25,9 @@
     <div class="header-cta-wrap">
       <a href="{{ site.whatsappUrl if u.cta1.key == 'whatsapp' else site.lineUrl }}" class="header-cta" target="_blank" rel="noopener">
         {{ u.cta1.label }}
-        <span class="header-cta-sub">{{ u.cta1.sub }}</span>
       </a>
       <a href="{{ homeHref }}#contact" class="header-cta header-cta-form">
         {{ u.cta2.label }}
-        <span class="header-cta-sub">{{ u.cta2.sub }}</span>
       </a>
     </div>
     {# 言語切替（JP / EN）。スマホでもメニューを開かずに切り替えられるよう、ハンバーガーの左に常に表示 #}

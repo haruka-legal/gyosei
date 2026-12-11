@@ -118,16 +118,14 @@ module.exports = {
           <ul class="flow-list"><li>当事務所で対応できる内容か</li><li>契約交渉・登記・税務など、他の専門家の対応が必要な内容が含まれていないか</li></ul>`,
         },
         {
-          title: "調査・回答プラン",
-          price: "10,000円〜",
+          title: "調査・ご提案",
           body: `<p class="flow-text">事業計画や資料を確認し、必要になる手続・提出先・準備の時期などを整理してご案内いたします。必要に応じて、オンライン会議（Google Meet・Zoom）やお電話で追加の確認を行う場合があります（ビデオ通話・お電話は日本語のみ）。</p>
-          <div class="flow-notes"><p>※ 本プランは事前決済制となります</p><p>※ 内容に応じて個別見積となる場合があります（ご依頼前に金額をお伝えします）</p><p>※ 当事務所で対応困難と判断した場合は返金いたします</p><p>※ 優先対応をご希望の場合は、10,000円〜の追加料金がかかります（対応可能な場合に限ります）</p></div>`,
+          <div class="flow-notes"><p>※ 費用がかかる場合は、事前にお見積りをお伝えします</p></div>`,
         },
         {
           title: "正式受任",
           final: true,
           body: `<p class="flow-text">申請書類の作成などをご希望の場合は、業務の範囲・期間・費用をご案内したうえで、正式にご依頼を承ります。</p>
-          <p class="flow-text" style="color:var(--text-mid);font-size:14px;margin-top:8px;">調査結果をお送りした日から3か月以内に同じ案件を正式にご依頼いただいた場合は、調査・回答プランの料金のうち5,000円を当事務所の報酬から差し引きます。</p>
           <div class="flow-infobox"><div class="flow-infobox-label">ご確認事項</div><ul class="flow-list"><li>正確なご案内のため、ご回答までお時間をいただく場合があります</li><li>内容に応じて追加の資料をお願いする場合があります</li><li>継続的な無料相談は承っておりません</li></ul></div>`,
         },
       ],
@@ -135,19 +133,11 @@ module.exports = {
       ctaSub: "フォームで相談する",
     },
     fees: {
-      title: "料金のご案内",
-      desc: "事業の内容と業務の範囲に応じて、お引き受けする前にお見積りします。",
-      head: ["業務", "料金"],
-      groups: [
-        { title: "ご相談・調査", rows: [["初回のご相談（お話を伺い、必要になりそうな手続と費用の目安をご案内）", "無料"], ["調査・回答プラン（資料を確認して、必要な手続・準備の時期などを整理）", "¥10,000〜"]] },
-        { title: "許認可・在留資格の手続", rows: [["宇宙活動法の許可・認定の申請", "お見積り"], ["衛星リモートセンシング法の許可・認定の申請", "お見積り"], ["無線局の免許申請", "お見積り"], ["輸出許可・役務取引許可の申請", "お見積り"], ["外国人技術者・研究者・経営者の在留資格", `<a href="${site.internationalUrl}#fees" style="color:var(--blue);text-decoration:underline">ビザの料金表</a>`]] },
-      ],
-      note: `<strong>【共通事項】</strong><br>
-      ・料金：表示の金額が報酬のお支払い総額です（消費税はかかりません）<br>
-      ・お支払い：報酬は業務に着手する前にお支払いいただきます（銀行振込）。振込先はお見積り・請求書でご案内します<br>
-      ・別途実費：官公署に支払う手数料・証明書の取得費用・郵送料・翻訳を外部に依頼する場合の費用など（事前にお見積りします）<br>
-      ・海外からのお支払い：送金手数料はご依頼者さまのご負担となります<br>
-      ・訪問の費用：オンライン・永田町の面談室でのご相談は不要です。訪問の場合、東京都内は交通費の実費、東京都外は交通費の実費と日当、日帰りが難しい遠方・海外は宿泊費の実費もいただきます（事前にお見積りします）`,
+      title: "料金について",
+      desc: "宇宙関連の手続きは、事業の内容によって必要な作業が大きく異なります。料金はご相談の内容を伺ったうえで、お引き受けする前にお見積りします。",
+      head: [],
+      groups: [],
+      note: "初回のご相談は無料です。官公署に支払う手数料などの実費は、報酬とは別にお願いしています。",
     },
     articles: {
       title: "お役立ち記事",
@@ -155,21 +145,31 @@ module.exports = {
       more: "過去の記事はこちら",
       empty: "記事は準備中です。",
     },
+    mission: {
+      title: "宇宙への挑戦を支えるもの。",
+      blocks: [
+        ["1955年、わずか23センチメートルのペンシルロケットの発射実験から始まった日本の宇宙開発。", "その挑戦は人工衛星の打上げや宇宙探査へと広がり、今では民間企業が宇宙を舞台に新たなビジネスを生み出す時代を迎えています。"],
+        ["宇宙産業の発展を支えているのは技術革新だけではありません。", "安全な宇宙活動を実現するための法制度、新たな事業を始めるための許認可、国境を越えて集まる技術者や研究者。", "その挑戦の背景には数多くの行政手続きがあります。"],
+        ["遥か行政書士事務所は、行政手続きの専門家として宇宙産業に挑む企業を支援します。"],
+      ],
+    },
     profile: {
       title: "代表挨拶",
-      name: "岸 はるか",
-      role: "遥か行政書士事務所 代表行政書士",
-      reg: `${site.representative.association} 所属　登録番号 第${site.representative.registrationNumber}号`,
       photoAlt: "岸はるか 代表行政書士 遥か行政書士事務所",
-      body: `はじめまして。代表の岸です。<br><br>
-          宇宙ビジネスは、ロケットや人工衛星の技術だけで成り立っているわけではありません。打上げや衛星の運用の許可、電波の免許、輸出の管理、そして海外から迎える技術者の在留資格。多くの行政手続が、その挑戦を支えています。<br><br>
-          日本の宇宙開発には、1955年のペンシルロケットの発射実験から数えて70年以上の歴史があります。けれども長いあいだ、それは国や一部の大企業が担うもので、民間のビジネスとして広く知られてきたわけではありません。民間の企業が次々と参入し、宇宙が「ビジネスの場」として注目されるようになったのは近年のことです。2026年には宇宙活動法が改正され、審査の基準もいまの時代に合わせて整えられている途中にあります。前例の少ない手続も多く、この分野を専門に扱う行政書士もまだ多くありません。<br><br>
-          だからこそ、最初から「できる・できない」と線を引くことはしません。事業者さまのお話を伺い、法令や行政機関の情報を一つずつ確かめながら、どの手続が必要で、どう進めればよいのかを一緒に考えます。答えが用意されていない課題にも、一緒に解決策を見つけていきましょう。<br><br>
-          当事務所は、外国人の在留資格を中心とする国際業務に取り組んでいます。国内の事業者さまにも、日本に進出する海外の企業さまにも、手続の面から事業を支える存在でありたいと思っています。<br><br>
-          技術の挑戦に集中していただけるよう、誠実にお手伝いしてまいります。`,
-      quoteLabel: "事務所名「遥か」に込めた思い",
-      quote: `「はるか」は、私自身の名前でもあります。<em>両親から「広い心を持った子に」という願いを込めてつけてもらいました。</em>遠くまで広がる海や大地、そして宇宙。「遥か」という言葉には、果てしない広がりを感じさせるものがあり、私はこの言葉をとても気に入っています。<br><br>
-          受け継いだものを大切にしながら、人と人、過去と未来をつなぐ。受け継ぎ、つなぎ、遥か未来へ。それが、遥か行政書士事務所の理念です。`,
+      paras: [
+        "学生時代に星や星座の美しさに魅了されて以来、宇宙は私にとって特別な存在です。全国各地の天文台や宇宙関連施設を訪れ、日本の宇宙開発の拠点である種子島や米国ヒューストンに滞在したこともあります。",
+        "一人の宇宙ファンとして宇宙産業のさらなる発展を願っています。旅行が好きな私にとって、いつか宇宙が身近な旅先の一つになる未来は想像するだけでも心が躍ります。",
+        "宇宙は人類が抱き続けてきた夢であり、未来への希望でもあります。",
+        "その実現に向けて挑戦を続ける企業や技術者、研究者の方々を行政書士として支えたい。そんな思いから、宇宙ビジネス支援事業を立ち上げました。",
+        "当事務所では主力業務であるビザ・在留資格の専門性を生かした海外技術者・研究者の受入れ支援に加え、宇宙関連事業の許認可や事業展開に伴う行政手続きの支援にも取り組んでいます。",
+        "企業や研究機関、さまざまな分野の専門家と連携しながら宇宙産業の発展に貢献してまいります。",
+      ],
+      quote: "That’s one small step for a man, one giant leap for mankind.",
+      quoteCite: "Neil Armstrong, 1969",
+      quoteTrans: "一人の人間にとっては小さな一歩だが、人類にとっては偉大な飛躍である。",
+      closing: "人類が次なる一歩を踏み出すとき、その挑戦を支える一人でありたいと思っています。",
+      sign: ["遥か行政書士事務所", "代表行政書士　岸 はるか", "東京都行政書士会所属", `行政書士登録番号　第${site.representative.registrationNumber}号`],
+      signNameIndex: 1,
     },
     access: {
       title: "事務所案内",
@@ -181,7 +181,7 @@ module.exports = {
         ・オンライン（全国・海外から。英語は文章でのやり取りのみ）<br>
         ・永田町駅近くの面談室で対面（他社オフィスの一室をお借りしています。事前予約制）<br>
         ・ご指定の場所へ訪問（射場・事業所など。遠方・海外もご相談ください）<br>
-        <span style="font-size:14px;color:var(--text-light)">訪問の場合は、交通費などの実費を別途いただきます（くわしくは<a href="#fees">料金</a>をご覧ください）。</span>`],
+        <span style="font-size:14px;color:var(--text-light)">訪問の場合は、交通費などの実費を別途いただきます。</span>`],
         ["営業時間・連絡先", `LINE・WhatsApp・お問い合わせフォーム：24時間365日受付<br>
         <span style="font-size:14px;color:var(--text-light)">（原則24時間以内に返信いたします）</span><br>
         メール：<a href="mailto:info@haruka-legal.com" style="color:inherit;text-decoration:underline;text-underline-offset:3px">info@haruka-legal.com</a>`],
@@ -196,7 +196,7 @@ module.exports = {
       { q: "会社設立前や、事業の構想段階でも相談できますか？", a: "はい。事業を始める前に、どのような許可や届出が必要になりそうか、いつ頃から準備を始めればよいかを確認するためのご相談もお受けしています。" },
       { q: "ロケットや人工衛星の技術的な書類も作ってもらえますか？", a: "設計や安全性の評価など、技術的な判断が必要な部分は、事業者さまの技術担当の方が作成する資料や評価結果をもとにします。当事務所は、それらの資料を行政手続に必要な形に整理し、申請書類の作成や行政機関とのやり取りをお手伝いします。" },
       { q: "海外の企業からも依頼できますか？", a: "はい。海外の企業からのご相談にも対応しています。英語でのやり取りは、メール・WhatsApp などの文章（テキスト）で承ります。ビデオ通話でのご相談は日本語のみとなります。" },
-      { q: "相談は無料ですか？", a: "初回のご相談は無料です。お話を伺い、必要になりそうな手続と費用の目安をご案内します。資料を確認したうえでの個別の調査・回答は「調査・回答プラン」（10,000円〜）となります。" },
+      { q: "相談は無料ですか？", a: "初回のご相談は無料です。お話を伺い、必要になりそうな手続をご案内します。資料の確認や調査が必要な場合は、事前にお見積りをお伝えします。" },
       { q: "東京以外の企業でも依頼できますか？", a: "はい。オンラインと郵送で、日本全国・海外からのご相談をお受けしています。射場や事業所など現地へ伺うことも可能です（交通費などの実費は別途いただきます）。" },
       { q: "契約書の作成や登記、税金の相談もできますか？", a: "法律上の紛争や契約交渉は弁護士、会社の登記は司法書士、税務は税理士の業務のため、当事務所では行えません。必要な場合はその旨をお伝えし、専門家へご相談いただけるようご案内します。" },
     ],
@@ -324,16 +324,14 @@ module.exports = {
           <ul class="flow-list"><li>Whether the matter is within the scope of our practice</li><li>Whether it includes matters that require another professional, such as contract negotiation, company registration or tax</li></ul>`,
         },
         {
-          title: "Research and Advice Plan",
-          price: "From JPY 10,000",
+          title: "Research and proposal",
           body: `<p class="flow-text">We review your business plan and documents and send you a written summary of the procedures required, where to file and when to start preparing. If needed we may follow up by video call (Google Meet or Zoom) or phone; please note that calls are available in Japanese only.</p>
-          <div class="flow-notes"><p>* Payment is required in advance.</p><p>* Some matters may require an individual quote, which we will provide before you commit.</p><p>* If we find that we cannot handle the matter, we will refund the fee.</p><p>* Priority handling is available for an additional fee from JPY 10,000, where possible.</p></div>`,
+          <div class="flow-notes"><p>* If any fees apply, we will provide a quote in advance.</p></div>`,
         },
         {
           title: "Formal engagement",
           final: true,
           body: `<p class="flow-text">If you would like us to prepare applications or handle other work, we will set out the scope, timeline and fees before formally accepting the engagement.</p>
-          <p class="flow-text" style="color:var(--text-mid);font-size:14px;margin-top:8px;">If you formally engage us for the same matter within three months of receiving our research results, JPY 5,000 of the Research and Advice Plan fee will be credited against our fees.</p>
           <div class="flow-infobox"><div class="flow-infobox-label">Please note</div><ul class="flow-list"><li>To ensure accuracy, our answers may take some time</li><li>We may ask for additional documents depending on the matter</li><li>We do not offer ongoing free consultations</li></ul></div>`,
         },
       ],
@@ -342,18 +340,10 @@ module.exports = {
     },
     fees: {
       title: "Fees",
-      desc: "We provide a quote before accepting any engagement, based on your business and the scope of work.",
-      head: ["Service", "Fee"],
-      groups: [
-        { title: "Consultation and research", rows: [["Initial consultation (we listen to your plans and outline the likely procedures and costs)", "Free"], ["Research and Advice Plan (we review your documents and set out the required procedures and timeline)", "From JPY 10,000"]] },
-        { title: "Licensing and visa procedures", rows: [["Space Activities Act permissions and certifications", "Quote"], ["Remote Sensing Act licenses and certification", "Quote"], ["Radio station license applications", "Quote"], ["Export and technology transfer license applications", "Quote"], ["Visas for foreign engineers, researchers and executives", `<a href="${site.visaUrl}#fees" style="color:var(--blue);text-decoration:underline">Visa fee table</a>`]] },
-      ],
-      note: `<strong>General terms</strong><br>
-      ・Fees: The amounts shown are the total professional fees payable. No consumption tax is added.<br>
-      ・Payment: Fees are payable in Japanese yen by bank transfer before work begins. Bank details are provided with our quote or invoice.<br>
-      ・Expenses: Government fees, certificate costs, postage and outside translation costs are charged separately at cost (quoted in advance).<br>
-      ・Payments from abroad: International transfer fees are borne by the client.<br>
-      ・Visits: No travel charge for online meetings or meetings at our room near Nagatacho Station. For visits we charge actual travel costs within Tokyo; outside Tokyo, travel costs plus a daily allowance; and accommodation where a same-day return is not possible, including overseas (quoted in advance).`,
+      desc: "Space-related procedures vary widely depending on the nature of your business. We will provide a quote after hearing about your plans and before accepting any engagement.",
+      head: [],
+      groups: [],
+      note: "The initial consultation is free. Government fees and other out-of-pocket expenses are charged separately from our professional fees.",
     },
     articles: {
       title: "Insights",
@@ -361,20 +351,31 @@ module.exports = {
       more: "View all articles (Japanese)",
       empty: "Articles are in preparation.",
     },
+    mission: {
+      title: "Behind Every Step into Space",
+      blocks: [
+        ["Japan’s journey into space began in 1955 with the launch tests of the Pencil Rocket, measuring just 23 centimeters in length.", "From satellite launches to deep-space exploration, that journey has brought us to an era in which private companies are creating new business opportunities beyond Earth."],
+        ["Yet technological innovation alone does not drive the space industry forward.", "Regulatory frameworks that ensure safe space activities, licenses and permits for new business ventures, and the movement of engineers and researchers across borders are all essential to its progress.", "Behind these endeavors lies a wide range of administrative and regulatory procedures."],
+        ["At HARUKA Gyoseishoshi Office, we help space businesses navigate these requirements in Japan."],
+      ],
+    },
     profile: {
-      title: "A Message from Our Representative",
-      name: "Haruka Kishi",
-      role: "Representative Gyoseishoshi Lawyer, HARUKA Gyoseishoshi Office",
-      reg: `Member of the Tokyo Gyoseishoshi Lawyers Association, Registration No. ${site.representative.registrationNumber}`,
-      photoAlt: "Haruka Kishi, Representative Gyoseishoshi Lawyer, HARUKA Gyoseishoshi Office",
-      body: `Space businesses are not built on rocket and satellite technology alone. Launch and spacecraft operation licenses, radio licenses, export control and visas for engineers coming from abroad: many government procedures support that work.<br><br>
-          Japan’s space development has a history of more than 70 years, dating back to the Pencil Rocket launch experiments of 1955. For most of that time it was led by the government and a small number of large companies. Only in recent years have private companies entered in large numbers and space come to be seen as a place for business. The Space Activities Act was amended in 2026, and the review standards are still being updated. Many procedures have few precedents, and there are still few Gyoseishoshi Lawyers who focus on this field.<br><br>
-          That is why we do not start by drawing lines around what can and cannot be done. We listen to your plans, check the laws and official information one step at a time and work out with you which procedures are needed and how to proceed. Even where no ready-made answer exists, we will find a way forward together.<br><br>
-          Our practice centers on international matters, particularly visas and residence status. We aim to support both Japanese companies and overseas companies entering Japan on the procedural side of their business.<br><br>
-          We will help you sincerely so that you can stay focused on your technical challenges.`,
-      quoteLabel: "About the name “Haruka”",
-      quote: `Haruka is also my own name. <em>My parents chose it with the wish that I would grow up with an open heart.</em> In Japanese, haruka (遥か) evokes a vast distance: the sea and land stretching far away, and space itself. I have always loved the word.<br><br>
-          Valuing what we inherit while connecting people with people and the past with the future: carrying it forward into the distant future. That is the philosophy of HARUKA Gyoseishoshi Office.`,
+      title: "Message from the Founder",
+      photoAlt: "Haruka Kishi, Founder of HARUKA Gyoseishoshi Office",
+      paras: [
+        "My fascination with space began during my student years, when I fell in love with the stars and constellations. Over the years, I have visited astronomical observatories and space-related facilities across Japan and spent time in Tanegashima and Houston, Texas, both important centers of space exploration.",
+        "As a lifelong space enthusiast, I hope to see the space industry continue to grow. I also love traveling, and the prospect of a future in which space travel becomes accessible to more people genuinely excites me.",
+        "Space has long represented humanity’s dreams and hopes for the future.",
+        "I established our space business support practice with a desire to contribute to that future by supporting the companies, engineers and researchers working to make it possible.",
+        "Building on our core practice in Japanese immigration law and procedures, we support the recruitment of international engineers and researchers, as well as regulatory applications and administrative procedures related to space business operations and expansion in Japan.",
+        "Through collaboration with companies, research institutions and professionals across different disciplines, we aim to contribute to the continued development of the space industry.",
+      ],
+      quote: "That’s one small step for a man, one giant leap for mankind.",
+      quoteCite: "Neil Armstrong, 1969",
+      quoteTrans: "",
+      closing: "As humanity takes its next step, I hope to play a part in supporting those who make it possible.",
+      sign: ["Haruka Kishi", "Founder & Gyoseishoshi Lawyer", "HARUKA Gyoseishoshi Office", "Member of the Tokyo Gyoseishoshi Lawyers Association", `Registration No. ${site.representative.registrationNumber}`],
+      signNameIndex: 0,
     },
     access: {
       title: "Office Information",
@@ -386,7 +387,7 @@ module.exports = {
         ・Online, from anywhere in Japan or abroad (in English, by written communication only)<br>
         ・In person at a meeting room near Nagatacho Station (a room we use in another company’s office; by appointment)<br>
         ・At a location of your choice, such as a launch site or your office (including remote areas and overseas)<br>
-        <span style="font-size:14px;color:var(--text-light)">Travel and other expenses for visits are charged separately (see <a href="#fees">Fees</a>).</span>`],
+        <span style="font-size:14px;color:var(--text-light)">Travel and other expenses for visits are charged separately.</span>`],
         ["Hours and contact", `WhatsApp, LINE and contact form: open 24 hours, 365 days a year<br>
         <span style="font-size:14px;color:var(--text-light)">(We aim to reply within 24 hours.)</span><br>
         Email: <a href="mailto:info@haruka-legal.com" style="color:inherit;text-decoration:underline;text-underline-offset:3px">info@haruka-legal.com</a>`],
@@ -401,7 +402,7 @@ module.exports = {
       { q: "Can we consult you before our company is set up, or while our plans are still at the concept stage?", a: "Yes. We regularly advise on which licenses and notifications are likely to be needed and when to start preparing, before a business is launched." },
       { q: "Can you prepare the technical documents for our rocket or satellite?", a: "Technical judgments such as design and safety assessment are based on materials and evaluations prepared by your engineering team. We organize those materials into the form required for the government procedures, prepare the applications and handle communication with the authorities." },
       { q: "Do you work with companies based outside Japan?", a: "Yes. We work with overseas companies in English by email, WhatsApp and other written channels. Video consultations are available in Japanese only." },
-      { q: "Is the consultation free?", a: "The initial consultation is free. We listen to your plans and outline the likely procedures and costs. Individual research and written advice based on your documents is provided under our Research and Advice Plan (from JPY 10,000)." },
+      { q: "Is the consultation free?", a: "The initial consultation is free. We listen to your plans and outline the likely procedures. If further research or document review is needed, we will provide a quote in advance." },
       { q: "Can companies outside Tokyo work with you?", a: "Yes. We work with clients throughout Japan and overseas online and by post. We can also visit launch sites, offices and other locations (travel and other expenses are charged separately)." },
       { q: "Can you also handle contracts, company registration or tax?", a: "Disputes and contract negotiations are handled by attorneys, company registration by judicial scriveners and tax by certified tax accountants, so these are outside our practice. When they are needed we will let you know and refer you to the appropriate professional." },
     ],

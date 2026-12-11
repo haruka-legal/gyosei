@@ -6,7 +6,7 @@ description: "Para conservar la nacionalidad japonesa de un hijo nacido en EE. U
 seoTitle: "Hijos nacidos en EE. UU.: conservar la nacionalidad japonesa"
 seoDescription: "Para conservar la nacionalidad japonesa de un hijo nacido en EE. UU., hay que presentar la reserva de nacionalidad en 3 meses. Qué hacer si venció el plazo."
 date: 2026-07-14
-updated: 2026-11-26
+updated: 2026-12-11
 tags: ["nationality", "dual-citizenship", "family-register", "united-states"]
 excerptText: "Para conservar la nacionalidad japonesa de un hijo nacido en EE. UU. con ambas nacionalidades, hay que presentar la reserva de nacionalidad dentro de los 3 meses siguientes al nacimiento. Qué hacer si ya pasó el plazo."
 faq:
@@ -85,7 +85,7 @@ En las consultas sobre la nacionalidad japonesa de hijos nacidos en el extranjer
 La notificación de recuperación y la solicitud de naturalización deben presentarse en persona en una Oficina de Asuntos Jurídicos por el interesado. Si es menor de 15 años, la presenta su representante legal (normalmente, el padre o la madre). Si se necesita un trámite fuera del ámbito de un gyoseishoshi, como un procedimiento ante el tribunal de familia, se lo indicaremos.
 
 Como los trámites presentados y las anotaciones del registro familiar varían de una familia a otra, empezamos comprobando lo que realmente se ha presentado.<br>
-HARUKA Gyoseishoshi Office investiga qué trámites son posibles para su familia y se los explica. Atendemos consultas desde el extranjero por correo electrónico o chat. Los honorarios por la investigación y el asesoramiento individualizados parten de 5,000 yenes, y le daremos un presupuesto según su caso antes de empezar.
+HARUKA Gyoseishoshi Office investiga qué trámites son posibles para su familia y se los explica. Atendemos consultas desde el extranjero por correo electrónico o chat. Los honorarios por la investigación y el asesoramiento individualizados parten de 10,000 yenes, y le daremos un presupuesto según su caso antes de empezar.
 
 ### Referencias
 

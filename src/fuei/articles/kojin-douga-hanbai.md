@@ -2,7 +2,7 @@
 layout: layouts/article.njk
 title: "個人・副業でアダルト動画を売るには届出が必要？OnlyFans・Fantia・FC2・myfansの注意点"
 seoTitle: "個人・副業でアダルト動画を売るには届出が必要？OnlyFans・Fantiaなど"
-description: "OnlyFansやFantia、FC2コンテンツマーケット、myfansなどで、個人や副業で撮ったアダルト動画や画像を売るときに必要な風営法の届出をまとめました。サイト側が届出をしていても自分の届出が要るのか、届出の出し先と書類、無料で見せる場合やOnlyFans・Pornhubなど海外のサイトを使う場合の考え方、届出をしても許されないこと、すでに売り始めている場合や家族・勤務先に知られずに相談したい場合の考え方まで説明します。"
+description: "OnlyFansやFantia、FC2などで、個人や副業としてアダルト動画を売るときに必要な風営法の届出を整理しました。サイト側の届出との関係、届出の出し先と書類、海外のサイトを使う場合の考え方を説明します。"
 keywords: "副業,個人撮影,開業届,身バレ,アダルト動画,販売,Fantia,FC2,コンテンツマーケット,myfans,マイファンズ,OnlyFans,Pornhub,クリエイター,映像送信型性風俗特殊営業,届出,風営法,警察署,年齢確認,無修正"
 category: "性風俗・アダルト"
 datePublished: 2026-11-15

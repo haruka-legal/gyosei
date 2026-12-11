@@ -6,6 +6,7 @@ description: "For international students in Japan who have received a job offer:
 seoTitle: "Student Visa to Work Visa in Japan: When to Apply"
 seoDescription: "For an April start, apply between December 1 and the end of January. What to confirm with your future employer and what to watch for after graduation."
 date: 2026-11-30
+updated: 2026-12-11
 tags: ["students", "status-of-residence", "work"]
 excerptText: "For an April start, apply between December 1 and the end of January. What to confirm with your future employer, points to check if you are worried about approval, and what to watch out for after graduation."
 altUrls:
@@ -156,13 +157,13 @@ Contact us before you apply if:
 - You have worked part-time beyond the hours you were permitted
 - You are worried about applying by the end of January
 
-Under our Initial Eligibility Assessment, we review your job duties, education and residence record, and tell you whether your case appears to meet the requirements and what you need to prepare. You can also ask us to support you with the application itself.
+Under our Visa Assessment, we review your job duties, education and residence record, and tell you whether your case appears to meet the requirements and what you need to prepare. You can also ask us to support you with the application itself.
 
 - **Initial review of your situation**: Free
-- **Initial Eligibility Assessment**: From ¥5,000
+- **Visa Assessment**: From ¥10,000
 - **Application for change to Engineer/Specialist in Humanities/International Services**: ¥121,000
 
-We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments start at ¥5,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If you then hire us for your application, the assessment fee will be credited toward our service fee. The government fee paid to Immigration is separate. The amount depends on the period of stay granted and how you apply (¥10,000 to ¥75,000 for in-person applications; slightly less for online applications). Neither the assessment nor our application support guarantees that a status of residence will be granted.
+We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case assessments start at ¥10,000. Fees vary depending on the scope and complexity of your case, and we will provide a quote before you proceed. If, within 3 months of receiving the results, you formally hire us for the same case and our fee is ¥100,000 or more, we deduct the ¥10,000 base fee of the assessment from our fee. The government fee paid to Immigration is separate. The amount depends on the period of stay granted and how you apply (¥10,000 to ¥75,000 for in-person applications; slightly less for online applications). Neither the assessment nor our application support guarantees that a status of residence will be granted.
 
 Consultations in English and Spanish are handled in writing, by email or chat (LINE or WhatsApp). Consultations in Japanese are also available by video call.
 
