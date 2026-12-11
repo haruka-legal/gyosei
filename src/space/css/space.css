@@ -174,3 +174,27 @@
 .article-refs ul { list-style: none; padding: 0; margin: 0 0 32px; }
 .article-refs li { font-size: 14.5px; line-height: 1.8; padding: 6px 0; border-bottom: 1px solid rgba(26,106,181,.1); }
 .article-refs a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; word-break: break-all; }
+
+/* ===== 言語切替（JP / EN）：ヘッダー右上。スマホでもハンバーガーの左に常に表示 ===== */
+.lang-sw{display:flex;align-items:center;gap:6px;margin-left:18px;font-family:'Noto Sans JP',sans-serif;font-size:13px;letter-spacing:.08em;white-space:nowrap}
+.lang-sw a{color:#8a97ab;text-decoration:none;padding:4px 2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.lang-sw a:hover,.lang-sw a:focus-visible{color:var(--navy);outline:none}
+.lang-sw a.is-on{color:var(--navy);font-weight:700;border-bottom-color:var(--navy)}
+.lang-sw-sep{color:#c3ccd8}
+@media (min-width:681px) and (max-width:1000px){.lang-sw{margin-left:16px}}
+@media (max-width:680px){.lang-sw{margin-left:auto;font-size:13px;gap:5px}.lang-sw a{padding:8px 3px}.hamburger{margin-left:10px}}
+
+/* 英語版：見出しの字間を英文向けに調整（日本語版はそのまま） */
+html[lang="en"] .hs-title{letter-spacing:.03em;padding-left:0;line-height:1.24}
+html[lang="en"] .hs-sub,html[lang="en"] .hs-items{letter-spacing:.03em}
+html[lang="en"] .hs-msg{letter-spacing:.01em}
+html[lang="en"] .section-title,html[lang="en"] .ft-title,html[lang="en"] .service-name{letter-spacing:.01em}
+.header-inner .header-cta-wrap{margin-left:auto}
+/* 英語版スマホ：事務所名が長いので小さくし、言語切替とメニューが画面内に収まるようにする */
+@media (max-width:680px){
+  .header-inner .logo{min-width:0;flex-shrink:1}
+  html[lang="en"] .logo-text{font-size:14px;line-height:1.3;white-space:normal;max-width:12em}
+  .lang-sw,.hamburger{flex-shrink:0}
+  html[lang="en"] .logo-sub{display:none}
+}
+@media (max-width:380px){html[lang="en"] .logo-text{font-size:13px}}

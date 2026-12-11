@@ -1,0 +1,310 @@
+{# 宇宙サイトのトップページ本体（日本語版・英語版で共通）。文章は _data/home.js の home[lang] から入れる #}
+{% set t = home[L] %}
+{% set icons = ["<svg viewBox=\"0 0 24 24\"><path d=\"M12 2c3 2.5 4.5 6 4.5 10.5L12 17l-4.5-4.5C7.5 8 9 4.5 12 2z\"/><path d=\"M7.5 12.5L5 15l2 2\"/><path d=\"M16.5 12.5L19 15l-2 2\"/><path d=\"M10 19.5l2 2.5 2-2.5\"/><circle cx=\"12\" cy=\"9\" r=\"1.5\"/></svg>", "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18\"/><path d=\"M12 3a14 14 0 0 1 0 18\"/><path d=\"M12 3a14 14 0 0 0 0 18\"/></svg>", "<svg viewBox=\"0 0 24 24\"><path d=\"M5 19a9 9 0 0 1 0-14\"/><path d=\"M8.5 15.5a4 4 0 0 1 0-7\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/><path d=\"M15.5 8.5a4 4 0 0 1 0 7\"/><path d=\"M19 5a9 9 0 0 1 0 14\"/></svg>", "<svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"13\" rx=\"2\"/><path d=\"M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/><path d=\"M3 12h18\"/></svg>", "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"7\" r=\"4\"/><path d=\"M5.5 21a6.5 6.5 0 0 1 13 0\"/></svg>", "<svg viewBox=\"0 0 24 24\"><path d=\"M3 21h18\"/><path d=\"M5 21V8l7-5 7 5v13\"/><path d=\"M9 21v-6h6v6\"/></svg>"] %}
+
+<!-- ===================== HERO ===================== -->
+<section class="hero hero--space">
+  <img class="hero-moon" src="{{ root }}images/moon.jpg" alt="" width="60" height="60" aria-hidden="true">
+  <div class="hs-inner">
+    <h1 class="hs-title">{{ t.hero.title | safe }}</h1>
+    <p class="hs-sub">{{ t.hero.sub }}</p>
+    <ul class="hs-items">
+      {% for it in t.hero.items %}<li>{{ it }}</li>{% endfor %}
+    </ul>
+    <p class="hs-msg">{{ t.hero.msg | safe }}</p>
+    <div class="hs-actions">
+      <a href="#contact" class="hs-cta">{{ t.hero.cta }}</a>
+      <a href="#services" class="hs-more">{{ t.hero.more }}<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+  <p class="hero-credit">{{ t.hero.credit }}</p>
+</section>
+
+<!-- ===================== WORRIES ===================== -->
+<div class="worries-section" id="worries">
+  <div class="container reveal">
+    <h2 class="section-title">{{ t.worries.title }}</h2>
+    <p class="section-desc" style="margin-bottom:36px">{{ t.worries.desc }}</p>
+    <div class="tab-buttons" role="tablist">
+      {% for tab in t.worries.tabs %}<button class="tab-btn{% if loop.first %} active{% endif %}" onclick="switchTab('{{ tab.key }}')" id="tab-{{ tab.key }}" role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ tab.label | safe }}</button>
+      {% endfor %}
+    </div>
+    {% for tab in t.worries.tabs %}
+    <div id="panel-{{ tab.key }}" class="tab-panel{% if loop.first %} active{% endif %}" role="tabpanel">
+      <div class="worries-grid">
+        {% for w in tab.items %}<div class="worry-item">{{ w }}</div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+    <div class="section-cta-wrap">
+      <a href="{{ t.worries.ctaHref }}" class="btn-navy"{% if t.worries.ctaExt %} target="_blank" rel="noopener"{% endif %}>
+        {{ t.worries.cta }}
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MARKET ===================== -->
+<div class="market-section" id="market">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.market.title }}</h2>
+      <p class="section-desc">{{ t.market.desc }}</p>
+    </div>
+    <div class="market-grid reveal">
+      {% for c in t.market.cards %}
+      <div class="market-card">
+        <p class="market-label">{{ c.label }}</p>
+        <p class="market-num">{{ c.num | safe }}</p>
+        <p class="market-text">{{ c.text }}</p>
+        <p class="market-src">{{ c.src | safe }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="space-note reveal">{{ t.market.note }}</p>
+  </div>
+</div>
+
+<!-- ===================== FEATURES ===================== -->
+<div class="features-section" id="features">
+  <div class="container reveal">
+    <h2 class="section-title">{{ t.features.title }}</h2>
+    <ol class="ft-list">
+      {% for f in t.features.items %}<li class="ft-item"><span class="ft-num">{{ "0" ~ loop.index }}</span><h3 class="ft-title">{{ f.title }}</h3><p class="ft-body">{{ f.body }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</div>
+
+<!-- ===================== SERVICES ===================== -->
+<div class="services-section" id="services">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.services.title }}</h2>
+      <p class="section-desc">{{ t.services.desc }}</p>
+    </div>
+    <div class="services-grid">
+      {% for s in t.services.items %}
+      <div class="service-card reveal reveal-delay-{{ ((loop.index0 % 3) + 1) }}">
+        <div class="service-icon">{{ icons[loop.index0] | safe }}</div>
+        <div class="service-name">{{ s.name }}</div>
+        <div class="service-desc">{{ s.desc }}</div>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="space-note reveal">{{ t.services.note }}</p>
+    <div class="fee-note-box reveal" style="margin-top:24px">
+      <strong>{{ t.services.limitTitle }}</strong><br>
+      {{ t.services.limitBody }}
+    </div>
+  </div>
+</div>
+
+<!-- ===================== LAW ===================== -->
+<div class="law-section" id="law">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.law.title }}</h2>
+      <p class="section-desc">{{ t.law.desc }}</p>
+    </div>
+    <div class="law-table-wrap reveal">
+      <table class="fees-table law-table">
+        <thead><tr>{% for h in t.law.head %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+        <tbody>
+          {% for r in t.law.rows %}<tr><td>{{ r[0] | safe }}</td><td>{{ r[1] }}</td><td>{{ r[2] }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="space-note reveal">{{ t.law.note }}</p>
+    <div class="law-news reveal">
+      <p class="law-news-label">{{ t.law.newsLabel }}</p>
+      {% for p in t.law.news %}<p>{{ p }}</p>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- ===================== FLOW ===================== -->
+<div class="flow-section" id="flow">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.flow.title }}</h2>
+      <p class="section-desc">{{ t.flow.desc }}</p>
+    </div>
+    <div class="flow-steps">
+      {% for st in t.flow.steps %}
+      {% if not loop.first %}<div class="flow-connector reveal"></div>{% endif %}
+      <div class="flow-step{% if st.final %} flow-step-final{% endif %} reveal reveal-delay-1">
+        <div class="flow-step-header">
+          <div class="flow-num">{{ "0" ~ loop.index }}</div>
+          <div class="flow-step-title">{{ st.title }}</div>
+          {% if st.price %}<div class="flow-price-badge">{{ st.price }}</div>{% endif %}
+        </div>
+        <div class="flow-step-body">
+          {{ st.body | safe }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="section-cta-wrap cta-pair reveal">
+      <a href="{{ t.flow.ctaMain.href }}" class="btn-navy"{% if t.flow.ctaMain.ext %} target="_blank" rel="noopener"{% endif %}>
+        {{ t.flow.ctaMain.label }}
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#contact" class="btn-outline-navy">{{ t.flow.ctaSub }}</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== FEES ==================== -->
+<div class="fees-section" id="fees">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.fees.title }}</h2>
+      <p class="section-desc">{{ t.fees.desc }}</p>
+    </div>
+    {% for g in t.fees.groups %}
+    <div class="fees-category reveal">
+      <h3 class="fees-cat-title">{{ g.title }}</h3>
+      <table class="fees-table">
+        <thead><tr><th>{{ t.fees.head[0] }}</th><th>{{ t.fees.head[1] }}</th></tr></thead>
+        <tbody>
+          {% for r in g.rows %}<tr><td>{{ r[0] }}</td><td>{{ r[1] | safe }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endfor %}
+    <div class="fee-note-box reveal">
+      {{ t.fees.note | safe }}
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ARTICLES ===================== -->
+<div class="articles-section" id="articles">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.articles.title }}</h2>
+      <p class="section-desc">{{ t.articles.desc }}</p>
+    </div>
+    {% if collections.articles.length %}
+    <ul class="post-list"{% if L != "ja" %} lang="ja"{% endif %}>
+      {% for article in collections.articles | slice(0, 6) %}
+      <li class="post-item">
+        <a href="{{ root }}{{ article.url | noLeadSlash }}">
+          <span class="post-meta"><time datetime="{{ article.data.datePublished | isoDate }}">{{ article.data.datePublished | cardDate }}</time>{% if article.data.category %}<span class="post-cat">{{ article.data.category }}</span>{% endif %}</span>
+          <span class="post-title">{{ article.data.title }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <div style="text-align:center;margin-top:32px;">
+      <a href="{{ root }}articles/" class="btn-outline-navy" style="display:inline-flex;align-items:center;gap:6px;">
+        {{ t.articles.more }}
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    {% else %}
+    <p class="section-desc" style="text-align:center;margin-top:24px">{{ t.articles.empty }}</p>
+    {% endif %}
+  </div>
+</div>
+
+<!-- ===================== PROFILE ===================== -->
+<section class="profile-section" id="profile">
+  <div class="profile-inner">
+    <div class="profile-content reveal">
+      <h2 class="section-title">{{ t.profile.title }}</h2>
+      <div class="profile-name">{{ t.profile.name }}</div>
+      <div class="profile-role">{{ t.profile.role }}</div>
+      <div class="profile-reg">{{ t.profile.reg }}</div>
+      <div class="profile-split">
+        <div class="profile-img-wrap single reveal reveal-delay-1">
+          <div class="profile-photo-item main">
+            <img src="{{ root }}images/profile_main.jpg" alt="{{ t.profile.photoAlt }}" width="600" height="800" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <p class="profile-desc">
+          {{ t.profile.body | safe }}
+        </p>
+      </div>
+      <details class="profile-quote">
+        <summary class="profile-quote-label">{{ t.profile.quoteLabel }}</summary>
+        <p class="profile-quote-text">
+          {{ t.profile.quote | safe }}
+        </p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACCESS ===================== -->
+<div class="access-section" id="access" style="padding-top:56px;padding-bottom:56px;">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.access.title }}</h2>
+    </div>
+    <div class="reveal reveal-delay-1" style="max-width:640px;">
+      {% for r in t.access.rows %}
+      <p class="access-label"{% if loop.last %} style="margin-top:28px"{% endif %}>{{ r[0] }}</p>
+      <p class="access-hours">{{ r[1] | safe }}</p>
+      {% endfor %}
+      <a href="{{ t.access.cta.href }}" class="btn-navy" target="_blank" rel="noopener" style="display:inline-flex;margin-top:16px">
+        {{ t.access.cta.label }}
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== FAQ ===================== -->
+<div class="faq-section" id="faq">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.faqTitle }}</h2>
+      <p class="section-desc">{{ t.faqDesc }}</p>
+    </div>
+    <div class="faq-list reveal reveal-delay-1">
+      {% for item in t.faq %}
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+          <span>{{ item.q }}</span>
+          <svg class="faq-icon" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="faq-a">
+          <p>{{ item.a }}</p>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <h2 class="section-title">{{ t.contact.title }}</h2>
+      <p class="contact-desc">{{ t.contact.desc | safe }}</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px">
+        {% if t.contact.showLine %}<a href="{{ site.lineUrl }}" target="_blank" rel="noopener" class="btn-navy" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#06c755,#00a040);box-shadow:0 4px 16px rgba(6,199,85,.3)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 5.92 2 10.72c0 3.1 1.7 5.84 4.3 7.52l-.7 2.62 2.92-1.44c1.1.3 2.27.46 3.48.46 5.52 0 10-3.92 10-8.72S17.52 2 12 2z"/></svg>
+          {{ t.contact.lineLabel }}
+        </a>{% endif %}
+        <a href="{{ site.whatsappUrl }}" target="_blank" rel="noopener" class="btn-navy" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#25d366,#128c7e);box-shadow:0 4px 16px rgba(37,211,102,.3)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="form-wrap reveal reveal-delay-1">
+      <div class="hk-form" data-hk-lang="{{ t.contact.formLang }}"{% if t.contact.formMode %} data-mode="{{ t.contact.formMode }}"{% endif %} data-topic="uchu" data-site="space"></div>
+      <noscript><p>{{ t.contact.noscript | safe }}</p></noscript>
+      <p class="form-footer">{{ t.contact.footer }}</p>
+    </div>
+  </div>
+</section>

@@ -1,38 +1,42 @@
+{% set homeHref = root ~ ("en/" if L == "en" else "") %}
 <!-- ===================== MOBILE MENU ===================== -->
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-menu-close" onclick="closeMobileMenu()">✕</button>
-  <a href="/" onclick="closeMobileMenu()" class="mm-home">← 事務所トップへ<span>ほかの業務も見る</span></a>
-  {% for link in site.navLinks %}
-  {% if link.children %}{% for c in link.children %}<a href="{{ root }}{{ c.href }}" onclick="closeMobileMenu()" class="{% if loop.first %}mm-parent{% else %}mm-sub{% endif %}">{% if not loop.first %}└ {% endif %}{{ c.label }}</a>{% endfor %}
-  {% else %}<a href="{{ root }}{{ link.href }}" onclick="closeMobileMenu()">{{ link.label }}</a>{% endif %}
+  <a href="{{ u.sitebarHome.href }}" onclick="closeMobileMenu()" class="mm-home">{{ u.mmHome | safe }}</a>
+  {% for link in u.nav %}
+  <a href="{{ (root if link.root else homeHref) }}{{ link.href }}" onclick="closeMobileMenu()">{{ link.label }}</a>
   {% endfor %}
-  <div class="mobile-cta-btn">💬 LINEで無料相談</div>
+  <div class="mobile-cta-btn">{{ u.mobileCta }}</div>
 </div>
 
 <!-- ===================== HEADER ===================== -->
 <header id="site-header">
-  <div class="sitebar"><div class="sitebar-in"><span class="sitebar-here">遥か行政書士事務所<span class="sitebar-sep">／</span>宇宙ビジネス支援</span><a class="sitebar-home" href="/">ほかの業務も見る<span class="sitebar-arr" aria-hidden="true">→</span><span class="sitebar-top">事務所トップ</span></a></div></div>
+  <div class="sitebar"><div class="sitebar-in"><span class="sitebar-here">{{ u.sitebarHere | safe }}</span><a class="sitebar-home" href="{{ u.sitebarHome.href }}">{{ u.sitebarHome.lead | safe }}<span class="sitebar-arr" aria-hidden="true">→</span><span class="sitebar-top">{{ u.sitebarHome.main | safe }}</span></a></div></div>
   <div class="header-inner">
-    <a class="logo" href="{{ root }}" aria-label="トップページへ戻る">
+    <a class="logo" href="{{ homeHref }}" aria-label="{{ u.logoAria }}">
       <div class="logo-img-wrap">
-        <img src="{{ root }}images/logo.jpg" alt="遥か行政書士事務所ロゴ" width="48" height="48" loading="eager" style="width:100%;height:100%;object-fit:contain;border-radius:0;">
+        <img src="{{ root }}images/logo.jpg" alt="{{ u.logoAlt }}" width="48" height="48" loading="eager" style="width:100%;height:100%;object-fit:contain;border-radius:0;">
       </div>
       <span class="logo-text">
-        遥か行政書士事務所
-        <span class="logo-sub">神保町・御茶ノ水</span>
+        {{ u.logoName }}
+        <span class="logo-sub">{{ u.logoSub }}</span>
       </span>
     </a>
     <div class="header-cta-wrap">
-      <a href="{{ site.lineUrl }}" class="header-cta" target="_blank" rel="noopener" aria-label="LINE相談">
-        LINEで無料相談
-        <span class="header-cta-sub">24時間受付</span>
+      <a href="{{ site.whatsappUrl if u.cta1.key == 'whatsapp' else site.lineUrl }}" class="header-cta" target="_blank" rel="noopener">
+        {{ u.cta1.label }}
+        <span class="header-cta-sub">{{ u.cta1.sub }}</span>
       </a>
-      <a href="{{ root }}#contact" class="header-cta header-cta-form" aria-label="フォーム相談">
-        フォームで相談
-        <span class="header-cta-sub">日本語・English</span>
+      <a href="{{ homeHref }}#contact" class="header-cta header-cta-form">
+        {{ u.cta2.label }}
+        <span class="header-cta-sub">{{ u.cta2.sub }}</span>
       </a>
     </div>
-    <button class="hamburger" onclick="openMobileMenu()" aria-label="メニューを開く">
+    {# 言語切替（JP / EN）。スマホでもメニューを開かずに切り替えられるよう、ハンバーガーの左に常に表示 #}
+    <div class="lang-sw" role="navigation" aria-label="{{ u.langLabel }}">
+      <a href="{{ root }}" lang="ja" hreflang="ja"{% if L == "ja" %} class="is-on" aria-current="page"{% endif %} title="日本語">JP</a><span class="lang-sw-sep" aria-hidden="true">/</span><a href="{{ root }}en/" lang="en" hreflang="en"{% if L == "en" %} class="is-on" aria-current="page"{% endif %} title="English">EN</a>
+    </div>
+    <button class="hamburger" onclick="openMobileMenu()" aria-label="{{ u.menuOpen }}">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -40,15 +44,14 @@
     <div class="nav-inner">
       <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
         <div class="nav-links">
-          {% for link in site.navLinks %}
-          {% if link.children %}<div class="nav-dd"><a href="{{ root }}{{ link.href }}" aria-haspopup="true"{% if link.key == navActive %} class="active"{% endif %}>{{ link.label }}<svg class="nav-dd-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><div class="nav-dd-menu">{% for c in link.children %}<a href="{{ root }}{{ c.href }}">{{ c.label }}</a>{% endfor %}</div></div>
-          {% else %}<a href="{{ root }}{{ link.href }}"{% if link.key == navActive %} class="active"{% endif %}>{{ link.label }}</a>{% endif %}
+          {% for link in u.nav %}
+          <a href="{{ (root if link.root else homeHref) }}{{ link.href }}"{% if link.key == navActive %} class="active"{% endif %}>{{ link.label }}</a>
           {% endfor %}
         </div>
       </div>
       <div class="nav-addr">
         <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
-        {{ site.address }}
+        {{ u.address }}
       </div>
     </div>
   </nav>

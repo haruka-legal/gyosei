@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="ja">
+{% set L = lang or "ja" %}{% set u = ui[L] %}{% set faq = faq or (home[L].faq if pageType == "home") %}
+<html lang="{{ u.htmlLang }}">
 <head>
 {% set root = page.url | relRoot %}
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-{% set pageTitle = seoTitle or title %}<title>{{ pageTitle }}{% if site.name not in pageTitle %} | {{ site.name }}{% endif %}</title>
+{% set pageTitle = seoTitle or title %}<title>{{ pageTitle }}{% if site.name not in pageTitle and site.nameEn not in pageTitle %} | {{ site.name }}{% endif %}</title>
 
 <meta name="description" content="{{ description }}">
 {% if keywords %}<meta name="keywords" content="{{ keywords }}">{% endif %}
@@ -12,13 +13,19 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#071832">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% if pageType == "home" %}{# 日本語版・英語版のトップは互いに言語違いのページとして知らせる（ブラウザの言語による自動転送はしない） #}
+<link rel="alternate" hreflang="ja" href="{{ site.url }}/">
+<link rel="alternate" hreflang="en" href="{{ site.url }}/en/">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/">
+{% endif %}
 
 <meta property="og:type" content="{{ ogType or 'website' }}">
 <meta property="og:title" content="{{ seoTitle or title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:site_name" content="{{ site.name }}">
-<meta property="og:locale" content="ja_JP">
+<meta property="og:locale" content="{{ u.ogLocale }}">{% if pageType == "home" %}
+<meta property="og:locale:alternate" content="{{ "en_US" if L == "ja" else "ja_JP" }}">{% endif %}
 <meta property="og:image" content="{{ site.url }}{{ ogImage or image or '/images/logo.jpg' }}">
 
 <meta name="twitter:card" content="summary_large_image">
@@ -49,7 +56,7 @@
 </script>
 {% endif %}
 
-{% if page.url == "/" %}
+{% if page.url == "/" %}{# 日本語版トップの構造化データ #}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -90,6 +97,28 @@
   "image": "{{ site.url }}/images/profile_main.jpg",
   "url": "{{ site.url }}/#profile"{% if site.representative.sameAs %},
   "sameAs": {{ site.representative.sameAs | dump | safe }}{% endif %}
+}
+</script>
+{% endif %}
+
+{% if pageType == "home" and L == "en" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "@id": "{{ site.url }}/#office",
+  "parentOrganization": { "@id": "https://haruka-legal.com/#office" },
+  "name": "{{ site.nameEn }}",
+  "alternateName": "{{ site.name }}",
+  "url": "{{ site.url }}/en/",
+  "inLanguage": "en",
+  "logo": "{{ site.url }}{{ site.logo }}",
+  "image": "{{ site.url }}{{ site.logo }}",
+  "description": {{ description | dump | safe }},
+  "address": { "@type": "PostalAddress", "streetAddress": "3-6-4 Kanda Nishikicho", "addressLocality": "Chiyoda-ku", "addressRegion": "Tokyo", "postalCode": "{{ site.postalCode }}", "addressCountry": "JP" },
+  "areaServed": [{ "@type": "Country", "name": "Japan" }],
+  "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "url": "{{ site.whatsappUrl }}", "availableLanguage": ["en","ja"] },
+  "founder": { "@type": "Person", "@id": "{{ site.url }}/#representative", "name": "Haruka Kishi", "jobTitle": "Gyoseishoshi Lawyer" }
 }
 </script>
 {% endif %}
@@ -143,14 +172,17 @@
 {% include "partials/footer.njk" %}
 
 {# スマホで常に右下に出す問い合わせボタン（LINE・フォーム） #}
-<div class="fab-contact" aria-label="お問い合わせ">
-  <a href="{{ site.lineUrl }}" class="fab-btn fab-line" target="_blank" rel="noopener">
+<div class="fab-contact" aria-label="{{ u.fabAria }}">
+  {% if L == "en" %}<a href="{{ site.whatsappUrl }}" class="fab-btn fab-line" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+    <span>WhatsApp</span>
+  </a>{% else %}<a href="{{ site.lineUrl }}" class="fab-btn fab-line" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 5.92 2 10.72c0 3.1 1.7 5.84 4.3 7.52l-.7 2.62 2.92-1.44c1.1.3 2.27.46 3.48.46 5.52 0 10-3.92 10-8.72S17.52 2 12 2z"/></svg>
     <span>LINE</span>
-  </a>
-  <a href="/space/#contact" class="fab-btn fab-form">
+  </a>{% endif %}
+  <a href="/space/{{ 'en/' if L == 'en' }}#contact" class="fab-btn fab-form">
     <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-    <span>フォーム</span>
+    <span>{{ u.fabForm }}</span>
   </a>
 </div>
 <script>(function(){var f=document.querySelector('.fab-contact');if(!f)return;function u(){f.classList.toggle('is-hidden',window.scrollY<window.innerHeight*0.6)}u();addEventListener('scroll',u,{passive:true});addEventListener('resize',u)})();</script>

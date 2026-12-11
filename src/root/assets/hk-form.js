@@ -31,6 +31,7 @@
       okTitle: 'Thank you. We have received your message.', okText: 'We have sent an automatic confirmation to the email address you entered. We will generally reply to the same address within 24 hours.', okNote: 'If you do not see the confirmation, please check your spam folder.',
       errReq: ' is required', errEmail: 'Please check your email address', errTopic: 'Please select at least one topic', errAgree: 'Please agree to the Privacy Policy',
       errSend: 'Your message could not be sent. Please try again later or email us at ' + MAIL + '.',
+      space: ['Space Activities Act (launch / spacecraft control)', 'Satellite remote sensing license / certification', 'Radio station license (satellite / earth station)', 'Export control (FEFTA)', 'Visas for engineers, researchers or executives', 'Setting up a business in Japan', 'Not sure which applies', 'Other'],
       visa: ['Work visa / Residence status', 'Visa renewal / Change of status', 'Starting or running a business in Japan', 'International marriage', 'Family visa', 'Permanent residence / Naturalization', 'Hiring foreign employees', 'Not sure which applies', 'Other']
     },
     es: {
@@ -60,8 +61,8 @@
     var id = function (k) { return 'hkf' + n + '-' + k; };
     var label = function (k, txt, req) { return '<label for="' + id(k) + '">' + esc(txt) + '<span class="hkf-badge' + (req ? ' is-req' : '') + '">' + esc(req ? t.req : t.opt) + '</span></label>'; };
     var topicHtml;
-    if (mode === 'visa') {
-      var list = lang === 'ja' ? T.jaVisa : t.visa;
+    if (mode === 'visa' || mode === 'space') {
+      var list = mode === 'space' ? (t.space || t.visa) : (lang === 'ja' ? T.jaVisa : t.visa);
       topicHtml = '<fieldset class="hkf-row hkf-checks" id="' + id('topic') + '"><legend>' + esc(t.topicMulti) + '<span class="hkf-badge is-req">' + esc(t.req) + '</span></legend>' +
         list.map(function (v, i) { return '<label class="hkf-check"><input type="checkbox" name="topic" value="' + esc(v) + '"><span>' + esc(v) + '</span></label>'; }).join('') +
         '<p class="hkf-err" data-for="topic"></p></fieldset>';
@@ -97,7 +98,7 @@
       need('name', t.name);
       if (!v('email')) { err('email', t.email + t.errReq); ok = false; first = first || 'email'; }
       else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))) { err('email', t.errEmail); ok = false; first = first || 'email'; } else err('email', '');
-      var topics = mode === 'visa' ? Array.prototype.filter.call(form.querySelectorAll('input[name="topic"]'), function (c) { return c.checked; }).map(function (c) { return c.value; }).join(' / ') : v('topic');
+      var topics = (mode === 'visa' || mode === 'space') ? Array.prototype.filter.call(form.querySelectorAll('input[name="topic"]'), function (c) { return c.checked; }).map(function (c) { return c.value; }).join(' / ') : v('topic');
       if (!topics) { err('topic', t.errTopic); ok = false; first = first || 'topic'; } else err('topic', '');
       if (!form.elements.agree.checked) { err('agree', t.errAgree); ok = false; } else err('agree', '');
       if (!ok) { var f = form.querySelector('#' + id(first)); if (f && f.focus) f.focus(); return; }

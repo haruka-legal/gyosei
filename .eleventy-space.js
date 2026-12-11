@@ -69,7 +69,7 @@ eleventyConfig.addPassthroughCopy({ "src/space/images": "images" });
   // 記事コレクション：articles/ 配下のMarkdownを日付の新しい順に自動収集
   eleventyConfig.addCollection("articles", (collectionApi) => {
     return collectionApi.getFilteredByGlob("src/space/articles/*.md").sort((a, b) => {
-      return new Date(b.data.datePublished) - new Date(a.data.datePublished);
+      return (new Date(b.data.datePublished) - new Date(a.data.datePublished)) || a.fileSlug.localeCompare(b.fileSlug);
     });
   });
 
