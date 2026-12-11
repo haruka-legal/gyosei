@@ -6,12 +6,11 @@
 <section class="hero hero--space">
   <img class="hero-moon" src="{{ root }}images/moon.jpg" alt="" width="60" height="60" aria-hidden="true">
   <div class="hs-inner">
-    <h1 class="hs-title">{{ t.hero.title | safe }}</h1>
     <p class="hs-sub">{{ t.hero.sub }}</p>
+    <h1 class="hs-title">{{ t.hero.title | safe }}</h1>
     {% if t.hero.items %}<ul class="hs-items">
       {% for it in t.hero.items %}<li>{{ it }}</li>{% endfor %}
     </ul>{% endif %}
-    <span class="hs-rule" aria-hidden="true"></span>
     <p class="hs-msg">{{ t.hero.msg | safe }}</p>
     <div class="hs-actions">
       <a href="#contact" class="hs-cta">{{ t.hero.cta }}</a>
