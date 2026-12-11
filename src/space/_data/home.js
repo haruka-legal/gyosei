@@ -394,7 +394,7 @@ module.exports = {
       quoteCite: "Neil Armstrong, 1969",
       quoteTrans: "",
       closing: "As humanity takes its next step, I hope to play a part in supporting those who make it possible.",
-      sign: ["Haruka Kishi", "Founder & Licensed Administrative Scrivener (Gyoseishoshi)", "HARUKA Gyoseishoshi Office", "Member of the Tokyo Administrative Scrivener Association", `Registration No. ${site.representative.registrationNumber}`],
+      sign: ["Haruka Kishi", "Founder & Gyoseishoshi Lawyer", "HARUKA Gyoseishoshi Office", "Member of the Tokyo Gyoseishoshi Lawyers Association", `Registration No. ${site.representative.registrationNumber}`],
       signNameIndex: 0,
     },
     access: {
