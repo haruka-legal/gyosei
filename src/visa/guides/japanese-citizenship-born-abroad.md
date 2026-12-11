@@ -6,7 +6,7 @@ description: "To keep Japanese nationality for a child born in the U.S. who acqu
 seoTitle: "Children Born in the U.S.: Keeping Japanese Nationality"
 seoDescription: "To keep a U.S.-born child's Japanese nationality, file a nationality reservation within 3 months of birth. Here is what to do if the deadline was missed."
 date: 2026-07-14
-updated: 2026-11-26
+updated: 2026-12-11
 tags: ["nationality", "dual-citizenship", "family-register", "united-states"]
 excerptText: "To keep Japanese nationality for a child born in the U.S. with both Japanese and U.S. nationality, a nationality reservation must be filed within 3 months of birth. Here is what to do if the deadline was missed."
 faq:
@@ -85,7 +85,7 @@ For questions about the Japanese nationality of a child born abroad, it is impor
 The notification for reacquisition and the application for naturalization must be made in person at a Legal Affairs Bureau by the person concerned. If the person is under 15, their legal representative (usually a parent) makes it. If a procedure outside the scope of an administrative scrivener, such as a family court procedure, is needed, we will let you know.
 
 Because filing histories and family register entries differ from family to family, we start by checking what has actually been filed.<br>
-HARUKA Gyoseishoshi Office researches what procedures are available for your family and explains them to you. We handle inquiries from abroad by email or chat. Individual research and answers start at ¥5,000, and we will give you a quote based on your situation before we begin.
+HARUKA Gyoseishoshi Office researches what procedures are available for your family and explains them to you. We handle inquiries from abroad by email or chat. Individual research and answers start at ¥10,000, and we will give you a quote based on your situation before we begin.
 
 ### References
 

@@ -6,6 +6,7 @@ description: "Para estudiantes internacionales en Japón que han recibido una of
 seoTitle: "De visa de estudiante a visa de trabajo en Japón"
 seoDescription: "Para empezar en abril, solicite entre el 1 de diciembre y fin de enero. Qué confirmar con la empresa y qué tener en cuenta tras graduarse."
 date: 2026-11-30
+updated: 2026-12-11
 tags: ["students", "status-of-residence", "work"]
 excerptText: "Si empieza a trabajar en abril, solicite el cambio entre el 1 de diciembre y finales de enero. Qué confirmar con la empresa, qué revisar si le preocupa la aprobación y qué tener en cuenta después de graduarse."
 altUrls:
@@ -156,13 +157,13 @@ Consúltenos antes de presentar la solicitud si:
 - Ha trabajado a tiempo parcial más horas de las permitidas
 - Le preocupa no poder presentar la solicitud antes de finales de enero
 
-Con nuestra Evaluación inicial de elegibilidad, revisamos sus funciones, su formación y su historial de residencia, y le indicamos si su caso parece cumplir los requisitos y qué debe preparar. También puede contratar nuestros servicios para preparar la documentación de su solicitud.
+Con nuestra Evaluación migratoria, revisamos sus funciones, su formación y su historial de residencia, y le indicamos si su caso parece cumplir los requisitos y qué debe preparar. También puede contratar nuestros servicios para preparar la documentación de su solicitud.
 
 - **Revisión inicial gratuita de su situación**
-- **Evaluación inicial de elegibilidad**: desde 5,000 yenes
+- **Evaluación migratoria**: desde 10,000 yenes
 - **Solicitud de cambio a Ingeniero/especialista en humanidades/servicios internacionales**: 121,000 yenes
 
-Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 5,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si después nos encarga su solicitud, el costo de la evaluación se descontará de nuestros honorarios. La tasa oficial que se paga a Inmigración se paga aparte. El importe depende del periodo de estancia que se conceda y de la forma de presentar la solicitud (de 10,000 a 75,000 yenes en ventanilla; algo menos en línea). Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
+Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. Las evaluaciones e investigaciones de casos individuales tienen un costo a partir de 10,000 yenes. La tarifa varía según el alcance y la complejidad del caso, y le facilitaremos un presupuesto antes de que contrate nuestros servicios. Si nos contrata para el mismo caso dentro de los 3 meses siguientes al envío de los resultados, descontamos de nuestros honorarios 5,000 yenes de la tarifa de la evaluación. La tasa oficial que se paga a Inmigración se paga aparte. El importe depende del periodo de estancia que se conceda y de la forma de presentar la solicitud (de 10,000 a 75,000 yenes en ventanilla; algo menos en línea). Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
 
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat (LINE o WhatsApp). Las consultas en japonés también pueden hacerse por videollamada.
 

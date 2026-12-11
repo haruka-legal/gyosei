@@ -6,6 +6,7 @@ description: "For foreign nationals married to a Japanese national or permanent 
 seoTitle: "Japan Spouse Visa: Eligibility, Process and Documents"
 seoDescription: "Married to a Japanese national or permanent resident? Who can apply for a spouse visa, how to apply, required documents and what you need to know after approval."
 date: 2026-12-08
+updated: 2026-12-11
 tags: ["spouse-visa", "family", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "If you are married to a Japanese national or permanent resident, you can apply for a spouse status of residence. Eligibility, the application process, required documents and what you need to know after approval."
 altUrls:
@@ -193,13 +194,13 @@ Contact us before you apply if:
 | Service | Fee |
 |---|---|
 | Initial review of your situation and fee estimate | Free |
-| Initial Eligibility Assessment | From ¥5,000 |
+| Visa Assessment | From ¥10,000 |
 | Certificate of Eligibility (bringing your spouse from abroad) | ¥121,000 |
 | Change of status of residence | ¥121,000 |
 | Extension of period of stay | ¥55,000 |
 | International marriage procedure support | From ¥55,000 |
 
-The initial review of your situation and the fee estimate are free of charge. If a detailed assessment of your eligibility or the prospects of your application is required, we provide it under the Initial Eligibility Assessment (paid).<br>
+The initial review of your situation and the fee estimate are free of charge. If a detailed assessment of your eligibility or the prospects of your application is required, we provide it under the Visa Assessment (paid).<br>
 Additional fees may apply depending on your circumstances. We will give you a quote before you formally engage our services.<br>
 There is no government fee for the issuance of a COE. When a change or extension is approved, you pay immigration a government fee based on the period of stay granted (¥18,000 to ¥75,000 for applications submitted at an immigration office; lower government fees apply to online applications). Visa applications abroad and obtaining certificates may also involve costs.<br>
 Our support does not guarantee that a status of residence or an extension will be granted.
