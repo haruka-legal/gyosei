@@ -155,21 +155,31 @@ module.exports = {
       more: "過去の記事はこちら",
       empty: "記事は準備中です。",
     },
+    mission: {
+      title: "宇宙への挑戦を支えるもの。",
+      blocks: [
+        ["1955年、わずか23センチメートルのペンシルロケットの発射実験から始まった日本の宇宙開発。", "その挑戦は人工衛星の打上げや宇宙探査へと広がり、今では民間企業が宇宙を舞台に新たなビジネスを生み出す時代を迎えています。"],
+        ["宇宙産業の発展を支えているのは技術革新だけではありません。", "安全な宇宙活動を実現するための法制度、新たな事業を始めるための許認可、国境を越えて集まる技術者や研究者。", "その挑戦の背景には数多くの行政手続きがあります。"],
+        ["遥か行政書士事務所は、行政手続きの専門家として宇宙産業に挑む企業を支援します。"],
+      ],
+    },
     profile: {
       title: "代表挨拶",
-      name: "岸 はるか",
-      role: "遥か行政書士事務所 代表行政書士",
-      reg: `${site.representative.association} 所属　登録番号 第${site.representative.registrationNumber}号`,
       photoAlt: "岸はるか 代表行政書士 遥か行政書士事務所",
-      body: `はじめまして。代表の岸です。<br><br>
-          宇宙ビジネスは、ロケットや人工衛星の技術だけで成り立っているわけではありません。打上げや衛星の運用の許可、電波の免許、輸出の管理、そして海外から迎える技術者の在留資格。多くの行政手続が、その挑戦を支えています。<br><br>
-          日本の宇宙開発には、1955年のペンシルロケットの発射実験から数えて70年以上の歴史があります。けれども長いあいだ、それは国や一部の大企業が担うもので、民間のビジネスとして広く知られてきたわけではありません。民間の企業が次々と参入し、宇宙が「ビジネスの場」として注目されるようになったのは近年のことです。2026年には宇宙活動法が改正され、審査の基準もいまの時代に合わせて整えられている途中にあります。前例の少ない手続も多く、この分野を専門に扱う行政書士もまだ多くありません。<br><br>
-          だからこそ、最初から「できる・できない」と線を引くことはしません。事業者さまのお話を伺い、法令や行政機関の情報を一つずつ確かめながら、どの手続が必要で、どう進めればよいのかを一緒に考えます。答えが用意されていない課題にも、一緒に解決策を見つけていきましょう。<br><br>
-          当事務所は、外国人の在留資格を中心とする国際業務に取り組んでいます。国内の事業者さまにも、日本に進出する海外の企業さまにも、手続の面から事業を支える存在でありたいと思っています。<br><br>
-          技術の挑戦に集中していただけるよう、誠実にお手伝いしてまいります。`,
-      quoteLabel: "事務所名「遥か」に込めた思い",
-      quote: `「はるか」は、私自身の名前でもあります。<em>両親から「広い心を持った子に」という願いを込めてつけてもらいました。</em>遠くまで広がる海や大地、そして宇宙。「遥か」という言葉には、果てしない広がりを感じさせるものがあり、私はこの言葉をとても気に入っています。<br><br>
-          受け継いだものを大切にしながら、人と人、過去と未来をつなぐ。受け継ぎ、つなぎ、遥か未来へ。それが、遥か行政書士事務所の理念です。`,
+      paras: [
+        "学生時代に星や星座の美しさに魅了されて以来、宇宙は私にとって特別な存在です。全国各地の天文台や宇宙関連施設を訪れ、日本の宇宙開発の拠点である種子島や米国ヒューストンに滞在したこともあります。",
+        "一人の宇宙ファンとして宇宙産業のさらなる発展を願っています。旅行が好きな私にとって、いつか宇宙が身近な旅先の一つになる未来は想像するだけでも心が躍ります。",
+        "宇宙は人類が抱き続けてきた夢であり、未来への希望でもあります。",
+        "その実現に向けて挑戦を続ける企業や技術者、研究者の方々を行政書士として支えたい。そんな思いから、宇宙ビジネス支援事業を立ち上げました。",
+        "当事務所では主力業務であるビザ・在留資格の専門性を生かした海外技術者・研究者の受入れ支援に加え、宇宙関連事業の許認可や事業展開に伴う行政手続きの支援にも取り組んでいます。",
+        "企業や研究機関、さまざまな分野の専門家と連携しながら宇宙産業の発展に貢献してまいります。",
+      ],
+      quote: "That’s one small step for a man, one giant leap for mankind.",
+      quoteCite: "Neil Armstrong, 1969",
+      quoteTrans: "一人の人間にとっては小さな一歩だが、人類にとっては偉大な飛躍である。",
+      closing: "人類が次なる一歩を踏み出すとき、その挑戦を支える一人でありたいと思っています。",
+      sign: ["遥か行政書士事務所", "代表行政書士　岸 はるか", "東京都行政書士会所属", `行政書士登録番号　第${site.representative.registrationNumber}号`],
+      signNameIndex: 1,
     },
     access: {
       title: "事務所案内",
@@ -361,20 +371,31 @@ module.exports = {
       more: "View all articles (Japanese)",
       empty: "Articles are in preparation.",
     },
+    mission: {
+      title: "Behind Every Step into Space",
+      blocks: [
+        ["Japan’s journey into space began in 1955 with the launch tests of the Pencil Rocket, measuring just 23 centimeters in length.", "From satellite launches to deep-space exploration, that journey has brought us to an era in which private companies are creating new business opportunities beyond Earth."],
+        ["Yet technological innovation alone does not drive the space industry forward.", "Regulatory frameworks that ensure safe space activities, licenses and permits for new business ventures, and the movement of engineers and researchers across borders are all essential to its progress.", "Behind these endeavors lies a wide range of administrative and regulatory procedures."],
+        ["At HARUKA Gyoseishoshi Office, we help space businesses navigate these requirements in Japan."],
+      ],
+    },
     profile: {
-      title: "A Message from Our Representative",
-      name: "Haruka Kishi",
-      role: "Representative Gyoseishoshi Lawyer, HARUKA Gyoseishoshi Office",
-      reg: `Member of the Tokyo Gyoseishoshi Lawyers Association, Registration No. ${site.representative.registrationNumber}`,
-      photoAlt: "Haruka Kishi, Representative Gyoseishoshi Lawyer, HARUKA Gyoseishoshi Office",
-      body: `Space businesses are not built on rocket and satellite technology alone. Launch and spacecraft operation licenses, radio licenses, export control and visas for engineers coming from abroad: many government procedures support that work.<br><br>
-          Japan’s space development has a history of more than 70 years, dating back to the Pencil Rocket launch experiments of 1955. For most of that time it was led by the government and a small number of large companies. Only in recent years have private companies entered in large numbers and space come to be seen as a place for business. The Space Activities Act was amended in 2026, and the review standards are still being updated. Many procedures have few precedents, and there are still few Gyoseishoshi Lawyers who focus on this field.<br><br>
-          That is why we do not start by drawing lines around what can and cannot be done. We listen to your plans, check the laws and official information one step at a time and work out with you which procedures are needed and how to proceed. Even where no ready-made answer exists, we will find a way forward together.<br><br>
-          Our practice centers on international matters, particularly visas and residence status. We aim to support both Japanese companies and overseas companies entering Japan on the procedural side of their business.<br><br>
-          We will help you sincerely so that you can stay focused on your technical challenges.`,
-      quoteLabel: "About the name “Haruka”",
-      quote: `Haruka is also my own name. <em>My parents chose it with the wish that I would grow up with an open heart.</em> In Japanese, haruka (遥か) evokes a vast distance: the sea and land stretching far away, and space itself. I have always loved the word.<br><br>
-          Valuing what we inherit while connecting people with people and the past with the future: carrying it forward into the distant future. That is the philosophy of HARUKA Gyoseishoshi Office.`,
+      title: "Message from the Founder",
+      photoAlt: "Haruka Kishi, Founder of HARUKA Gyoseishoshi Office",
+      paras: [
+        "My fascination with space began during my student years, when I fell in love with the stars and constellations. Over the years, I have visited astronomical observatories and space-related facilities across Japan and spent time in Tanegashima and Houston, Texas, both important centers of space exploration.",
+        "As a lifelong space enthusiast, I hope to see the space industry continue to grow. I also love traveling, and the prospect of a future in which space travel becomes accessible to more people genuinely excites me.",
+        "Space has long represented humanity’s dreams and hopes for the future.",
+        "I established our space business support practice with a desire to contribute to that future by supporting the companies, engineers and researchers working to make it possible.",
+        "Building on our core practice in Japanese immigration law and procedures, we support the recruitment of international engineers and researchers, as well as regulatory applications and administrative procedures related to space business operations and expansion in Japan.",
+        "Through collaboration with companies, research institutions and professionals across different disciplines, we aim to contribute to the continued development of the space industry.",
+      ],
+      quote: "That’s one small step for a man, one giant leap for mankind.",
+      quoteCite: "Neil Armstrong, 1969",
+      quoteTrans: "",
+      closing: "As humanity takes its next step, I hope to play a part in supporting those who make it possible.",
+      sign: ["Haruka Kishi", "Founder & Licensed Administrative Scrivener (Gyoseishoshi)", "HARUKA Gyoseishoshi Office", "Member of the Tokyo Administrative Scrivener Association", `Registration No. ${site.representative.registrationNumber}`],
+      signNameIndex: 0,
     },
     access: {
       title: "Office Information",
