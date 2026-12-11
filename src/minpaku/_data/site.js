@@ -1,4 +1,4 @@
-// 民泊ブログの基本設定（案内ページは作らず、記事だけのブログ）。
+// 民泊サイトの基本設定（トップページ＋記事）。
 // サイトのURLはここ1か所だけに書きます。
 module.exports = {
   name: "遥か行政書士事務所",
@@ -20,7 +20,9 @@ module.exports = {
   logo: "/images/logo.jpg",
   internationalUrl: "https://haruka-legal.com/gyosei/",
   navLinks: [
-    { href: "", label: "民泊の記事", key: "articles" },
+    { href: "", label: "トップ", key: "top" },
+    { href: "#methods", label: "3つの方法", key: "methods" },
+    { href: "#articles", label: "民泊の記事", key: "articles" },
     { href: "#article-contact", label: "お問い合わせ", key: "contact" },
     { href: "../", label: "事務所トップ", key: "portal" }
   ]

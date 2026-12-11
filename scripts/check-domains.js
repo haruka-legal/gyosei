@@ -86,6 +86,8 @@ const ALLOWED_HOSTS = [
   "www.city.shinjuku.lg.jp", // 新宿区（戸籍の届出の案内）
   "www.city.chiba.jp", // 千葉市（農地の相続届出の案内）
   "www.city.chiyoda.lg.jp", // 千代田区
+  "www.city.toshima.lg.jp", // 豊島区（民泊条例）
+  "www.city.ota.tokyo.jp", // 大田区（特区民泊）
   "www.keishicho.metro.tokyo.lg.jp", // 警視庁（風営法の手続き・審査基準・条例）
   "www.npa.go.jp", // 警察庁（風営法の解釈運用基準）
   "www.meti.go.jp", // 経済産業省（グレーゾーン解消制度の回答）

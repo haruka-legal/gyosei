@@ -1,19 +1,128 @@
 ---
 layout: layouts/base.njk
-title: "民泊の手続きの記事"
-description: "民泊（住宅宿泊事業）の届出や、旅館業の許可について、はじめての方にも分かるように解説した記事の一覧です。"
-navActive: articles
+title: "民泊の始め方と届出・許可の手続き｜遥か行政書士事務所"
+description: "民泊を始める3つの方法（住宅宿泊事業の届出・旅館業の簡易宿所の許可・特区民泊の認定）の違いと、東京23区で気をつけたい区ごとのルールを解説。物件の事前調査から届出・許可の書類作成までお手伝いします。"
+permalink: /
+navActive: top
+faq:
+  - q: "民泊を始めるには、どの手続きが必要ですか？"
+    a: "住宅宿泊事業法の届出、旅館業法の簡易宿所の許可、国家戦略特区の特区民泊の認定の3つの方法があります。年間の営業日数や物件のある地域によって選べる方法が変わるため、まず物件と区のルールを確認します。"
+  - q: "マンションの一室でも民泊はできますか？"
+    a: "住宅宿泊事業であれば、マンションの一室でも届出ができます。ただし、マンションの管理規約で民泊が禁止されている場合はできません。届出の前に管理規約を必ず確認します。"
+  - q: "相談は無料ですか？"
+    a: "初回のご相談は無料です。お話を伺い、必要な手続きと費用の目安をご案内します。物件ごとに区のルールや用途地域を調べたうえでのご回答は、「調査・回答プラン」（10,000円〜）となります。"
 ---
 {% set root = page.url | relRoot %}
-<div class="article-hero">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero hero--minpaku">
+  <div class="hero-content">
+    <p class="hero-eyebrow">民泊の届出・旅館業の許可</p>
+    <h1 class="hero-title serif">
+      <span class="hero-line">家を、</span><span class="hero-line">旅する人の宿に。</span>
+    </h1>
+    <div class="hero-desc">
+      <p><span class="hero-line">民泊を始める方法は3つあります。</span><span class="hero-line">物件と目的に合った方法選びから、</span><span class="hero-line">届出・許可の書類づくりまでお手伝いします。</span></p>
+    </div>
+    <div class="hero-btns">
+      <a href="{{ site.lineUrl }}" class="btn-secondary btn-secondary-main" target="_blank" rel="noopener">
+        LINEで無料相談
+        <span class="btn-sub">24時間受付</span>
+      </a>
+      <a href="#article-contact" class="btn-secondary">フォームで相談</a>
+    </div>
+    <a href="#methods" class="hero-services-link">
+      3つの方法の違いを見る
+      <span class="hero-services-icon">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== 3つの方法 ===================== -->
+<div class="services-section" id="methods">
   <div class="container">
-    <div class="breadcrumb"><a href="{{ root }}../">トップ</a> ／ 民泊の記事</div>
-    <h1 class="article-hero-title">民泊の手続きの記事</h1>
-    <div class="article-hero-meta"><span>民泊の届出や旅館業の許可について、はじめての方にも分かるように解説します。</span></div>
+    <div class="reveal">
+      <h2 class="section-title">民泊を始める3つの方法</h2>
+      <p class="section-desc">「民泊」は法律の名前ではありません。お金をもらって人を泊めるには、次のどれかの手続きが必要です。どれを選べるかは、物件のある地域と年間に何日営業したいかで決まります。</p>
+    </div>
+    <p class="compare-hint">※ 表は横にスクロールできます</p>
+    <div class="compare-wrap reveal">
+      <table class="fees-table compare-table">
+        <thead>
+          <tr><th></th><th>住宅宿泊事業<br><span class="compare-sub">（民泊新法）</span></th><th>旅館業<br><span class="compare-sub">（簡易宿所）</span></th><th>特区民泊<br><span class="compare-sub">（国家戦略特区）</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><th>手続き</th><td>届出</td><td>許可</td><td>認定</td></tr>
+          <tr><th>営業できる日数</th><td>年間180日まで<br><span class="compare-sub">（区の条例でさらに制限あり）</span></td><td>制限なし</td><td>制限なし<br><span class="compare-sub">（2泊3日以上の滞在が条件）</span></td></tr>
+          <tr><th>住居専用地域</th><td>営業できる<br><span class="compare-sub">（条例で制限される場合あり）</span></td><td>営業できない</td><td>自治体による</td></tr>
+          <tr><th>広さの基準</th><td>1人あたり3.3㎡以上</td><td>延床面積33㎡以上<br><span class="compare-sub">（10人未満なら1人あたり3.3㎡）</span></td><td>1室あたり原則25㎡以上</td></tr>
+          <tr><th>家主が住んでいないとき</th><td>住宅宿泊管理業者への委託が必要</td><td>決まりなし</td><td>決まりなし</td></tr>
+          <tr><th>できる場所</th><td>全国</td><td>全国</td><td>国家戦略特区のうち実施している自治体<br><span class="compare-sub">（東京23区では大田区）</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fees-note">観光庁「民泊制度ポータルサイト」の制度比較をもとに作成。どの方法でも、消防設備や建築基準法のルールは別に守る必要があります。</p>
   </div>
 </div>
-<div class="services-section" id="articles">
+
+<!-- ===================== 東京のルール ===================== -->
+<div class="flow-section" id="tokyo">
   <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">東京23区は、区ごとにルールが違います</h2>
+      <p class="section-desc">住宅宿泊事業の「年間180日」は国の上限です。実際に営業できる期間や地域は、それぞれの区の条例でさらに絞られています。</p>
+    </div>
+    <ul class="flow-list reveal">
+      <li>住居専用地域では、平日の営業を認めず週末だけにしている区があります（新宿区など）。</li>
+      <li>豊島区では2026年12月16日から、区内で民泊を営業できる期間と区域が条例で制限されます。</li>
+      <li>近所の方への事前の説明や、苦情が来たときに駆けつける時間なども、区ごとに決まっています。</li>
+    </ul>
+    <p class="fees-note">物件を買う・借りる前に、その区の条例と用途地域、マンションなら管理規約を確認することが大切です。</p>
+  </div>
+</div>
+
+<!-- ===================== 業務内容 ===================== -->
+<div class="services-section" id="services">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">お手伝いできること</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </div>
+        <div class="service-name">物件の事前調査</div>
+        <div class="service-desc">用途地域・区の条例・管理規約を調べ、その物件でどの方法なら民泊を始められるかをお伝えします。</div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+        </div>
+        <div class="service-name">届出・許可申請の書類作成</div>
+        <div class="service-desc">住宅宿泊事業の届出、旅館業（簡易宿所）の許可申請、特区民泊の認定申請の書類を作成し、提出します。</div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <div class="service-name">保健所・消防署との事前相談</div>
+        <div class="service-desc">届出や申請の前に必要な、区の保健所や消防署との事前の相談・確認を進めます。</div>
+      </div>
+    </div>
+    <p class="fees-note">初回のご相談は無料です。物件ごとに調べたうえでのご回答は「調査・回答プラン」（10,000円〜）となります。書類作成の料金は、物件と手続きの内容をお伺いしてお見積もりします。</p>
+  </div>
+</div>
+
+<!-- ===================== 記事 ===================== -->
+<div class="flow-section" id="articles">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">民泊の記事</h2>
+    </div>
+    {% if collections.articles.length %}
     <ul class="post-list post-list--full" id="post-list">
       {% for article in collections.articles %}
       <li class="post-item" data-cat="{{ article.data.category }}">
@@ -25,6 +134,15 @@ navActive: articles
       </li>
       {% endfor %}
     </ul>
+    {% else %}
+    <p class="section-desc">民泊の届出や旅館業の許可について、はじめての方にも分かる記事を順に公開していきます。</p>
+    {% endif %}
+  </div>
+</div>
+
+<div class="services-section">
+  <div class="container">
     {% include "partials/article-contact.njk" %}
+    <p class="fees-note">参考：<a href="https://www.mlit.go.jp/kankocho/minpaku/overview/minpaku/" target="_blank" rel="noopener">はじめに「民泊」とは（観光庁 民泊制度ポータルサイト）</a>／<a href="https://www.city.shinjuku.lg.jp/kenkou/eisei03_000001_00040.html" target="_blank" rel="noopener">旅館と民泊の違い・見分け方（新宿区）</a>／<a href="https://www.city.toshima.lg.jp/documents/53829/gaiyou1.pdf" target="_blank" rel="noopener">民泊条例改正の概要について（豊島区）</a>／<a href="https://www.city.ota.tokyo.jp/kuseijoho/kokkasenryakutokku/ota_tokkuminpaku.html" target="_blank" rel="noopener">大田区の特区民泊について（大田区）</a></p>
   </div>
 </div>
