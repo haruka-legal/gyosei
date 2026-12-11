@@ -230,3 +230,14 @@ html[lang="en"] .hs-sub{letter-spacing:.1em;padding-left:.1em}
 body .header-cta{padding:9px 18px;font-size:14.5px;justify-content:center}
 /* 「24時間受付」は上の細い帯に小さく添える */
 .sitebar-hours{margin-left:14px;padding-left:14px;border-left:1px solid rgba(255,255,255,.3)}
+
+/* ===== 角の形：枠・ボタンはできるだけ四角に（角をほんの少し落とす程度）。
+   言語切替（JP / EN）・月の写真・ロゴの丸は残す ===== */
+:root{--radius:3px}
+.article-card,.btn-cta-large,.btn-navy,.btn-outline-navy,.header-cta,.mobile-cta-btn,
+.tab-btn,.flow-price-badge,.post-cat,.post-filter-btn,.chapter-nav-list a,.start-here-box,
+.article-toc,.conclusion-box,.faq-list,.fee-note-box,.fees-category,.flow-step,
+.form-wrap,.law-news,.law-table-wrap,.market-card,.profile-img-wrap,.service-card,.service-icon,
+.worry-item,.ft-item,.space-note,.nav-dd-menu,.nav-dd-menu a,.fab-btn,
+.hkf,.hkf-done,.hkf-submit,.hkf input,.hkf select,.hkf textarea,
+.contact-section input,.contact-section select,.contact-section textarea{border-radius:3px!important}
