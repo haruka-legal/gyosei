@@ -225,3 +225,8 @@ html[lang="en"] .section-title,html[lang="en"] .ft-title,html[lang="en"] .servic
 @media (max-width:680px) and (max-height:720px){.hs-sub{margin-bottom:14px}.hs-title{margin-bottom:20px}}
 @media (min-width:681px) and (max-height:860px){.hs-sub{margin-bottom:20px}.hs-title{margin-bottom:28px}}
 html[lang="en"] .hs-sub{letter-spacing:.1em;padding-left:.1em}
+
+/* ヘッダーのボタン：下の小さな説明（24時間受付・日本語/English）をやめて1行に。ヘッダーを低くする */
+body .header-cta{padding:9px 18px;font-size:14.5px;justify-content:center}
+/* 「24時間受付」は上の細い帯に小さく添える */
+.sitebar-hours{margin-left:14px;padding-left:14px;border-left:1px solid rgba(255,255,255,.3)}
