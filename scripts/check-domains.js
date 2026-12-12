@@ -21,6 +21,11 @@ const BLOCKED_HOSTS = [
 
 // リンクしてよいドメイン
 const ALLOWED_HOSTS = [
+  "www.city.osaka.lg.jp", // 民泊記事の出典（大阪市）
+  "www.pref.hiroshima.lg.jp", // 民泊記事の出典（広島県）
+  "www.pref.saitama.lg.jp", // 民泊記事の出典（埼玉県）
+  "www.nyc.gov", // 民泊記事の出典（ニューヨーク市）
+  "ajuntament.barcelona.cat", // 民泊記事の出典（バルセロナ市）
   "script.google.com", // お問い合わせフォームの送信先（Google Apps Script）
   "janica.jp",
   "www.janica.jp",
