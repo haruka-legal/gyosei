@@ -47,6 +47,7 @@ module.exports = [
     ["ginou-jisshu-to-ikusei-shuro", "技能実習から育成就労に変わるまで"],
     ["ikusei-tandoku-kanri", "単独型と監理型の違い"],
     ["ikusei-ninzu-waku", "受け入れ人数枠"],
+    ["ikusei-junbi", "今から準備する会社のスケジュール"],
     ["kanri-shien-kikan", "監理支援機関とは"],
     ["okuridashi-kikan", "送出機関とは"],
     ["ryugaku-ikusei-shuro", "留学から育成就労に変更できる？"],
