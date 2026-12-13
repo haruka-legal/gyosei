@@ -63,7 +63,7 @@ Los estatus de residencia de Japón se determinan según las actividades que rea
 
 <h2 id="business-manager">Vivir en Japón con su propio negocio: Gestión Empresarial</h2>
 
-Si crea una empresa o dirige un negocio como trabajador autónomo en Japón, el estatus de residencia a considerar es **[Gestión Empresarial](/visa/es/guides/how-to-move-to-japan/#business) (経営・管理)**.
+Si crea una empresa o dirige un negocio como trabajador autónomo en Japón, el estatus de residencia a considerar es **[Gestión Empresarial](/visa/es/guides/business-manager-visa-japan/) (経営・管理)**.
 
 Los criterios cambiaron de forma importante el 16 de octubre de 2025. En principio, ahora debe cumplir las siguientes condiciones:
 
