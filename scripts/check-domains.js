@@ -39,6 +39,7 @@ const ALLOWED_HOSTS = [
   "www.jri.co.jp",
   "www.mlit.go.jp",
   "haruka-legal.com",
+  "estimate.haruka-legal.com", // 自動見積もり（公開時）
   "jsite.mhlw.go.jp",
   "jinzai.hellowork.mhlw.go.jp", // 人材サービス総合サイト（厚生労働省）
   "www.bunka.go.jp",
