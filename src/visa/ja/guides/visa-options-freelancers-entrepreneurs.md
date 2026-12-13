@@ -61,7 +61,7 @@ altUrls:
 
 <h2 id="business-manager">自分の事業で住む：経営・管理</h2>
 
-日本で会社を作ったり、個人で事業を経営したりする場合は、「**[経営・管理](/visa/ja/guides/how-to-move-to-japan/#business)（Business Manager）**」の在留資格が選択肢になります。
+日本で会社を作ったり、個人で事業を経営したりする場合は、「**[経営・管理](/visa/ja/guides/business-manager-visa-japan/)（Business Manager）**」の在留資格が選択肢になります。
 
 2025年10月16日から許可の基準が大きく変わり、原則として次の条件を満たす必要があります。
 

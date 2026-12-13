@@ -63,7 +63,7 @@ Japan's statuses of residence are decided by the activities you will do in Japan
 
 <h2 id="business-manager">Live in Japan by running your own business: Business Manager</h2>
 
-If you set up a company or run a business as a sole proprietor in Japan, **[Business Manager](/visa/guides/how-to-move-to-japan/#business) (経営・管理)** is the status of residence to consider.
+If you set up a company or run a business as a sole proprietor in Japan, **[Business Manager](/visa/guides/business-manager-visa-japan/) (経営・管理)** is the status of residence to consider.
 
 The criteria changed significantly on October 16, 2025. In principle, you now need to meet the following conditions:
 
