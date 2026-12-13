@@ -21,6 +21,9 @@ const BLOCKED_HOSTS = [
 
 // リンクしてよいドメイン
 const ALLOWED_HOSTS = [
+  "www.city.nagoya.jp", // 民泊記事の出典（名古屋市）
+  "www.pref.ibaraki.jp", // 民泊記事の出典（茨城県）
+  "www.city.edogawa.tokyo.jp", // 民泊記事の出典（江戸川区）
   "www.city.osaka.lg.jp", // 民泊記事の出典（大阪市）
   "www.pref.hiroshima.lg.jp", // 民泊記事の出典（広島県）
   "www.pref.saitama.lg.jp", // 民泊記事の出典（埼玉県）
