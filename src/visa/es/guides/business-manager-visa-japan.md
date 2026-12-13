@@ -16,8 +16,8 @@ altUrls:
 
 <div class="guide-summary">
 
-El principal estatus de residencia para las personas extranjeras que viven en Japón y dirigen una empresa es el de "gestión empresarial" (Business Manager).<br>
-Desde el 16 de octubre de 2025 los requisitos son mucho más estrictos: capital de 30 millones de yenes o más, al menos un empleado a tiempo completo, nivel de japonés y experiencia en gestión o una titulación pertinente.<br>
+El estatus de residencia más habitual para las personas extranjeras que viven en Japón y dirigen una empresa es el de "gestión empresarial" (Business Manager).<br>
+Desde el 16 de octubre de 2025 los requisitos son mucho más estrictos: una inversión o un capital de al menos 30 millones de yenes, al menos un empleado a tiempo completo, nivel de japonés y experiencia en gestión o una titulación pertinente.<br>
 Constituir una empresa no basta por sí solo. Compruebe en la fase de planificación, antes de invertir dinero, si puede cumplir los requisitos.
 
 </div>
@@ -30,7 +30,7 @@ El estatus de residencia de gestión empresarial suele llamarse "visa de gestió
 <li><a href="#about">¿Para quién es el estatus de gestión empresarial?</a></li>
 <li><a href="#requirements">Los seis requisitos principales desde octubre de 2025</a></li>
 <li><a href="#steps">El orden de los pasos si empieza desde el extranjero</a></li>
-<li><a href="#abroad">Constituir una empresa desde el extranjero: puntos de atención</a></li>
+<li><a href="#abroad">Constituir una empresa desde el extranjero: aspectos a tener en cuenta</a></li>
 <li><a href="#after">Qué revisa inmigración en la renovación</a></li>
 <li><a href="#family">Venir con su familia</a></li>
 <li><a href="#support">En qué puede ayudarle un gyoseishoshi</a></li>
@@ -58,15 +58,15 @@ Los criterios de autorización cambiaron de forma importante el 16 de octubre de
 | Tamaño del negocio | En una empresa, capital o aportación total de 30 millones de yenes o más. En un negocio individual, un total invertido de al menos 30 millones de yenes, como el local, un año de salarios del personal y el equipamiento |
 | Empleado a tiempo completo | Al menos un empleado a tiempo completo que sea de nacionalidad japonesa, residente permanente especial o titular de los estatus de residente permanente, cónyuge o hijo de nacional japonés, cónyuge o hijo de residente permanente o residente de larga duración |
 | Nivel de japonés | El solicitante o un empleado a tiempo completo tiene un nivel de japonés equivalente al B2 del MCER (Marco Común Europeo de Referencia para las Lenguas) o superior, como el JLPT (Japanese-Language Proficiency Test) N2 o superior |
-| Experiencia o formación | Al menos 3 años de experiencia en gestión empresarial, o un doctorado, máster o título profesional en gestión empresarial o en un campo relacionado con el negocio (se incluyen los títulos obtenidos en el extranjero) |
+| Experiencia o formación | Al menos 3 años de experiencia en gestión empresarial, o un doctorado, una maestría (máster) o un título profesional de posgrado en gestión empresarial o en un campo relacionado con los conocimientos o las competencias que requiere el negocio (incluidos los títulos equivalentes obtenidos en el extranjero) |
 | Plan de negocio | El plan ha sido revisado por un consultor de gestión de pymes (chusho kigyo shindanshi), un contador público certificado o un asesor fiscal con habilitación japonesa (no se exige en algunos casos, como empresas de un tamaño equivalente al de una empresa cotizada) |
 | Oficina | Se dispone de una oficina en Japón para desarrollar el negocio. En principio, no se acepta usar la vivienda como oficina |
 
-El nivel de japonés también puede acreditarse de otras formas, como una puntuación en el examen BJT Business Japanese Proficiency Test, haberse graduado en una universidad de Japón o muchos años de residencia en Japón. El empleado que cumple el requisito de idioma no tiene que ser una de las personas de la fila "Empleado a tiempo completo". También cuenta un empleado con un estatus como ingeniero / especialista en humanidades / servicios internacionales.
+El nivel de japonés también puede acreditarse de otras formas, como una puntuación en el examen BJT Business Japanese Proficiency Test, haberse graduado en una universidad u otra institución de educación superior de Japón, o al menos 20 años de residencia en Japón como residente de mediano o largo plazo. El empleado que cumple el requisito de idioma no tiene que ser una de las personas de la fila "Empleado a tiempo completo". También cuenta un empleado con un estatus como ingeniero / especialista en humanidades / servicios internacionales.
 
-Si se le contrata como directivo para administrar el negocio, también debe recibir una remuneración igual o superior a la que recibiría una persona japonesa por el mismo trabajo.
+Si va a dedicarse a la administración del negocio, también debe recibir una remuneración igual o superior a la que percibiría una persona japonesa por un trabajo equivalente.
 
-En una empresa, los 30 millones de yenes se calculan sobre el capital (o la aportación total en una sociedad de responsabilidad limitada, o godo kaisha). No se pueden sumar las reservas de capital, los salarios del personal ni los gastos de la oficina, ni tampoco el capital de varias empresas. Es un requisito sobre el tamaño de la empresa. No significa que el solicitante deba aportar personalmente los 30 millones de yenes.
+En una empresa, los 30 millones de yenes se calculan sobre el capital (o la aportación total en una sociedad de responsabilidad limitada, o godo kaisha). No se pueden sumar las reservas de capital, el excedente de capital, los beneficios acumulados, los salarios del personal ni los gastos de la oficina, ni tampoco el capital de varias empresas. Es un requisito sobre el tamaño de la empresa. No significa que el solicitante deba aportar personalmente los 30 millones de yenes.
 
 Si el negocio necesita una licencia o permiso, como ocurre con los restaurantes o las inmobiliarias, inmigración también comprueba en la solicitud si ya lo tiene. Si hay un motivo justificado, por ejemplo que la licencia solo pueda obtenerse después de conceder el estatus de residencia, es posible presentar los documentos en la siguiente renovación.
 
@@ -80,30 +80,30 @@ Inmigración comprueba si la empresa, la oficina y el personal están preparados
 2. Buscar el local para la oficina y una cuenta para depositar el capital, y comprobar si debe notificar una inversión extranjera y qué licencias necesita el negocio
 3. Constituir la empresa, asegurar la oficina y contratar al empleado a tiempo completo
 4. Completar el plan de negocio y, en principio, hacerlo revisar por un consultor de gestión de pymes, un contador público certificado o un asesor fiscal
-5. Solicitar a inmigración el Certificado de Elegibilidad a través de un representante en Japón
+5. Solicitar a inmigración el Certificado de Elegibilidad a través de un representante en Japón que cumpla los requisitos legales
 6. Una vez expedido el certificado, solicitar la visa en una embajada o consulado de Japón en el extranjero y viajar a Japón
 
 El orden puede variar según el tipo de negocio. Constituir una empresa y firmar el contrato de una oficina suponen un gasto importante. Si después descubre que no cumple los requisitos, ese dinero puede perderse.
 
-<h2 id="abroad">Constituir una empresa desde el extranjero: puntos de atención</h2>
+<h2 id="abroad">Constituir una empresa desde el extranjero: aspectos a tener en cuenta</h2>
 
 **Se puede constituir una empresa aunque todos los representantes vivan en el extranjero**
 
-Desde marzo de 2015, una sociedad anónima (kabushiki kaisha) puede inscribirse aunque ninguno de sus administradores representantes tenga domicilio en Japón. Tampoco es necesario que sean de nacionalidad japonesa.
+Desde marzo de 2015, una sociedad anónima (kabushiki kaisha) puede inscribirse aunque ninguno de sus administradores con facultades de representación tenga domicilio en Japón. Tampoco es necesario que sean de nacionalidad japonesa.
 
-**Un certificado de firma puede sustituir al certificado de sello**
+**Un certificado de firma puede sustituir al certificado de registro del sello**
 
-Las personas extranjeras pueden usar un certificado de firma expedido por una autoridad o un notario de su país en lugar del certificado de sello japonés. En algunos países tarda en obtenerse, así que conviene prepararlo con tiempo.
+Las personas extranjeras pueden usar un certificado de firma expedido por una autoridad o un notario de su país en lugar del certificado de registro del sello personal japonés. En algunos países tarda en obtenerse, así que conviene prepararlo con tiempo.
 
 **Hay reglas sobre las cuentas donde se puede depositar el capital**
 
-Al constituir una sociedad anónima, el capital puede depositarse en una sucursal nacional o extranjera de un banco japonés, o en una sucursal en Japón de un banco extranjero. No se pueden usar las sucursales en el extranjero de bancos extranjeros. Si ninguno de los fundadores ni de los administradores iniciales tiene domicilio en Japón, también puede usarse la cuenta de un tercero autorizado para recibir el pago.
+Cuando los fundadores constituyen una sociedad anónima, el capital puede depositarse en una sucursal nacional o extranjera de un banco japonés, o en una sucursal en Japón de un banco extranjero. No pueden usarse las oficinas de bancos extranjeros situadas fuera de Japón ni las filiales extranjeras de bancos japoneses. Si ninguno de los fundadores ni de los administradores iniciales tiene domicilio en Japón, también puede usarse la cuenta de un tercero autorizado para recibir el pago, siempre que se cumplan ciertas condiciones.
 
 **Puede ser necesario notificar una inversión extranjera**
 
 Cuando una persona que vive en el extranjero o una empresa extranjera invierte en una empresa japonesa, puede exigirse una notificación previa o un informe posterior conforme a la Ley de Divisas y Comercio Exterior. Depende del inversor, del negocio y de la forma de inversión, así que compruébelo antes de invertir.
 
-Constituir una empresa implica, entre otros trámites, redactar los estatutos, inscribir la empresa en el registro y presentar las declaraciones fiscales. Si recurre a profesionales, la inscripción la realiza un shiho shoshi (profesional del registro) y la representación y el asesoramiento fiscal, un asesor fiscal.
+Constituir una empresa implica, entre otros trámites, redactar los estatutos, inscribir la empresa en el registro y presentar las notificaciones fiscales correspondientes. Si recurre a profesionales, la inscripción la realiza un shiho shoshi (profesional del registro) y la representación y el asesoramiento fiscal, un asesor fiscal.
 
 <h2 id="after">Qué revisa inmigración en la renovación</h2>
 
@@ -130,19 +130,19 @@ El gyoseishoshi es un profesional con habilitación oficial en Japón que prepar
 - Comprobar las licencias que necesita el negocio
 - Preparar los documentos de la solicitud del Certificado de Elegibilidad
 
-Podemos ayudar a preparar el plan de negocio, pero la revisión exigida por los criterios de autorización debe realizarla un consultor de gestión de pymes, un contador público certificado o un asesor fiscal. También le orientamos sobre los trámites que corresponden a otros profesionales, como la inscripción de la empresa.
+Podemos ayudar a preparar el plan de negocio, pero cuando los criterios de autorización exigen una revisión profesional, debe realizarla un consultor de gestión de pymes, un contador público certificado o un asesor fiscal con habilitación en Japón. También le orientamos sobre los trámites que corresponden a otros profesionales, como la inscripción de la empresa.
 
 <h2 id="help">Consúltenos en la fase de planificación, antes de constituir la empresa</h2>
 
 Antes de constituir una empresa o firmar el contrato de una oficina, le recomendamos comprobar si su plan cumple los requisitos y qué preparativos necesita.
 
-En la Evaluación migratoria analizamos el negocio previsto, el capital, su experiencia o formación y el plan de contratación, e identificamos los puntos a resolver y los trámites necesarios para su estatus de residencia. Puede consultarnos aunque la empresa todavía no exista. La revisión inicial de su situación y el presupuesto son gratuitos.
+En la Evaluación migratoria analizamos el negocio previsto, el capital, su experiencia o formación y el plan de contratación, e identificamos los puntos a resolver y los trámites necesarios para su estatus de residencia. Puede consultarnos aunque la empresa todavía no esté constituida. La revisión inicial de su situación y el presupuesto son gratuitos. Las evaluaciones detalladas de las circunstancias de cada caso se ofrecen como un servicio de pago.
 
 **Nuestras tarifas**
 
 | Servicio | Tarifa |
 |---|---|
-| Revisión inicial de su situación y presupuesto | Gratis |
+| Revisión inicial de su situación y presupuesto | Gratuito |
 | Evaluación migratoria | Desde 10,000 yenes |
 | Certificado de Elegibilidad (desde el extranjero) | Desde 330,000 yenes |
 | Cambio de estatus de residencia | Desde 330,000 yenes |
@@ -158,6 +158,6 @@ HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habil
 ### Referencias
 
 - [Estatus de residencia "Business Manager" | Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/status/businessmanager.html)
-- [Revisión de los criterios de desembarque de "Business Manager" | Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/resources/10_00237.html)
+- [Revisión de los criterios de autorización del estatus "Business Manager" | Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/resources/10_00237.html)
 - [Registro mercantil para personas extranjeras y residentes en el extranjero | Ministerio de Justicia (en japonés)](https://www.moj.go.jp/MINJI/minji06_00104.html)
 - [Control de la inversión extranjera directa | Ministerio de Finanzas (en japonés)](https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/index.htm)
