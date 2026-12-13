@@ -1,13 +1,13 @@
 ---
 layout: layouts/guide.njk
 lang: es
-title: "Visa de gestión empresarial en Japón: requisitos desde 2025 y cómo constituir una empresa desde el extranjero"
-description: "Para personas extranjeras que quieren crear y dirigir una empresa en Japón, o venir a Japón para dirigir una filial japonesa: los requisitos del estatus de gestión empresarial vigentes desde octubre de 2025 y los pasos para pasar de la constitución de la empresa a la solicitud del Certificado de Elegibilidad sin salir de su país."
-seoTitle: "Visa de gestión empresarial en Japón: requisitos 2025"
-seoDescription: "Requisitos de la visa de gestión empresarial en Japón desde octubre de 2025 (capital de 30 millones de yenes, un empleado a tiempo completo, japonés) y cómo constituir una empresa desde el extranjero."
+title: "Visa de Gestión Empresarial en Japón: requisitos desde 2025 y cómo constituir una empresa desde el extranjero"
+description: "Para personas extranjeras que quieren crear y dirigir una empresa en Japón, o venir a Japón para dirigir una filial japonesa: los requisitos del estatus de Gestión Empresarial vigentes desde octubre de 2025 y los pasos para pasar de la constitución de la empresa a la solicitud del Certificado de Elegibilidad sin salir de su país."
+seoTitle: "Visa de Gestión Empresarial en Japón: requisitos 2025"
+seoDescription: "Requisitos de la visa de Gestión Empresarial en Japón desde octubre de 2025 (capital de 30 millones de yenes, un empleado a tiempo completo, japonés) y cómo constituir una empresa desde el extranjero."
 date: 2026-12-13
 tags: ["business-manager", "start-business", "status-of-residence", "certificate-of-eligibility"]
-excerptText: "Los requisitos del estatus de residencia de gestión empresarial en Japón y el orden para constituir la empresa y presentar la solicitud desde el extranjero."
+excerptText: "Los requisitos del estatus de residencia de Gestión Empresarial en Japón y el orden para constituir la empresa y presentar la solicitud desde el extranjero."
 altUrls:
   en: /guides/business-manager-visa-japan/
   es: /es/guides/business-manager-visa-japan/
@@ -16,18 +16,18 @@ altUrls:
 
 <div class="guide-summary">
 
-El estatus de residencia más habitual para las personas extranjeras que viven en Japón y dirigen una empresa es el de "gestión empresarial" (Business Manager).<br>
+El estatus de residencia más habitual para las personas extranjeras que viven en Japón y dirigen una empresa es el de "Gestión Empresarial" (Business Manager).<br>
 Desde el 16 de octubre de 2025 los requisitos son mucho más estrictos: una inversión o un capital de al menos 30 millones de yenes, al menos un empleado a tiempo completo, nivel de japonés y experiencia en gestión o una titulación pertinente.<br>
 Constituir una empresa no basta por sí solo. Compruebe en la fase de planificación, antes de invertir dinero, si puede cumplir los requisitos.
 
 </div>
 
-El estatus de residencia de gestión empresarial suele llamarse "visa de gestión empresarial" o "Business Manager visa". En esta guía explicamos los requisitos vigentes desde octubre de 2025 y el orden para constituir la empresa y presentar la solicitud desde el extranjero.
+El estatus de residencia de Gestión Empresarial suele llamarse "visa de Gestión Empresarial" o "Business Manager visa". En esta guía explicamos los requisitos vigentes desde octubre de 2025 y el orden para constituir la empresa y presentar la solicitud desde el extranjero.
 
 <nav class="guide-toc" aria-label="Índice">
 <p class="guide-toc-title">Índice</p>
 <ol>
-<li><a href="#about">¿Para quién es el estatus de gestión empresarial?</a></li>
+<li><a href="#about">¿Para quién es el estatus de Gestión Empresarial?</a></li>
 <li><a href="#requirements">Los seis requisitos principales desde octubre de 2025</a></li>
 <li><a href="#steps">El orden de los pasos si empieza desde el extranjero</a></li>
 <li><a href="#abroad">Constituir una empresa desde el extranjero: aspectos a tener en cuenta</a></li>
@@ -38,7 +38,7 @@ El estatus de residencia de gestión empresarial suele llamarse "visa de gestió
 </ol>
 </nav>
 
-<h2 id="about">¿Para quién es el estatus de gestión empresarial?</h2>
+<h2 id="about">¿Para quién es el estatus de Gestión Empresarial?</h2>
 
 Es el estatus de residencia para quienes dirigen o administran un negocio en Japón. Por ejemplo:
 
@@ -47,7 +47,7 @@ Es el estatus de residencia para quienes dirigen o administran un negocio en Jap
 
 No basta con invertir dinero o figurar como administrador. Es necesario participar realmente en la dirección o gestión del negocio, por ejemplo tomando las decisiones importantes y dirigiendo sus operaciones.
 
-El periodo de estancia concedido es de 5 años, 3 años, 1 año, 6 meses, 4 meses o 3 meses. Las personas que ya tienen un estatus como residente permanente, cónyuge o hijo de nacional japonés o residente de larga duración pueden dirigir un negocio en Japón sin obtener el estatus de gestión empresarial.
+El periodo de estancia concedido es de 5 años, 3 años, 1 año, 6 meses, 4 meses o 3 meses. Las personas que ya tienen un estatus como residente permanente, cónyuge o hijo de nacional japonés o residente de larga duración pueden dirigir un negocio en Japón sin obtener el estatus de Gestión Empresarial.
 
 <h2 id="requirements">Los seis requisitos principales desde octubre de 2025</h2>
 
@@ -107,18 +107,18 @@ Constituir una empresa implica, entre otros trámites, redactar los estatutos, i
 
 <h2 id="after">Qué revisa inmigración en la renovación</h2>
 
-El estatus de gestión empresarial vuelve a evaluarse en cada renovación. Además de la situación del negocio, inmigración revisa puntos como:
+El estatus de Gestión Empresarial vuelve a evaluarse en cada renovación. Además de la situación del negocio, inmigración revisa puntos como:
 
 - Si la empresa cumple la legislación laboral, como la Ley de Normas Laborales y la Ley de Salario Mínimo
 - Si está afiliada a los seguros sociales y laborales exigidos por la ley y paga las cotizaciones
 - Si paga los impuestos que le corresponden como empresa
 - Si tiene las licencias que necesita el negocio
 
-Las personas que ya tenían el estatus de gestión empresarial antes del 16 de octubre de 2025 cuentan con medidas transitorias. En las renovaciones hasta el 16 de octubre de 2028, la solicitud no se denegará solo por no cumplir los nuevos requisitos, y también se tendrán en cuenta la situación del negocio y las perspectivas de cumplirlos. Terminado el periodo transitorio, en principio deberán cumplirse los nuevos requisitos, aunque se seguirán teniendo en cuenta la situación del negocio y el pago de impuestos.
+Las personas que ya tenían el estatus de Gestión Empresarial antes del 16 de octubre de 2025 cuentan con medidas transitorias. En las renovaciones hasta el 16 de octubre de 2028, la solicitud no se denegará solo por no cumplir los nuevos requisitos, y también se tendrán en cuenta la situación del negocio y las perspectivas de cumplirlos. Terminado el periodo transitorio, en principio deberán cumplirse los nuevos requisitos, aunque se seguirán teniendo en cuenta la situación del negocio y el pago de impuestos.
 
 <h2 id="family">Venir con su familia</h2>
 
-El cónyuge y los hijos que dependan económicamente del titular del estatus de gestión empresarial pueden solicitar el estatus de residencia de [Dependiente](/visa/es/guides/bringing-family-to-japan/).
+El cónyuge y los hijos que dependan económicamente del titular del estatus de Gestión Empresarial pueden solicitar el estatus de residencia de [Dependiente](/visa/es/guides/bringing-family-to-japan/).
 
 <h2 id="support">En qué puede ayudarle un gyoseishoshi</h2>
 
@@ -153,7 +153,7 @@ Estos son nuestros honorarios. Los gastos de constitución de la empresa, las ta
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat. Las consultas en japonés también pueden hacerse por videollamada.
 
 Lo importante es comprobar si puede cumplir los requisitos antes de constituir la empresa e invertir dinero.<br>
-HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Preparamos los documentos de solicitud del estatus de gestión empresarial y le ayudamos con los preparativos para constituir su empresa. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Preparamos los documentos de solicitud del estatus de Gestión Empresarial y le ayudamos con los preparativos para constituir su empresa. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
 
 ### Referencias
 
