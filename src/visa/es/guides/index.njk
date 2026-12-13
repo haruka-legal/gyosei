@@ -17,6 +17,55 @@ pagination:
   <div class="wrap">
     <div class="sec-eyebrow">Guías</div>
     <h1 class="sec-title">Guías prácticas para vivir en Japón</h1>
+    <div class="article-search" data-src="/visa/es/search.json" data-msg='{"found": "{n} guías mencionan «{q}»", "none": "Ninguna guía menciona «{q}». Pruebe con otra palabra."}' style="--search-c:#0f3a6b">
+      <form role="search" action="#"><label for="article-search-q" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Buscar guías</label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input type="search" id="article-search-q" placeholder="Buscar guías (p. ej., visa de cónyuge, residencia permanente)" autocomplete="off" enterkeyhint="search"></form>
+      <p class="article-search-msg" aria-live="polite"></p>
+      <ol></ol>
+      <script>(function(){
+  var box=document.currentScript.parentNode, inp=box.querySelector("input"), msg=box.querySelector(".article-search-msg"), list=box.querySelector("ol");
+  var M=JSON.parse(box.getAttribute("data-msg")), data=null, loading=null;
+  function load(){ if(!loading){ loading=fetch(box.getAttribute("data-src")).then(function(r){return r.json()}).then(function(j){data=j}).catch(function(){data=[]}); } return loading; }
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function count(h,w){var n=0,i=h.indexOf(w);while(i>-1&&n<8){n++;i=h.indexOf(w,i+w.length)}return n}
+  function mark(s,ws){var out=esc(s);ws.forEach(function(w){var e=esc(w).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");out=out.replace(new RegExp(e,"gi"),function(m){return "<mark>"+m+"</mark>"})});return out}
+  function run(){
+    var q=inp.value.trim(); list.innerHTML=""; if(!q){msg.textContent="";return}
+    var ws=q.toLowerCase().split(/[\s　]+/).filter(Boolean);
+    load().then(function(){
+      if(inp.value.trim()!==q) return;
+      var hits=[];
+      data.forEach(function(a){
+        var t=a.t.toLowerCase(), d=a.d.toLowerCase(), b=a.b.toLowerCase(), sc=0, ok=true;
+        ws.forEach(function(w){ var ti=t.indexOf(w),s=(ti>-1?30:0)+(ti>-1&&ti<8?15:0)+(d.indexOf(w)>-1?8:0)+count(b,w); if(!s) ok=false; sc+=s; });
+        if(ok) hits.push({a:a,s:sc,b:b});
+      });
+      hits.sort(function(x,y){return y.s-x.s});
+      msg.textContent = hits.length ? M.found.replace("{q}",q).replace("{n}",hits.length) : M.none.replace("{q}",q);
+      list.innerHTML = hits.slice(0,20).map(function(h){
+        var i=h.b.indexOf(ws[0]), src=h.a.d;
+        if(i>-1){ var st=Math.max(0,i-40); src=(st?"…":"")+h.a.b.slice(st,st+120)+"…"; }
+        return '<li><a href="'+h.a.u+'"><span class="article-search-t">'+mark(h.a.t,ws)+'</span><span class="article-search-s">'+mark(src,ws)+'</span></a></li>';
+      }).join("");
+    });
+  }
+  var timer; inp.addEventListener("input",function(){clearTimeout(timer);timer=setTimeout(run,200)});
+  inp.addEventListener("focus",load,{once:true});
+  box.querySelector("form").addEventListener("submit",function(e){e.preventDefault();run()});
+})();</script>
+    </div>
+    <style>.article-search{margin:0 0 48px}
+.article-search form{position:relative}
+.article-search input{width:100%;box-sizing:border-box;padding:14px 16px 14px 46px;font:inherit;font-size:16px;color:#1a1a1a;background:#fff;border:1.5px solid #cfd6df;border-radius:10px;-webkit-appearance:none;appearance:none}
+.article-search input:focus{outline:none;border-color:var(--search-c);box-shadow:0 0 0 3px rgba(36,120,204,.15)}
+.article-search svg{position:absolute;left:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:#8a94a3;pointer-events:none}
+.article-search-msg{margin:14px 2px 0;font-size:14px;color:#5a6472}
+.article-search-msg:empty{display:none}
+.article-search ol{list-style:none;margin:8px 0 0;padding:0}
+.article-search li{border-bottom:1px solid #e6e9ee}
+.article-search li a{display:block;padding:16px 2px;text-decoration:none;color:inherit}
+.article-search-t{display:block;font-weight:700;font-size:16px;line-height:1.6;color:var(--search-c)}
+.article-search-s{display:block;margin-top:4px;font-size:14px;line-height:1.8;color:#5a6472}
+.article-search mark{background:#dcebfa;color:inherit;padding:0 1px;border-radius:2px}</style>
     <div class="guide-cards">
       {% for g in guides %}
       <a class="guide-card" href="{{ g.url | url }}">

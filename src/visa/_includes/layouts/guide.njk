@@ -43,7 +43,9 @@ isGuide: true
     <h1 class="guide-title">{{ title }}</h1>
     {% if excerptText %}<p class="guide-lede">{{ excerptText }}</p>{% endif %}
     <div class="guide-body">
+<!--search-body-->
       {{ content | safe }}
+<!--/search-body-->
     </div>
     {% set cta = {
       en: { title: "Contact us", text: "Your initial inquiry and quote are free. Communication in English and Spanish is in writing — by chat (LINE, WhatsApp) or email through our contact form. Video consultations are available in Japanese. We generally reply within 24 hours.", form: "Contact form", formUrl: "/#info" },

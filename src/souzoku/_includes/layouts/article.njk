@@ -22,6 +22,7 @@ ogType: article
 <!-- ===================== ARTICLE MAIN ===================== -->
 <div class="article-main">
   <div class="article-inner">
+<!--search-body-->
 
     {% if image %}
     <div style="border-radius:12px;overflow:hidden;margin-bottom:32px;">
@@ -62,6 +63,7 @@ ogType: article
     </div>
     {% endif %}
 
+    <!--/search-body-->
     {% include "partials/article-contact.njk" %}
 
     {% set related = collections.articles | relatedArticles(page) %}

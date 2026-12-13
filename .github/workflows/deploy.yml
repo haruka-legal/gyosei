@@ -64,6 +64,9 @@ jobs:
       - name: Add latest articles to the top page (新着記事)
         run: node scripts/build-news.js _site
 
+      - name: Build article search index (記事検索)
+        run: node scripts/build-search.js _site
+
       - name: Check links (他ドメイン混入チェック)
         run: node scripts/check-domains.js _site
 
