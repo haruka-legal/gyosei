@@ -118,7 +118,7 @@ Las personas que ya tenían el estatus de gestión empresarial antes del 16 de o
 
 <h2 id="family">Venir con su familia</h2>
 
-El cónyuge y los hijos que dependan económicamente del titular del estatus de gestión empresarial pueden solicitar el estatus de residencia de [familiar dependiente](/visa/es/guides/bringing-family-to-japan/).
+El cónyuge y los hijos que dependan económicamente del titular del estatus de gestión empresarial pueden solicitar el estatus de residencia de [Dependiente](/visa/es/guides/bringing-family-to-japan/).
 
 <h2 id="support">En qué puede ayudarle un gyoseishoshi</h2>
 
