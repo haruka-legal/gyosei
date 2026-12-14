@@ -28,10 +28,7 @@ module.exports = {
     { href: "#services", label: "業務内容", key: "services" },
     { href: "#fees", label: "料金", key: "fees" },
     { href: "articles/", label: "お役立ち記事", key: "articles" },
-    { href: "../erabikata/", label: "行政書士の選び方", key: "choose", children: [
-      { href: "../erabikata/", label: "行政書士の選び方" },
-      { href: "#features", label: "当事務所が選ばれる理由" }
-    ] },
+    { href: "#features", label: "当事務所が選ばれる理由", key: "choose" },
     { href: "#profile", label: "代表挨拶", key: "profile" },
     { href: "#faq", label: "よくある質問", key: "faq" },
     { href: "#access", label: "事務所案内", key: "access" },
