@@ -17,6 +17,7 @@ module.exports = [
     ["nihongo-shiken-shurui", "日本語の試験の種類"],
   ]},
   { title: "申請と雇ったあとの手続き", lead: "入管・ハローワーク", items: [
+    ["nintei-henko-koshin", "認定・変更・更新の違い"],
     ["zairyu-nintei-shomeisho", "在留資格認定証明書（海外から呼ぶ）"],
     ["zairyu-online-shinsei", "在留申請オンラインシステム"],
     ["zairyu-koshin-kanri", "外国人社員の更新の管理"],
