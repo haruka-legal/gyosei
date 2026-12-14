@@ -18,18 +18,30 @@ La federación nacional de asociaciones de gyoseishoshi de Japón también expli
 
 <h2 id="how-to-choose">Cómo elegir un gyoseishoshi</h2>
 
-En Japón hay unos 56 000 gyoseishoshi, y solo en Tokio hay unos 8900 (al 1 de octubre de 2026). Cada profesional tiene sus propias áreas de especialización y su manera de trabajar, por lo que es muy importante elegir bien. Antes de contratar a uno, compruebe lo siguiente.
+En Japón hay unos 56 000 gyoseishoshi, y solo en Tokio hay unos 8900 (al 1 de octubre de 2026). Cada profesional tiene sus propias áreas de especialización y su manera de trabajar, por lo que es muy importante elegir bien. Antes de contratar a uno, compruebe lo siguiente, ordenado de lo más importante a lo menos importante.
 
-- **¿Se ocupa de trámites de inmigración?** Cada gyoseishoshi se especializa en áreas distintas. Compruebe si atiende solicitudes de estatus de residencia y si puede ayudarle con su caso.
-- **¿Tiene experiencia y atiende con dedicación?** Además de la experiencia en trámites de inmigración, es importante que explique las cosas con claridad y le informe regularmente sobre el avance del trámite. Alguien que responde con sinceridad incluso a las dudas más sencillas le dará tranquilidad.
+- **¿Le explica sus posibilidades y los riesgos antes de que le encargue la solicitud?** En las solicitudes de estatus de residencia, las posibilidades de aprobación dependen de su trayectoria, su situación actual, el trabajo que realizará y otros factores. En los casos complejos, puede ser necesaria una evaluación individual antes de encargar la solicitud.<br>Lamentablemente, hay oficinas que aceptan un caso sabiendo que las posibilidades son bajas, sin explicarlo bien. Una denegación le hace perder tiempo, y es posible que no le devuelvan los honorarios pagados. Además, Inmigración guarda un registro de las solicitudes denegadas, por lo que la próxima vez que presente una solicitud quizá tenga que explicar en qué se diferencia de la anterior.<br>Elija a un gyoseishoshi que le explique con honestidad no solo sus posibilidades de aprobación, sino también la posibilidad de una denegación, sus motivos y las demás opciones que tiene. Tenga cuidado con quien:
+  - prometa resultados, por ejemplo «su solicitud será aprobada al 100 %»
+  - recomiende presentar la solicitud de inmediato sin revisar bien sus documentos y su situación
+  - sugiera presentar la solicitud con información falsa o con documentos que no reflejan la realidad (una solicitud falsa puede llevar, entre otras consecuencias, a la revocación del estatus)
+- **¿Es realmente un gyoseishoshi?** En principio, la ley prohíbe que personas o empresas sin la cualificación o la autorización legal necesarias preparen documentos de solicitud como actividad profesional a cambio de una remuneración. Puede comprobar el registro en el [directorio de profesionales registrados](https://www.gyosei.or.jp/members-search) del sitio web de la Federación Japonesa de Asociaciones de Gyoseishoshi (en japonés).
+- **¿Se ocupa de trámites de inmigración y atiende con dedicación?** Cada gyoseishoshi se especializa en áreas distintas. Compruebe si atiende solicitudes de estatus de residencia y si puede ayudarle con su caso. También es importante que explique las cosas con claridad, le informe sobre el avance del trámite y responda con sinceridad incluso a las dudas más sencillas.
+- **¿Los honorarios están claros?** Compruebe si, además de los honorarios básicos, hay cargos adicionales, costos de traducción o tasas oficiales del trámite. También conviene preguntar de antemano qué ocurre si la solicitud es denegada y cuáles son las condiciones de reembolso.
+- **¿Puede presentar la solicitud ante Inmigración por usted?** Un gyoseishoshi autorizado para presentar solicitudes (que ha completado la formación y se ha registrado ante Inmigración) puede entregar sus documentos de solicitud en su nombre. Si no puede hacerlo, tendrá que acudir usted mismo a Inmigración.
 - **¿Su forma de trabajar se adapta a usted?** Hay quienes prefieren delegarlo todo y priorizar la rapidez, y quienes prefieren consultar cada paso con calma. Elija a alguien cuya manera de trabajar se ajuste a lo que usted desea.
 - **Piense en dónde vive ahora o dónde piensa vivir.** Contratar a un gyoseishoshi de la zona donde vive, o donde piensa vivir, puede facilitar que le consulte sobre trámites futuros, como las renovaciones. Sin embargo, no existe ninguna norma que le obligue a contratar a uno de una zona determinada. También hay oficinas que atienden consultas en línea desde todo Japón y desde el extranjero.
-- **¿Los honorarios están claros?** Compruebe si, además de los honorarios básicos, hay cargos adicionales, costos de traducción o tasas oficiales del trámite. También conviene preguntar de antemano qué ocurre si la solicitud es denegada y cuáles son las condiciones de reembolso.
-- **¿Promete la aprobación?** Tenga cuidado con quien le garantice que su solicitud será aprobada.
-- **¿Le explica sus posibilidades y los riesgos antes de que le encargue la solicitud?** En las solicitudes de estatus de residencia, las posibilidades de aprobación dependen de su trayectoria, su situación actual, sus condiciones de empleo y otros factores. En los casos difíciles, puede ser necesaria una evaluación individual antes de encargar la solicitud.<br>Es importante elegir a un gyoseishoshi que le explique no solo sus posibilidades de aprobación, sino también la posibilidad de una denegación, sus motivos y las demás opciones que tiene. Tenga cuidado con quien le recomiende presentar la solicitud sin revisar bien su situación, o acepte el encargo sin explicarle los riesgos.
-- **¿Es realmente un gyoseishoshi?** En principio, la ley prohíbe que personas o empresas sin la cualificación o la autorización legal necesarias preparen documentos de solicitud como actividad profesional a cambio de una remuneración. Puede comprobar el registro en el [directorio de profesionales registrados](https://www.gyosei.or.jp/members-search) del sitio web de la Federación Japonesa de Asociaciones de Gyoseishoshi (en japonés).
+- **¿Le explica lo que puede y lo que no puede hacer?** Un gyoseishoshi no puede buscarle trabajo (la intermediación laboral la realizan empresas con licencia de agencia de colocación). Negociar con la otra parte en un conflicto o acudir a los tribunales es trabajo de un abogado (bengoshi). También es un punto a considerar que le explique con claridad lo que puede hacer y le remita a otros profesionales cuando sea necesario.
 
 Algunas oficinas ofrecen la primera consulta o una revisión inicial de su situación de forma gratuita. Es recomendable aprovechar estas oportunidades para comparar varias oficinas. Compare no solo los honorarios, sino también la claridad de las explicaciones y la confianza que le transmite el gyoseishoshi, y elija a alguien en quien confíe de verdad.
+
+<h2 id="prepare">Qué preparar antes de la consulta</h2>
+
+- Su tarjeta de residencia (si vive en Japón; indica su estatus actual y el periodo de estancia)
+- Su pasaporte
+- Lo que quiere consultar y el plazo que desea (por ejemplo, cuándo quiere entrar en Japón o cuándo vence su periodo de estancia)
+- Documentos que acrediten sus estudios y su experiencia laboral (si está pensando en un estatus para trabajar)
+
+Puede consultarnos aunque no tenga todo preparado o no sepa por dónde empezar.
 
 <h2 id="benefits">Ventajas de contratar a un gyoseishoshi</h2>
 

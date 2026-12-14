@@ -18,18 +18,30 @@ The Japan Federation of Certified Administrative Procedures Legal Specialists As
 
 <h2 id="how-to-choose">How to Choose a Gyoseishoshi</h2>
 
-There are about 56,000 gyoseishoshi in Japan, and about 8,900 in Tokyo alone (as of October 1, 2026). Each one has different strengths and a different way of working, so choosing the right one matters. Before you hire one, check the following points.
+There are about 56,000 gyoseishoshi in Japan, and about 8,900 in Tokyo alone (as of October 1, 2026). Each one has different strengths and a different way of working, so choosing the right one matters. Before you hire one, check the following points, listed from most to least important.
 
-- **Do they handle immigration procedures?** Each gyoseishoshi specializes in different areas. Check whether they handle status of residence applications and whether they can help with your situation.
-- **Are they experienced and attentive?** Along with experience in immigration procedures, it matters whether they explain things clearly and keep you updated along the way. Someone who takes even simple questions seriously will give you peace of mind.
+- **Do they explain your chances and the risks before you hire them for the application?** In status of residence applications, the chances of approval depend on your background, your current situation, the work you will do and other factors. In complex cases, an individual assessment may be needed before you hire someone for the application.<br>Unfortunately, some offices take on a case knowing the chances are low, without explaining this properly. A denial costs you time, and the fee you paid may not be refunded. Immigration also keeps a record of denied applications, so the next time you apply you may need to explain how it differs from the previous one.<br>Choose a gyoseishoshi who honestly explains not only your chances of approval, but also the possibility of a denial, the reasons for it, and any other options you have. Be careful of anyone who:
+  - promises results, for example "your application will be 100% approved"
+  - recommends applying right away without checking your documents and situation carefully
+  - suggests applying with false information or documents that do not reflect reality (a false application can lead to your status being revoked, among other consequences)
+- **Are they really a gyoseishoshi?** In principle, the law prohibits individuals or businesses without the required license or legal authority from preparing application documents as a paid professional service. You can check whether someone is registered in the [online directory of registered gyoseishoshi](https://www.gyosei.or.jp/members-search) on the website of the Japan Federation of Certified Administrative Procedures Legal Specialists Associations (in Japanese).
+- **Do they handle immigration procedures, and are they attentive?** Each gyoseishoshi specializes in different areas. Check whether they handle status of residence applications and whether they can help with your situation. It also matters whether they explain things clearly, keep you updated along the way, and take even simple questions seriously.
+- **Are the fees clear?** Check whether there are costs beyond the basic fee, such as extra charges, translation costs or government fees. It is also a good idea to ask in advance what happens if your application is denied, and what the refund conditions are.
+- **Can they file the application with Immigration for you?** A "certified immigration filing agent" gyoseishoshi, who has completed training and registered with Immigration, can submit your application documents on your behalf. If they cannot file for you, you will need to go to Immigration yourself.
 - **Does their approach suit you?** Some people want to hand everything over and get it done quickly. Others prefer to discuss each step and take their time. Choose someone whose way of working matches what you want.
 - **Consider where you live now, or plan to live.** Hiring a gyoseishoshi in the area where you live, or plan to live, can make it easier to consult them about future procedures such as renewals. However, there is no rule that you must hire one in a particular area. Some offices also offer online consultations to clients anywhere in Japan or abroad.
-- **Are the fees clear?** Check whether there are costs beyond the basic fee, such as extra charges, translation costs or government fees. It is also a good idea to ask in advance what happens if your application is denied, and what the refund conditions are.
-- **Do they promise approval?** Be careful of anyone who guarantees that your application will be approved.
-- **Do they explain your chances and the risks before you hire them for the application?** In status of residence applications, the chances of approval depend on your background, your current situation, your employment conditions and other factors. In difficult cases, an individual assessment may be needed before you hire someone for the application.<br>Choose a gyoseishoshi who explains not only your chances of approval, but also the possibility of a denial, the reasons for it, and any other options you have. Be careful of anyone who recommends applying without checking your situation thoroughly, or who takes on your case without explaining the risks.
-- **Are they really a gyoseishoshi?** In principle, the law prohibits individuals or businesses without the required license or legal authority from preparing application documents as a paid professional service. You can check whether someone is registered in the [online directory of registered gyoseishoshi](https://www.gyosei.or.jp/members-search) on the website of the Japan Federation of Certified Administrative Procedures Legal Specialists Associations (in Japanese).
+- **Do they explain what they can and cannot do?** A gyoseishoshi cannot find you a job (job placement is done by companies licensed as employment agencies). Negotiating with the other party in a dispute, or going to court, is the work of a lawyer (bengoshi). Whether they clearly explain what they can handle, and refer you to other professionals when needed, is another point to consider.
 
 Some offices offer a free first consultation or a free initial review of your situation. Using these opportunities to compare several offices is a good idea. Compare not only the fees, but also how clearly they explain things and your impression of the gyoseishoshi, and choose someone you truly trust.
+
+<h2 id="prepare">What to Prepare Before You Consult</h2>
+
+- Your residence card (if you live in Japan; it shows your current status and period of stay)
+- Your passport
+- What you want to ask about, and your preferred timing (such as when you want to enter Japan, or when your period of stay ends)
+- Documents showing your education and work history (if you are considering a work-related status)
+
+You can consult us even if you do not have everything ready, or if you are not sure where to start.
 
 <h2 id="benefits">Benefits of Hiring a Gyoseishoshi</h2>
 
