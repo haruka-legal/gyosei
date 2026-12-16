@@ -403,8 +403,8 @@ h1.hero-title em{font-style:italic;color:var(--sky)}
 }
 .cd-btn-line:hover,.cd-btn-wa:hover{transform:translateX(4px)}
 .cd-note{
-  background:var(--light-bg);border-left:3px solid var(--sky);
-  padding:12px 16px;border-radius:0 4px 4px 0;
+  background:var(--light-bg);
+  padding:12px 16px;border-radius:4px;
   font-size:13.5px;color:var(--mid);line-height:1.6;
 }
 

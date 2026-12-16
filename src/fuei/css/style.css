@@ -387,7 +387,7 @@ footer { background: #1a2e42; color: var(--gray); text-align: center; font-size:
 .article-inner > ul:not(.check-list) { list-style: disc; padding-left: 1.5em; margin: 0 0 22px; }
 .article-inner > ol { list-style: decimal; padding-left: 1.5em; margin: 0 0 22px; }
 .article-inner > ul:not(.check-list) li, .article-inner > ol li { font-size: 17px; line-height: 1.9; margin-bottom: 6px; }
-.article-inner > blockquote { margin: 0 0 22px; padding: 16px 20px; border-left: 2px solid var(--line); color: var(--text-mid); }
+.article-inner > blockquote { margin: 0 0 22px; padding: 16px 20px; background: var(--mist); border-radius: 6px; color: var(--text-mid); }
 .article-inner > table { width: 100%; border-collapse: collapse; margin: 0 0 24px; font-size: 16.5px; }
 .article-inner > table th, .article-inner > table td { border: 1px solid var(--line); padding: 10px 14px; text-align: left; line-height: 1.7; }
 .article-inner > table th { background: var(--mist); }
@@ -675,7 +675,7 @@ header.scrolled.sb-up .sitebar{height:30px}
 .chapter-group-title { font-size: 22px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
 .chapter { margin-top: 12px; }
 .chapter-group-title + .chapter { margin-top: 20px; }
-.chapter-title { display: flex; align-items: baseline; gap: 12px; margin: 0; padding: 14px 16px; font-size: 17px; font-weight: 700; background: var(--mist); border-left: 4px solid var(--ink); cursor: pointer; list-style: none; }
+.chapter-title { display: flex; align-items: baseline; gap: 12px; margin: 0; padding: 14px 16px; font-size: 17px; font-weight: 700; background: var(--mist); border-radius: 6px; cursor: pointer; list-style: none; }
 .chapter-title::-webkit-details-marker { display: none; }
 .chapter-title:hover { background: #e4e4e2; }
 .chapter-name { flex: 1; }
