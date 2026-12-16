@@ -2632,3 +2632,12 @@ header.scrolled.sb-up .sitebar{height:30px}
 .cta-pair{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:14px}
 .cta-pair a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;min-width:240px}
 @media (max-width:560px){.cta-pair{flex-direction:column;align-items:center}.cta-pair a{width:100%;max-width:340px}}
+
+/* 自動お見積もり（試験運用中）の案内枠：料金のご案内の冒頭 */
+.estimate-trial { background: #fff; border: 3px solid var(--navy); border-radius: 8px; padding: 24px 28px; margin: 0 auto 40px; max-width: 760px; color: var(--navy); }
+.estimate-trial p { margin: 0 0 12px; font-size: 16px; line-height: 1.8; }
+.estimate-trial .estimate-trial-badge { font-size: 24px; font-weight: 800; letter-spacing: .02em; margin-bottom: 10px; }
+.estimate-trial .estimate-trial-warn { font-weight: 700; }
+.estimate-trial a:not(.btn-navy) { color: var(--navy); text-decoration: underline; }
+.estimate-trial .btn-navy { display: inline-flex; margin-top: 8px; }
+@media (max-width: 600px) { .estimate-trial { padding: 20px 18px; } .estimate-trial .estimate-trial-badge { font-size: 20px; } }
