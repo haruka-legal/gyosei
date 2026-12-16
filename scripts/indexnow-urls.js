@@ -18,6 +18,7 @@ const MAP = [
   [/^src\/visa\/((?:ja|es)\/)?guides\/([^/]+)\.md$/, "/visa/$1guides/$2/", null],
   [/^src\/root\/index\.html$/, "/", null],
   [/^src\/root\/erabikata\/index\.html$/, "/erabikata/", null],
+  [/^src\/root\/sakura\/((?:quiet|play)\/)?index\.html$/, "/sakura/$1", null],
 ];
 
 let files = [];
