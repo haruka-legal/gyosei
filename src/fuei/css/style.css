@@ -701,11 +701,11 @@ header.scrolled.sb-up .sitebar{height:30px}
 .hero-split { display: grid; grid-template-columns: minmax(0, 58fr) minmax(0, 42fr); align-items: center; gap: 56px; }
 .hero-split .hero-text { order: 1; }
 .hero-split .hero-visual { order: 2; }
-.hero-w .hero-eyebrow { font-size: 13px; font-weight: 500; letter-spacing: .14em; color: var(--mute); border: none; padding: 0; margin-bottom: 22px; }
+.hero-w .hero-eyebrow { margin-top: 0; line-height: 1.7; font-size: 13px; font-weight: 500; letter-spacing: .14em; color: var(--mute); border: none; padding: 0; margin-bottom: 22px; }
 .hero-w .hero-eyebrow::after { display: none; }
 .hero-w .hero-title { font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif CJK JP', serif; font-size: clamp(30px, 3.4vw, 44px); font-weight: 500; letter-spacing: .06em; line-height: 1.6; color: var(--ink); margin-bottom: 26px; }
 .hero-w .hero-line { white-space: nowrap; }
-.hero-lead { font-size: 16px; line-height: 2; color: var(--text-mid); max-width: 34em; margin-bottom: 36px; letter-spacing: .03em; }
+.hero-lead { word-break: normal; font-size: 16px; line-height: 2; color: var(--text-mid); max-width: 34em; margin-bottom: 36px; letter-spacing: .03em; }
 .hero-w .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
 .hero-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 4px; font-size: 15.5px; font-weight: 500; letter-spacing: .06em; transition: background var(--transition), color var(--transition); }
 .hero-btn-line { background: var(--ink); color: #fff; border: 1px solid var(--ink); }
