@@ -719,20 +719,29 @@ header.scrolled.sb-up .sitebar{height:30px}
 .hero-points li { position: relative; padding: 12px 0 12px 22px; border-bottom: 1px solid var(--line); font-size: 14.5px; line-height: 1.7; color: var(--text-mid); }
 .hero-points li::before { content: ''; position: absolute; left: 2px; top: 22px; width: 10px; height: 1px; background: var(--mute); }
 
-/* 写真の枠（写真が決まるまでは、窓の光をイメージした淡い面） */
-.hero-photo {
-  aspect-ratio: 4 / 5; width: 100%; background-color: #EEF2F6; background-size: cover; background-position: center;
-  background-image:
-    linear-gradient(115deg, transparent 0 38%, rgba(255,255,255,.75) 38% 46%, transparent 46% 58%, rgba(255,255,255,.6) 58% 63%, transparent 63%),
-    linear-gradient(180deg, #F7F9FC 0%, #E6ECF2 62%, #DCE6EE 62.3%, #E9EEF3 100%);
-}
+/* 写真 */
+.hero-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 60%; }
+
+/* 料金の目安（ヒーローのすぐ下） */
+.fee-teaser { background: var(--mist); border-bottom: 1px solid var(--line-soft); padding: 36px 0; }
+.fee-teaser-label { font-size: 13px; letter-spacing: .14em; color: var(--mute); margin-bottom: 14px; }
+.fee-teaser-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; border-top: 1px solid var(--line); }
+.fee-teaser-list > div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.fee-teaser-list dt { font-size: 14.5px; color: var(--text-mid); line-height: 1.6; }
+.fee-teaser-list dd { font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif CJK JP', serif; font-size: 22px; font-weight: 500; color: var(--ink); white-space: nowrap; }
+.fee-teaser-note { margin-top: 12px; font-size: 13px; color: var(--mute); line-height: 1.8; }
+.fee-teaser-note a { color: var(--ink); border-bottom: 1px solid currentColor; margin-left: 6px; }
 @media (max-width: 900px) {
-  .hero.hero-w { padding: 96px 0 48px; }
+  .hero.hero-w { padding: 90px 0 48px; }
   .hero-w .hero-content { padding: 0; }
   .hero-split { grid-template-columns: 1fr; gap: 28px; }
   .hero-split .hero-visual { order: 1; }
   .hero-split .hero-text { order: 2; padding: 0 24px; }
-  .hero-photo { aspect-ratio: 16 / 7; }
+  .hero-photo { aspect-ratio: 16 / 9; object-position: 40% 64%; }
+  .fee-teaser { padding: 32px 24px; }
+  .fee-teaser .container { padding: 0; }
+  .fee-teaser-list { grid-template-columns: 1fr; }
+  .fee-teaser-list dd { font-size: 20px; }
   .hero-w .hero-eyebrow { font-size: 12px; margin-bottom: 14px; }
   .hero-w .hero-title { font-size: 29px; line-height: 1.55; margin-bottom: 18px; }
   .hero-lead { font-size: 15px; line-height: 1.85; margin-bottom: 28px; }
