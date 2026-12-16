@@ -20,6 +20,7 @@ module.exports = [
     ["nintei-henko-koshin", "認定・変更・更新の違い"],
     ["zairyu-nintei-shomeisho", "在留資格認定証明書（海外から呼ぶ）"],
     ["zairyu-online-shinsei", "在留申請オンラインシステム"],
+    ["category-shiryo-2027", "2027年からのカテゴリーの書類"],
     ["zairyu-koshin-kanri", "外国人社員の更新の管理"],
     ["zairyu-shinsa-kikan", "審査にかかる期間"],
     ["fukyoka-saishinsei", "不許可になったら（再申請）"],
