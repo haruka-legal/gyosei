@@ -21,32 +21,44 @@ faq:
 {% set root = page.url | relRoot %}
 
 <!-- ===================== HERO ===================== -->
-<section class="hero">
-  <div class="hero-content">
+<section class="hero hero-w">
+  <div class="hero-content hero-split">
+    <div class="hero-visual">
+      <img class="hero-photo" src="{{ root }}images/hero-desk.jpg" alt="白い部屋の机に置かれたノートパソコン" width="1400" height="2103" fetchpriority="high">
+    </div>
     <div class="hero-text">
-      <p class="hero-eyebrow">東京のキャバクラ・スナック・ガールズバーの許可と届出</p>
-      <h1 class="hero-title">
-        <span class="hero-line">夜のお店は、</span><br><span class="hero-line">誰かの大切な居場所。</span>
-      </h1>
-      <p class="hero-desc">
-        <span class="hl">お店を開くときも、</span><span class="hl">営業を続けていくときも。</span><br><span class="hl">風俗営業の許可申請や</span><span class="hl">深夜酒類提供飲食店営業の届出を</span><span class="hl">サポートします。</span><br><span class="hl">東京23区内は訪問、</span><span class="hl">全国からはオンラインや出張で</span><span class="hl">ご相談いただけます。</span>
+      <h1 class="hero-eyebrow">配信・動画販売の届出と、キャバクラ・バーなどの風営法の手続き</h1>
+      <p class="hero-title">
+        <span class="hero-line">働き方は自由に。</span><br><span class="hero-line">手続きは正しく。</span>
       </p>
+      <p class="hero-lead">OnlyFans・Fantia・myfans・FC2などの動画・画像販売の届出から、キャバクラ・スナック・バーの開業手続きまで。これから始める方もすでに営業されている方も、女性行政書士が直接対応します。</p>
       <div class="hero-btns">
-        <a href="{{ site.lineUrl }}" class="btn-secondary btn-secondary-main" target="_blank" rel="noopener">
-          LINEで無料相談
-          <span class="btn-sub">24時間受付</span>
+        <a href="{{ site.lineUrl }}" class="hero-btn hero-btn-line" target="_blank" rel="noopener">
+          <span class="line-mark" aria-hidden="true">LINE</span>
+          <span class="hero-btn-text">LINEで相談する<span class="hero-btn-sub">初回のご相談は無料</span></span>
         </a>
-        <a href="#contact" class="btn-secondary">フォームで相談</a>
+        <a href="#contact" class="hero-btn hero-btn-form">フォームで相談する</a>
       </div>
-      <a href="#steps" class="hero-services-link">
-        開店までの段取りを見る
-        <span class="hero-services-icon">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </span>
-      </a>
+      <ul class="hero-points">
+        <li>動画ファイルの提出不要。内容確認も女性が担当</li>
+        <li>行政書士法に基づく守秘義務</li>
+        <li>全国対応。東京23区内は警察署への提出代行も</li>
+      </ul>
     </div>
   </div>
 </section>
+
+<!-- ===================== FEE TEASER ===================== -->
+<div class="fee-teaser">
+  <div class="container">
+    <p class="fee-teaser-label">配信・動画販売の届出の料金</p>
+    <dl class="fee-teaser-list">
+      <div><dt>書類作成のみ（全国対応）</dt><dd>40,000円〜</dd></div>
+      <div><dt>警察署への提出代行込み（東京23区内は交通費込み）</dt><dd>66,000円〜</dd></div>
+    </dl>
+    <p class="fee-teaser-note">警察署に納める手数料や、住民票などの取得費用は別にかかります。<a href="#fees">料金の詳細を見る</a></p>
+  </div>
+</div>
 
 <!-- ===================== STEPS（開店までの段取り） ===================== -->
 <div class="steps-section" id="steps">
@@ -135,10 +147,10 @@ faq:
   <div class="container reveal">
     <h2 class="section-title">当事務所が選ばれる理由</h2>
     <ol class="ft-list">
-      <li class="ft-item"><span class="ft-num">01</span><h3 class="ft-title">代表は、夜のお店で働いてきた行政書士です</h3><p class="ft-body">地方のスナック、銀座のラウンジ、離島や海外のお店を経験しました。現場の事情を踏まえて手続きをお手伝いします。</p></li>
-      <li class="ft-item"><span class="ft-num">02</span><h3 class="ft-title">深夜や営業終了後でもお返事します</h3><p class="ft-body">お店の営業時間やオーナー様の生活時間に合わせ、深夜や営業終了後のご連絡にも可能な限り対応します。原則24時間以内にお返事しますので、日中のご連絡が難しい方もお気軽にご相談ください。</p></li>
-      <li class="ft-item"><span class="ft-num">03</span><h3 class="ft-title">元警察官。お店と法律、両方の視点から</h3><p class="ft-body">警察官として法律を学んだ経験を生かし、開業前の許可・届出から営業中の決まりまで確認します。</p></li>
-      <li class="ft-item"><span class="ft-num">04</span><h3 class="ft-title">女性オーナー・女性スタッフの方も相談しやすい</h3><p class="ft-body">女性行政書士が対応します。お店のことも、働く方の不安も、気兼ねなくご相談ください。</p></li>
+      <li class="ft-item"><span class="ft-num">01</span><h3 class="ft-title">女性の行政書士が対応します</h3><p class="ft-body">女性オーナーの方、ひとりで配信や動画販売を始める方、お店で働く方も、男性には話しにくいことを気兼ねなくご相談ください。動画のご提出は不要で、内容の確認も女性の行政書士が行います。</p></li>
+      <li class="ft-item"><span class="ft-num">02</span><h3 class="ft-title">代表は、夜のお店で働いてきた行政書士です</h3><p class="ft-body">地方のスナック、銀座のラウンジ、離島や海外のお店を経験しました。現場の事情を踏まえて手続きをお手伝いします。</p></li>
+      <li class="ft-item"><span class="ft-num">03</span><h3 class="ft-title">深夜や営業終了後でもお返事します</h3><p class="ft-body">お店の営業時間やオーナー様の生活時間に合わせ、深夜や営業終了後のご連絡にも可能な限り対応します。原則24時間以内にお返事しますので、日中のご連絡が難しい方もお気軽にご相談ください。</p></li>
+      <li class="ft-item"><span class="ft-num">04</span><h3 class="ft-title">元警察官。お店と法律、両方の視点から</h3><p class="ft-body">警察官として法律を学んだ経験を生かし、開業前の許可・届出から営業中の決まりまで確認します。</p></li>
     </ol>
   </div>
 </div>
@@ -330,12 +342,13 @@ faq:
           <tr><th>業務</th><th>料金</th></tr>
         </thead>
         <tbody>
+          <tr><td>映像送信型性風俗特殊営業の届出（アダルト動画・画像の販売、配信など）書類作成のみ・全国対応</td><td>¥40,000〜</td></tr>
+          <tr><td>映像送信型性風俗特殊営業の届出 警察署への提出代行込み（東京23区内は交通費込み）</td><td>¥66,000〜</td></tr>
+          <tr><td>映像送信型の届出 2サイト目以降（同時に届け出る場合）</td><td>1サイトにつき ¥20,000〜</td></tr>
           <tr><td>物件の事前調査（用途地域・保全対象施設）</td><td>¥33,000〜</td></tr>
           <tr><td>風俗営業許可申請（1号：キャバクラ・ラウンジなど接待をするお店）図面作成込み</td><td>¥165,000〜</td></tr>
           <tr><td>深夜酒類提供飲食店営業の届出 図面作成込み</td><td>¥99,000〜</td></tr>
           <tr><td>飲食店営業許可申請（保健所）</td><td>個別にお見積り</td></tr>
-          <tr><td>映像送信型性風俗特殊営業の届出（アダルト動画・画像の販売、配信など）書類作成のみ・全国対応</td><td>¥40,000〜</td></tr>
-          <tr><td>映像送信型性風俗特殊営業の届出 警察署への提出代行込み（東京23区内は交通費込み）</td><td>¥66,000〜</td></tr>
         </tbody>
       </table>
     </div>
@@ -353,7 +366,7 @@ faq:
       </table>
     </div>
 
-    <p class="fees-note reveal">※ 物件の事前調査の費用は、その後に許可申請・届出をご依頼いただいた場合、報酬へ充当いたします（1物件分まで）。<br>※ 客室が多い場合、開店までの期間が短い場合などは、内容確認後に個別でお見積りします。<br>※ 映像送信型の届出で、東京23区外の警察署への提出代行、2サイト目以降の同時届出、変更届・廃止届、法人の場合や運営方法が複雑な場合は、内容確認後に個別でお見積りします。<br>※ 警察署に納める手数料や、住民票などの取得費用は別にかかります。</p>
+    <p class="fees-note reveal">※ 物件の事前調査の費用は、その後に許可申請・届出をご依頼いただいた場合、報酬へ充当いたします（1物件分まで）。<br>※ 客室が多い場合、開店までの期間が短い場合などは、内容確認後に個別でお見積りします。<br>※ 映像送信型の届出で、東京23区外の警察署への提出代行、変更届・廃止届、法人の場合や運営方法が複雑な場合は、内容確認後に個別でお見積りします。<br>※ 警察署に納める手数料や、住民票などの取得費用は別にかかります。</p>
 
     <div class="fee-note-box reveal">
       <strong>【共通事項】</strong><br>
