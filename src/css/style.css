@@ -2537,7 +2537,7 @@ footer p, footer a { color: var(--text-light); }
 @media (max-width:1100px){ .nav-links a{padding-left:10px;padding-right:10px;} }
 
 /* 選び方の中の「当事務所の強み」 */
-.ch-sub{max-width:900px;margin:44px auto 0;font-size:21px;font-weight:700;color:var(--navy);padding-left:12px;border-left:4px solid var(--blue);line-height:1.4;scroll-margin-top:150px}
+.ch-sub{max-width:900px;margin:44px auto 0;font-size:21px;font-weight:700;color:var(--navy);line-height:1.4;scroll-margin-top:150px}
 .choose-section .ft-list{max-width:900px;margin-top:18px}
 .choose-section .ch-more{margin-top:24px!important}
 @media (max-width:720px){.ch-sub{margin-top:36px;font-size:19px;scroll-margin-top:80px}}
