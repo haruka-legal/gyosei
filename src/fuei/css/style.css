@@ -767,3 +767,5 @@ header.scrolled.sb-up .sitebar{height:30px}
   .target-list li { padding: 14px 0; }
   .target-name { font-size: 16px; }
 }
+
+.worries-note { margin-top: 20px; font-size: 13px; line-height: 1.8; color: var(--mute); }
