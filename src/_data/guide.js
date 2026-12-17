@@ -40,6 +40,7 @@ module.exports = [
     ["tokutei-ginou-1-2-difference", "特定技能1号と2号の違い"],
     ["tokutei-ginou-kokuseki", "国籍の選び方と手続き"],
     ["tokutei-ginou-support-plan", "特定技能の支援計画"],
+    ["tokutei-ginou-jitchi-chosa", "入管の実地調査が来たら？"],
     ["registered-support-organization", "登録支援機関とは"],
     ["registered-support-organization-gyoseishoshi-law", "登録支援機関に書類作成を頼んでいい？"],
     ["tokutei-ginou-support-system-2027", "登録支援機関の要件（2027年4月から）"],
