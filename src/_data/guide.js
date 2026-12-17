@@ -59,6 +59,7 @@ module.exports = [
   { title: "業界別に見る", lead: "", items: [
     ["tokutei-ginou-kaigo", "介護"],
     ["tokutei-ginou-gaishoku", "飲食店（外食業）"],
+    ["tokutei-ginou-kyushoku", "病院・介護施設・学校の給食"],
     ["tokutei-ginou-shukuhaku", "ホテル・旅館"],
     ["tokutei-ginou-jidosha-unso", "トラック・タクシー・バスの運転手"],
     ["anime-game-creator", "アニメ・ゲーム会社"],
