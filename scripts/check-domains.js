@@ -99,6 +99,8 @@ const ALLOWED_HOSTS = [
   "www.city.ota.tokyo.jp", // 大田区（特区民泊）
   "www.keishicho.metro.tokyo.lg.jp", // 警視庁（風営法の手続き・審査基準・条例）
   "www.npa.go.jp", // 警察庁（風営法の解釈運用基準）
+  "www.ihaho.jp", // 違法・有害情報相談センター
+  "www.saferinternet.or.jp", // 誹謗中傷ホットライン
   "www.meti.go.jp", // 経済産業省（グレーゾーン解消制度の回答）
   "prtimes.jp", // 業界団体のプレスリリース（警察庁の講話の内容）
   "www.kobe-np.co.jp", // 神戸新聞（ポーカー大会の摘発報道）
