@@ -749,3 +749,21 @@ header.scrolled.sb-up .sitebar{height:30px}
   .hero-btn { width: 100%; min-height: 54px; }
   .hero-points li { font-size: 14px; }
 }
+
+/* 対象となる方 */
+.target-band { background: #fff; border-top: 1px solid var(--line); padding: 40px 0 36px; }
+.target-label { font-size: 13px; letter-spacing: .14em; color: var(--mute); margin-bottom: 16px; }
+.target-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+.target-list li { padding: 18px 16px 18px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.target-name { font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif CJK JP', serif; font-size: 17px; font-weight: 500; color: var(--ink); letter-spacing: .04em; }
+.target-note { font-size: 13px; line-height: 1.7; color: var(--mute); }
+@media (max-width: 900px) {
+  .target-list { grid-template-columns: 1fr 1fr; column-gap: 20px; }
+}
+@media (max-width: 600px) {
+  .target-band { padding: 32px 24px 28px; }
+  .target-band .container { padding: 0; }
+  .target-list { grid-template-columns: 1fr; }
+  .target-list li { padding: 14px 0; }
+  .target-name { font-size: 16px; }
+}
