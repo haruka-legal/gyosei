@@ -6,6 +6,8 @@ title: "行政書士の選び方｜在留資格（ビザ）の手続きを頼む
 heading: "行政書士の選び方"
 description: "在留資格（ビザ）の手続きを頼む行政書士を選ぶときに確認したい7つのポイントと、注意が必要な説明、相談する前に準備しておくとよいものを、外国人の方向けにご説明します。"
 altUrls:
+  en: /how-to-choose-gyoseishoshi/
+  es: /es/how-to-choose-gyoseishoshi/
   ja: /ja/how-to-choose-gyoseishoshi/
 ---
 <div class="guide-summary">
