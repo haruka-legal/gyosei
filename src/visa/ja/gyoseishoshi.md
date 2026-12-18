@@ -58,7 +58,7 @@ altUrls:
 
 <div class="gs-nextgrid">
 <a class="gs-nextcard" href="{{ '/ja/how-to-choose-gyoseishoshi/' | url }}"><span class="gs-nextcard-t">行政書士の選び方 →</span><span class="gs-nextcard-d">依頼する前に確認したい7つのポイント</span></a>
-<a class="gs-nextcard" href="{{ '/ja/why-choose-us/' | url }}"><span class="gs-nextcard-t">当事務所が選ばれる理由 →</span><span class="gs-nextcard-d">遥か行政書士事務所のサポート方針</span></a>
+<a class="gs-nextcard" href="{{ '/ja/why-choose-us/' | url }}"><span class="gs-nextcard-t">当事務所の特徴とサポート方針 →</span><span class="gs-nextcard-d">遥か行政書士事務所のサポート方針</span></a>
 </div>
 
 <hr>
