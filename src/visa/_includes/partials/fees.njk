@@ -1,28 +1,28 @@
 {# 料金セクション（EN・ES・JA共通）。金額は _data/fees.js から。 #}
 {% macro price(row) -%}
 {%- if row.text -%}{{ row.text[lang] }}{%- else -%}
-<span class="px" data-jpy="{{ row.jpy }}"{% if row.from %} data-from="1"{% endif %}{% if row.plus %} data-plus="1"{% endif %}>{% if row.plus %}+{% endif %}¥{{ row.jpy | yen }}{% if row.from %}〜{% endif %}</span>
+<span class="px" data-jpy="{{ row.jpy }}"{% if row.from %} data-from="1"{% endif %}{% if row.plus %} data-plus="1"{% endif %}>{% if row.from and lang == "en" %}From {% elif row.from and lang == "es" %}Desde {% endif %}{% if row.plus %}+{% endif %}¥{{ row.jpy | yen }}{% if row.from and lang == "ja" %}〜{% endif %}</span>
 {%- endif -%}
 {%- endmacro %}
 {% set fx = {
   en: { eyebrow: "Transparent Pricing", title: "Our <em>Fees</em>", lead: "We give you a written quote before any work begins.",
         deniedTitle: "If Your Application Is Denied",
-        denied: "For cases we handle (other than the Business Manager visa), if the result is a denial, we will review the reason and you can choose one of the following: we reapply once free of charge within 6 months of the decision, or we refund 50% of our base fee (additional fees, out-of-pocket costs and Preliminary Assessment fees are not refunded). If the reason for the denial means a reapplication is unlikely to succeed, we will refund 50%.",
-        deniedBmTitle: "Business Manager visa", deniedBm: "The refund option above does not apply to the Business Manager visa (including Highly Skilled Professional (i)(c)). If the application is denied, we reapply once free of charge within 6 months of the decision (no refund).",
+        denied: "For cases we handle (other than the Business Manager visa), if the result is a denial, we will review the reason and you can choose one of the following: we reapply once free of charge within 6 months of the decision, or we refund 50% of the base fee you actually paid (after any discount) (additional fees, out-of-pocket costs and Preliminary Assessment fees are not refunded). If the reason for the denial means a reapplication is unlikely to succeed, we will refund 50%.",
+        deniedBmTitle: "Business Manager Visa", deniedBm: "The refund option above does not apply to the Business Manager visa (including Highly Skilled Professional (i)(c)). If the application is denied, we reapply once free of charge within 6 months of the decision, provided that a reapplication is possible (no refund).",
         exTitle: "This does not apply in the following cases:",
         ex: ["Information provided was untrue, or unfavorable facts were not disclosed", "Unpaid taxes or social insurance premiums", "Required documents or additional materials requested by Immigration are not provided", "Circumstances changed after filing (e.g. job change, divorce, legal violation)", "The application is withdrawn for your own reasons before a decision"],
         bannerTitle: "Free Initial Inquiry & Quote", bannerText: "We listen to your situation and tell you what you can apply for and the estimated fee, free of charge. Detailed research and individual answers start from the Preliminary Assessment." },
   es: { eyebrow: "Precios Transparentes", title: "Nuestros <em>Honorarios</em>", lead: "Le entregamos un presupuesto por escrito antes de empezar.",
         deniedTitle: "Si su solicitud es denegada",
-        denied: "En los casos que gestionamos (salvo la visa de Gestión Empresarial), si el resultado es una denegación, revisaremos el motivo y usted podrá elegir una de estas opciones: volveremos a presentar la solicitud una vez sin costo dentro de los 6 meses posteriores a la decisión, o le reembolsaremos el 50% de nuestros honorarios base (no se reembolsan los cargos adicionales, los gastos ni la tarifa de la Evaluación previa). Si, por el motivo de la denegación, no es previsible que una nueva solicitud sea aprobada, le reembolsaremos el 50%.",
-        deniedBmTitle: "Visa de Gestión Empresarial", deniedBm: "La opción de reembolso anterior no se aplica a la visa de Gestión Empresarial (incluido Profesional Altamente Calificado (i)(c)). Si la solicitud es denegada, volveremos a presentarla una vez sin costo dentro de los 6 meses posteriores a la decisión (sin reembolso).",
+        denied: "En los casos que gestionamos (salvo la visa de Gestión Empresarial), si el resultado es una denegación, revisaremos el motivo y usted podrá elegir una de estas opciones: volveremos a presentar la solicitud una vez sin costo dentro de los 6 meses posteriores a la decisión, o le reembolsaremos el 50% de los honorarios base que haya pagado efectivamente (después de cualquier descuento) (no se reembolsan los cargos adicionales, los gastos ni la tarifa de la Evaluación previa). Si, por el motivo de la denegación, no es previsible que una nueva solicitud sea aprobada, le reembolsaremos el 50%.",
+        deniedBmTitle: "Visa de Gestión Empresarial", deniedBm: "La opción de reembolso anterior no se aplica a la visa de Gestión Empresarial (incluido Profesional Altamente Calificado (i)(c)). Si la solicitud es denegada, volveremos a presentarla una vez sin costo dentro de los 6 meses posteriores a la decisión, siempre que sea posible una nueva solicitud (sin reembolso).",
         exTitle: "No aplica en los siguientes casos:",
         ex: ["La información proporcionada no era verdadera o no se declararon hechos desfavorables", "Impuestos o cuotas del seguro social impagos", "No se entregan los documentos requeridos o los materiales adicionales solicitados por Inmigración", "Cambio de circunstancias después de la presentación (cambio de empleo, divorcio, infracción legal, etc.)", "Retiro de la solicitud por motivos propios antes de la decisión"],
         bannerTitle: "Consulta inicial y presupuesto gratuitos", bannerText: "Escuchamos su situación y le indicamos qué trámite corresponde y el presupuesto estimado, sin costo. La investigación detallada y las respuestas individuales comienzan con la Evaluación previa." },
   ja: { eyebrow: "料金のご案内", title: "<em>料金</em>のご案内", lead: "着手前にお見積りをご提示します。",
         deniedTitle: "不許可となった場合",
-        denied: "当事務所がお受けした案件（経営管理ビザを除く）で不許可となった場合は、理由を確認したうえで、次のどちらかをお選びいただけます。不許可から6か月以内に1回、無料で再申請を行うか、基本報酬の50%をお返しするかです（追加料金・実費・事前調査の料金は返金の対象外です）。なお、不許可の理由から見て再申請での許可が見込めない場合は、返金となります。",
-        deniedBmTitle: "経営管理ビザの場合", deniedBm: "経営管理ビザ（高度専門職1号ハを含む）は、上記の返金制度の対象外です。不許可となった場合は、不許可から6か月以内に1回、無料で再申請を行います（返金はありません）。",
+        denied: "当事務所がお受けした案件（経営管理ビザを除く）で不許可となった場合は、理由を確認したうえで、次のどちらかをお選びいただけます。不許可から6か月以内に1回、無料で再申請を行うか、実際にお支払いいただいた基本報酬（割引後の金額）の50%をお返しするかです（追加料金・実費・事前調査の料金は返金の対象外です）。なお、不許可の理由から見て再申請での許可が見込めない場合は、返金となります。",
+        deniedBmTitle: "経営管理ビザの場合", deniedBm: "経営管理ビザ（高度専門職1号ハを含む）は、上記の返金制度の対象外です。不許可となった場合は、再申請が可能な場合に限り、不許可から6か月以内に1回、無料で再申請を行います（返金はありません）。",
         exTitle: "ただし、次の場合は対象外となります。",
         ex: ["事実と異なる申告や、不利な事実を申告していなかった場合", "税金・社会保険料の未納がある場合", "必要書類のご提出や、入管からの追加資料の求めにご協力いただけない場合", "申請後に転職・離婚・法令違反など、事情の変化があった場合", "結果が出る前に、お客様のご都合で申請を取り下げた場合"],
         bannerTitle: "初回受付・お見積もりは無料です", bannerText: "ご状況を伺い、対応できる内容か、必要な手続きと費用の目安をご案内します。制度や必要書類の調査・個別のご回答は、在留資格の事前調査からとなります。" }

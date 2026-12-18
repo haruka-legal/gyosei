@@ -24,9 +24,9 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 </ul>
 </div>
 
-<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Elija sus temas y vea la tarifa<span>El envío de la solicitud no supone la celebración de ningún contrato</span></a></p>
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Seleccione los temas y consulte el precio<span>El envío de la solicitud no supone la celebración de ningún contrato</span></a></p>
 
-<h2 id="who">Para quién es</h2>
+<h2 id="who">¿A quién va dirigido este servicio?</h2>
 
 <div class="gs-list">
 <ul>
@@ -38,18 +38,19 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 
 <h2 id="plans">Tarifas</h2>
 
-| Plan | Tarifa | Temas |
-|---|---|---|
-| Ligera | ¥30,000 | Hasta 3 |
-| Estándar | ¥45,000 | Hasta 5 |
-| Integral | ¥65,000 | Hasta 8, más un plan general |
-| Evaluación de opciones de residencia | Desde ¥80,000 | Comparamos qué estatus le conviene y le recomendamos un camino (1 persona) |
+<div class="plan-cards">
+<div class="plan-card"><p class="plan-name">Básico</p><p class="plan-price">¥30,000</p><p class="plan-items">Hasta 3 temas</p><p class="plan-who">Para quienes tienen claro lo que quieren consultar</p></div>
+<div class="plan-card plan-card-rec"><p class="plan-name">Estándar<span class="plan-badge">Recomendado</span></p><p class="plan-price">¥45,000</p><p class="plan-items">Hasta 5 temas</p><p class="plan-who">Para quienes quieren aclarar varias dudas o inquietudes antes de presentar la solicitud</p></div>
+<div class="plan-card"><p class="plan-name">Integral</p><p class="plan-price">¥65,000</p><p class="plan-items">Hasta 8 temas, más un plan general</p><p class="plan-who">Para quienes quieren ordenar también los próximos trámites y la forma de proceder</p></div>
+<div class="plan-card"><p class="plan-name">Evaluación de opciones de residencia</p><p class="plan-price">Desde ¥80,000</p><p class="plan-items">Comparamos hasta 3 opciones viables y le recomendamos la más adecuada (1 persona)</p><p class="plan-who">Para quienes no saben qué estatus de residencia les conviene</p></div>
+</div>
 
 <div class="gs-list">
 <ul>
 <li>Atención prioritaria (entrega en 3 días hábiles): +¥15,000 (solo para los casos que lo permitan)</li>
 <li>Los casos de dos o más personas y los casos complejos se presupuestan de forma individual</li>
-<li>Los importes indicados son el total que usted paga (no se añade el impuesto al consumo)</li>
+<li>No se añadirá ningún importe adicional en concepto de impuesto al consumo</li>
+<li>La tarifa que aparece en la página de solicitud es orientativa. Le confirmamos la tarifa oficial tras revisar su solicitud, antes de cualquier contrato</li>
 </ul>
 </div>
 
@@ -59,15 +60,15 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 
 <div class="gs-list">
 <ul>
-<li>El resultado de la investigación</li>
-<li>Los motivos y el fundamento</li>
-<li>Los próximos pasos y los puntos de atención</li>
+<li>Resultados del análisis</li>
+<li>Motivos y fundamentos de la evaluación</li>
+<li>Próximos pasos y aspectos que debe tener en cuenta</li>
 </ul>
 </div>
 
 <p>Dentro de los 14 días siguientes a la entrega, puede hacernos una pregunta de aclaración sobre el informe sin costo. Si no podemos llegar a una conclusión sobre algún punto por falta de documentos, le indicamos el motivo y qué documentos necesitamos.</p>
 
-<h2 id="why">Primero la investigación; después, la decisión sobre la solicitud</h2>
+<h2 id="why">Conozca sus opciones antes de presentar su solicitud</h2>
 
 <div class="gs-list">
 <ul>
@@ -80,7 +81,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 
 <div class="assessment-offer">
 <p class="assessment-offer-title">¥10,000 de descuento en los honorarios de tramitación</p>
-<p>Si, dentro de los 3 meses siguientes al envío de los resultados, nos contrata para tramitar la solicitud del mismo caso, descontamos ¥10,000 de nuestros honorarios de tramitación (cuando los honorarios antes del descuento son de ¥100,000 o más; no se combina con el descuento del plan mensual).</p>
+<p>Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de tramitar la solicitud del mismo caso, descontamos ¥10,000 de nuestros honorarios de tramitación (cuando los honorarios antes del descuento son de ¥100,000 o más). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.</p>
 </div>
 
 <p>Si desea que tramitemos su solicitud, es posible que pueda contratarnos para ello sin la Evaluación previa. Revisaremos su consulta y le indicaremos si es necesaria la evaluación.</p>
@@ -91,7 +92,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 <li><p class="gs-check-q">Elija los temas que quiere que investiguemos y vea la tarifa al instante</p></li><li><p class="gs-check-q">Revisamos su solicitud y confirmamos el alcance y la tarifa antes de cualquier contrato</p></li><li><p class="gs-check-q">Tras el acuerdo y el pago, nos envía sus documentos</p></li><li><p class="gs-check-q">Le entregamos el informe, normalmente dentro de los 7 días hábiles siguientes a recibir todos los documentos necesarios</p></li>
 </ol>
 
-<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Elija sus temas y vea la tarifa<span>El envío de la solicitud no supone la celebración de ningún contrato</span></a></p>
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Seleccione los temas y consulte el precio<span>El envío de la solicitud no supone la celebración de ningún contrato</span></a></p>
 
 <p class="assessment-note">La evaluación no garantiza la aprobación. La decisión final corresponde a Inmigración.</p>
 

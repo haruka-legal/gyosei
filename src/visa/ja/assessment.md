@@ -38,18 +38,19 @@ altUrls:
 
 <h2 id="plans">料金の目安</h2>
 
-| プラン | 料金 | 調べられる項目 |
-|---|---|---|
-| ライト | 30,000円 | 3つまで |
-| スタンダード | 45,000円 | 5つまで |
-| 総合調査 | 65,000円 | 8つまで＋全体の方針 |
-| 在留資格選定・比較調査 | 80,000円〜 | どの在留資格が合うかを比べてご提案（1名分） |
+<div class="plan-cards">
+<div class="plan-card"><p class="plan-name">ライト</p><p class="plan-price">30,000円</p><p class="plan-items">3項目まで</p><p class="plan-who">確認したいことがはっきりしている方に</p></div>
+<div class="plan-card plan-card-rec"><p class="plan-name">スタンダード<span class="plan-badge">おすすめ</span></p><p class="plan-price">45,000円</p><p class="plan-items">5項目まで</p><p class="plan-who">いくつかの疑問や申請前の不安をまとめて確認したい方に</p></div>
+<div class="plan-card"><p class="plan-name">総合調査</p><p class="plan-price">65,000円</p><p class="plan-items">8項目まで＋全体の方針</p><p class="plan-who">今後の手続きや対応の方針まで整理したい方に</p></div>
+<div class="plan-card"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-items">有力な候補を3つまで比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p></div>
+</div>
 
 <div class="gs-list">
 <ul>
 <li>優先対応（3営業日以内のお届け）：+15,000円（対応できる案件に限ります）</li>
 <li>2人以上の調査や、複雑な案件は個別にお見積もりします</li>
-<li>表示の金額がお支払いいただく総額です（消費税はかかりません）</li>
+<li>表示料金に消費税を別途加算することはありません</li>
+<li>申込みページに表示される料金は目安です。事務所が内容を確認したうえで、契約の前に正式な料金をお知らせします</li>
 </ul>
 </div>
 
@@ -80,7 +81,7 @@ altUrls:
 
 <div class="assessment-offer">
 <p class="assessment-offer-title">申請報酬10,000円OFF</p>
-<p>調査結果をお送りした日から3か月以内に、同じ案件で申請をご依頼いただいた場合は、申請報酬から10,000円をお引きします（割引前の申請報酬が100,000円以上の場合。顧問プランの割引とは併用できません）。</p>
+<p>調査結果をお送りした日から3か月以内に、同じ案件の申請を当事務所が正式にお受けした場合は、申請報酬から10,000円をお引きします（割引前の申請報酬が100,000円以上の場合。顧問プランの割引とは併用できず、お得になるほうを1つ適用します）。</p>
 </div>
 
 <p>申請をご希望の場合は、事前調査を経ずに申請業務をご依頼いただける場合もあります。ご相談内容を確認し、事前調査が必要かどうかをご案内します。</p>

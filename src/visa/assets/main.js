@@ -43,14 +43,22 @@ function selectCase(id) {
   function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
   function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
 
+  // 「〜から」の表示：日本語は「¥30,000〜」、英語は「From ¥30,000」、スペイン語は「Desde ¥30,000」
+  function withFrom(el, text) {
+    if (!el.hasAttribute('data-from')) return text;
+    var lg = (document.documentElement.lang || '').slice(0, 2);
+    if (lg === 'en') return 'From ' + text;
+    if (lg === 'es') return 'Desde ' + text;
+    return text + '〜';
+  }
   function yenText(el) {
     var n = Number(el.getAttribute('data-jpy'));
-    return (el.hasAttribute('data-plus') ? '+' : '') + '¥' + n.toLocaleString('en-US') + (el.hasAttribute('data-from') ? '〜' : '');
+    return withFrom(el, (el.hasAttribute('data-plus') ? '+' : '') + '¥' + n.toLocaleString('en-US'));
   }
   function usdText(el) {
     var usd = Number(el.getAttribute('data-jpy')) * rate;
     usd = usd >= 100 ? Math.round(usd / 10) * 10 : Math.round(usd);
-    return '≈ ' + (el.hasAttribute('data-plus') ? '+' : '') + 'US$' + usd.toLocaleString('en-US') + (el.hasAttribute('data-from') ? '〜' : '');
+    return withFrom(el, '≈ ' + (el.hasAttribute('data-plus') ? '+' : '') + 'US$' + usd.toLocaleString('en-US'));
   }
 
   function formatDate(iso, lang) {

@@ -12,7 +12,7 @@ altUrls:
 ---
 <div class="guide-summary">
 
-Before you apply, find out whether you can apply now and what to watch out for.<br>A licensed gyoseishoshi researches your situation and answers each topic you choose in a written report (PDF).
+Before you apply, find out whether you can apply now and what to watch out for.<br>A licensed gyoseishoshi reviews your individual circumstances and answers each topic you choose in a written report (PDF).
 
 </div>
 
@@ -24,7 +24,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 </ul>
 </div>
 
-<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=en&amp;src=visa-en">Choose your topics and see the fee<span>No contract is formed by submitting a request</span></a></p>
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=en&amp;src=visa-en">Select your topics and view your fee<span>No contract is formed by submitting a request</span></a></p>
 
 <h2 id="who">Who this is for</h2>
 
@@ -38,18 +38,19 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 
 <h2 id="plans">Fees</h2>
 
-| Plan | Fee | Topics |
-|---|---|---|
-| Light | ¥30,000 | Up to 3 |
-| Standard | ¥45,000 | Up to 5 |
-| Comprehensive | ¥65,000 | Up to 8, plus an overall plan |
-| Visa Pathway Assessment | From ¥80,000 | We compare which status of residence suits you and recommend a way forward (1 person) |
+<div class="plan-cards">
+<div class="plan-card"><p class="plan-name">Basic</p><p class="plan-price">¥30,000</p><p class="plan-items">Up to 3 topics</p><p class="plan-who">For those with a clear question in mind</p></div>
+<div class="plan-card plan-card-rec"><p class="plan-name">Standard<span class="plan-badge">Recommended</span></p><p class="plan-price">¥45,000</p><p class="plan-items">Up to 5 topics</p><p class="plan-who">For those who want to check several questions or concerns before applying</p></div>
+<div class="plan-card"><p class="plan-name">Comprehensive</p><p class="plan-price">¥65,000</p><p class="plan-items">Up to 8 topics, plus an overall plan</p><p class="plan-who">For those who want a plan for the next steps and how to proceed</p></div>
+<div class="plan-card"><p class="plan-name">Visa Pathway Assessment</p><p class="plan-price">From ¥80,000</p><p class="plan-items">We compare up to 3 strong options and recommend one (1 person)</p><p class="plan-who">For those who do not know which status of residence suits them</p></div>
+</div>
 
 <div class="gs-list">
 <ul>
 <li>Priority service (delivery within 3 business days): +¥15,000 (available only for eligible cases)</li>
 <li>Cases involving two or more people, and complex cases, are quoted individually</li>
-<li>The amounts shown are the total you pay (no consumption tax is added)</li>
+<li>No additional consumption tax will be charged</li>
+<li>The fee shown on the request page is an estimate. We confirm the official fee after reviewing your request, before any contract</li>
 </ul>
 </div>
 
@@ -60,14 +61,14 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <div class="gs-list">
 <ul>
 <li>Our findings</li>
-<li>The reasons and legal basis</li>
-<li>Next steps and points to watch</li>
+<li>Reasons and supporting grounds</li>
+<li>Recommended next steps and important considerations</li>
 </ul>
 </div>
 
 <p>Within 14 days of delivery, you may ask one follow-up question about the report free of charge. If we cannot reach a conclusion on a point because documents are missing, we tell you why and which documents we need.</p>
 
-<h2 id="why">Research first, then decide on your application</h2>
+<h2 id="why">Understand your options before you apply</h2>
 
 <div class="gs-list">
 <ul>
@@ -79,8 +80,8 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 </div>
 
 <div class="assessment-offer">
-<p class="assessment-offer-title">¥10,000 off our application fee</p>
-<p>If, within 3 months of receiving the results, you hire us to file the application for the same case, we take ¥10,000 off our application fee (when the fee before the discount is ¥100,000 or more; this cannot be combined with the retainer-plan discount).</p>
+<p class="assessment-offer-title">¥10,000 off our application service fee</p>
+<p>If, within 3 months from the date we send our report, we formally accept your application for the same case, we take ¥10,000 off our application service fee (when the fee before the discount is ¥100,000 or more). This cannot be combined with the retainer-plan discount; we apply whichever saves you more.</p>
 </div>
 
 <p>If you would like us to handle your application, you may be able to hire us for it without a Preliminary Assessment. We will review your inquiry and tell you whether an assessment is needed.</p>
@@ -91,7 +92,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <li><p class="gs-check-q">Choose the topics you want us to research and see the fee right away</p></li><li><p class="gs-check-q">We review your request and confirm the scope and fee before any contract</p></li><li><p class="gs-check-q">After the agreement and payment, you send us your documents</p></li><li><p class="gs-check-q">We deliver your report, normally within 7 business days after we have received all the documents we need</p></li>
 </ol>
 
-<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=en&amp;src=visa-en">Choose your topics and see the fee<span>No contract is formed by submitting a request</span></a></p>
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=en&amp;src=visa-en">Select your topics and view your fee<span>No contract is formed by submitting a request</span></a></p>
 
 <p class="assessment-note">The assessment does not guarantee approval. Immigration makes the final decision.</p>
 
