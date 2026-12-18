@@ -19,7 +19,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 <div class="gs-list">
 <ul>
 <li>Tarifa: desde ¥30,000 (depende del número de temas que elija)</li>
-<li>Entrega: dentro de los 7 días hábiles siguientes a contar con todos sus documentos y respuestas (3 días hábiles con atención prioritaria)</li>
+<li>Entrega: normalmente dentro de los 7 días hábiles siguientes a recibir todos los documentos necesarios (3 días hábiles con atención prioritaria, solo para los casos que lo permitan)</li>
 <li>Idioma del informe: español, inglés o japonés</li>
 </ul>
 </div>
@@ -47,7 +47,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 
 <div class="gs-list">
 <ul>
-<li>Atención prioritaria (entrega en 3 días hábiles): +¥15,000 (solo si podemos ofrecerla)</li>
+<li>Atención prioritaria (entrega en 3 días hábiles): +¥15,000 (solo para los casos que lo permitan)</li>
 <li>Los casos de dos o más personas y los casos complejos se presupuestan de forma individual</li>
 <li>Los importes indicados son el total que usted paga (no se añade el impuesto al consumo)</li>
 </ul>
@@ -83,12 +83,12 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 <p>Si, dentro de los 3 meses siguientes al envío de los resultados, nos contrata para tramitar la solicitud del mismo caso, descontamos ¥10,000 de nuestros honorarios de tramitación (cuando los honorarios antes del descuento son de ¥100,000 o más; no se combina con el descuento del plan mensual).</p>
 </div>
 
-<p>Si ya ha decidido contratarnos para su solicitud, puede hacerlo sin la Evaluación previa.</p>
+<p>Si desea que tramitemos su solicitud, es posible que pueda contratarnos para ello sin la Evaluación previa. Revisaremos su consulta y le indicaremos si es necesaria la evaluación.</p>
 
 <h2 id="how">Cómo funciona</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">Elija los temas que quiere que investiguemos y vea la tarifa al instante</p></li><li><p class="gs-check-q">Revisamos su solicitud y confirmamos el alcance y la tarifa antes de cualquier contrato</p></li><li><p class="gs-check-q">Tras el acuerdo y el pago, nos envía sus documentos</p></li><li><p class="gs-check-q">Le entregamos el informe dentro de los 7 días hábiles siguientes a contar con todos sus documentos y respuestas</p></li>
+<li><p class="gs-check-q">Elija los temas que quiere que investiguemos y vea la tarifa al instante</p></li><li><p class="gs-check-q">Revisamos su solicitud y confirmamos el alcance y la tarifa antes de cualquier contrato</p></li><li><p class="gs-check-q">Tras el acuerdo y el pago, nos envía sus documentos</p></li><li><p class="gs-check-q">Le entregamos el informe, normalmente dentro de los 7 días hábiles siguientes a recibir todos los documentos necesarios</p></li>
 </ol>
 
 <p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Elija sus temas y vea la tarifa<span>El envío de la solicitud no supone la celebración de ningún contrato</span></a></p>

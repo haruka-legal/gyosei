@@ -19,7 +19,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <div class="gs-list">
 <ul>
 <li>Fee: from ¥30,000 (depends on how many topics you choose)</li>
-<li>Delivery: within 7 business days after we have all your documents and answers (3 business days with priority service)</li>
+<li>Delivery: normally within 7 business days after we have received all the documents we need (3 business days with priority service, available only for eligible cases)</li>
 <li>Report language: English, Spanish or Japanese</li>
 </ul>
 </div>
@@ -47,7 +47,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 
 <div class="gs-list">
 <ul>
-<li>Priority service (delivery within 3 business days): +¥15,000 (only when we can accommodate it)</li>
+<li>Priority service (delivery within 3 business days): +¥15,000 (available only for eligible cases)</li>
 <li>Cases involving two or more people, and complex cases, are quoted individually</li>
 <li>The amounts shown are the total you pay (no consumption tax is added)</li>
 </ul>
@@ -83,12 +83,12 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <p>If, within 3 months of receiving the results, you hire us to file the application for the same case, we take ¥10,000 off our application fee (when the fee before the discount is ¥100,000 or more; this cannot be combined with the retainer-plan discount).</p>
 </div>
 
-<p>If you have already decided to hire us for your application, you can do so without a Preliminary Assessment.</p>
+<p>If you would like us to handle your application, you may be able to hire us for it without a Preliminary Assessment. We will review your inquiry and tell you whether an assessment is needed.</p>
 
 <h2 id="how">How it works</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">Choose the topics you want us to research and see the fee right away</p></li><li><p class="gs-check-q">We review your request and confirm the scope and fee before any contract</p></li><li><p class="gs-check-q">After the agreement and payment, you send us your documents</p></li><li><p class="gs-check-q">We deliver your report within 7 business days after we have all your documents and answers</p></li>
+<li><p class="gs-check-q">Choose the topics you want us to research and see the fee right away</p></li><li><p class="gs-check-q">We review your request and confirm the scope and fee before any contract</p></li><li><p class="gs-check-q">After the agreement and payment, you send us your documents</p></li><li><p class="gs-check-q">We deliver your report, normally within 7 business days after we have received all the documents we need</p></li>
 </ol>
 
 <p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=en&amp;src=visa-en">Choose your topics and see the fee<span>No contract is formed by submitting a request</span></a></p>
