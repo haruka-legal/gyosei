@@ -2,11 +2,11 @@
 layout: layouts/page.njk
 lang: en
 permalink: /why-choose-us/
-title: "Why Choose Us | HARUKA Gyoseishoshi Office (Japanese Visa & Immigration Support)"
-heading: "Why Choose Us"
-description: "Personalized support directly from a licensed gyoseishoshi, written communication in English, Spanish and Japanese, and online consultations from anywhere in Japan or abroad, even across time zones."
-seoTitle: "Why Choose Us | HARUKA Gyoseishoshi Office"
-seoDescription: "Direct support from a licensed gyoseishoshi, written communication in English, Spanish and Japanese, and online consultations from anywhere."
+title: "Our Approach | HARUKA Gyoseishoshi Office (Japanese Visa & Immigration Support)"
+heading: "Our Approach"
+description: "Personalized support directly from a licensed gyoseishoshi, with as little burden on you as possible. Consult us by email or chat in English, Spanish or Japanese, from anywhere in Japan or abroad."
+seoTitle: "Our Approach | HARUKA Gyoseishoshi Office"
+seoDescription: "Personalized visa support directly from a licensed gyoseishoshi, with minimal burden on you. Consult by email or chat in English, Spanish or Japanese."
 altUrls:
   en: /why-choose-us/
   es: /es/why-choose-us/
@@ -14,47 +14,44 @@ altUrls:
 ---
 <figure class="page-photo"><img src="{{ '/assets/images/founder-desk.jpg' | url }}" alt="Haruka Kishi, our founder and a licensed gyoseishoshi, at her desk" loading="eager" width="1200" height="900"></figure>
 
-<h2>Personalized support directly from our founder</h2>
+<div class="guide-summary">
 
-From your first consultation until the process is complete, our founder, a licensed gyoseishoshi, is your point of contact. You won't need to explain your situation again from the beginning. Instead of applying the same process to everyone, we plan each step around your circumstances and goals.
+Everyone's reasons for living in Japan, and their plans for the future, are different.<br>
+We listen to your situation and goals, and propose the approach that suits you.
 
-<h2>Support from a female gyoseishoshi</h2>
+</div>
 
-Our office is led by a female gyoseishoshi. You are welcome to discuss sensitive personal matters, including marriage and family issues, in confidence.
+<h2 id="features">What sets us apart</h2>
 
-<h2>A gyoseishoshi who has lived and studied abroad</h2>
+<ol class="gs-check">
+<li><p class="gs-check-q">An approach tailored to you</p><p>We learn about your current situation and future plans, and work through the options with you. We do not force your case into a fixed template.</p></li>
+<li><p class="gs-check-q">As little burden on you as possible</p><p>We tell you all the documents and points to confirm at once, so you do not have to go back and forth many times. You confirm the key points in writing and we proceed once you are satisfied.</p></li>
+<li><p class="gs-check-q">Honest about the risks</p><p>We explain not only your chances of approval but also possible issues and other options. We also tell you whether you need a gyoseishoshi at all, and we never pressure you to hire us.</p></li>
+<li><p class="gs-check-q">Direct support from our founder</p><p>From your first consultation until the process is complete, our founder, a licensed gyoseishoshi, is your point of contact. You will not need to explain your situation again from the beginning.</p></li>
+<li><p class="gs-check-q">A female gyoseishoshi</p><p>You are welcome to discuss sensitive matters, such as marriage and family, in confidence.</p></li>
+<li><p class="gs-check-q">Experience living abroad</p><p>Our founder studied in Malta and then traveled across Europe. She knows firsthand how stressful it can be to face language and system barriers in an unfamiliar country.</p></li>
+<li><p class="gs-check-q">Fees explained in advance</p><p>You confirm the scope of work and the fee before formally engaging our services. If any additional costs may arise, we explain them beforehand.</p></li>
+</ol>
 
-Our founder studied in Malta and later traveled across Europe. She knows firsthand how challenging it can be to deal with unfamiliar languages, rules and procedures. She draws on that experience to provide practical, considerate support.
+<h2 id="how">How to consult us</h2>
 
-<h2>Written communication in English, Spanish and Japanese</h2>
+<div class="gs-list">
+<ul>
+<li><strong>We work mainly by email and chat</strong> (WhatsApp, LINE and our contact form). Because everything stays in writing, you can check our explanations and the list of documents later and prepare at your own pace.</li>
+<li><strong>English, Spanish and Japanese</strong> are all welcome. Consultations in Japanese are also available by video call.</li>
+<li><strong>We accept inquiries 24 hours a day</strong> and generally reply within 24 hours. If you live in a different time zone, please contact us whenever it suits you.</li>
+<li><strong>From anywhere in Japan or abroad.</strong> We can help from your preparations before coming to Japan through renewals and changes after you arrive.</li>
+</ul>
+</div>
 
-We offer consultations by email and chat (WhatsApp and LINE). We avoid difficult legal terms as much as possible and explain things clearly. Because everything is in writing, it is easy to review later, and misunderstandings are less likely.
+<h2 id="next">Read next</h2>
 
-<h2>Easy to reach across time zones</h2>
-
-We accept inquiries 24 hours a day and generally reply within 24 hours.<br>
-If you live in a country with a large time difference from Japan, please feel free to contact us. Even late at night in Japan, we reply right away whenever we can.
-
-<h2>Consultations from anywhere in Japan or abroad</h2>
-
-Our office is in Chiyoda, Tokyo, and we offer online consultations to clients all over Japan and abroad. We can assist you before you move to Japan, as well as with renewals and changes to your status of residence after you arrive.
-
-<h2>No pressure to hire us</h2>
-
-We first learn about your circumstances and advise you, including on whether you need a gyoseishoshi at all. You can also consult us without hiring us to handle your application.
-
-<h2>Honest, realistic advice</h2>
-
-If approval would be difficult in your current situation, or if you do not yet meet the requirements, we will honestly explain why and what you can do next.
-
-<h2>Support for work, marriage, family and permanent residence</h2>
-
-We assist with a wide range of immigration and administrative procedures related to employment, job changes, international marriage, family reunification, permanent residence, naturalization and starting a business in Japan. We can also help you plan ahead for your future in Japan, beyond your immediate application.
-
-<h2>Clear fees, explained in advance</h2>
-
-Our [fee guide](https://haruka-legal.com/visa/#fees) is available on our website. Before you hire us, we explain what is included and when additional costs may apply. An initial review of your situation is free of charge, and if detailed research or personalized advice is needed, we will explain the fees in advance.
+<div class="gs-nextgrid">
+<a class="gs-nextcard" href="{{ '/gyoseishoshi/' | url }}"><span class="gs-nextcard-t">What Is a Gyoseishoshi? →</span><span class="gs-nextcard-d">Their role and the benefits of hiring one</span></a>
+<a class="gs-nextcard" href="{{ '/how-to-choose-gyoseishoshi/' | url }}"><span class="gs-nextcard-t">How to Choose a Gyoseishoshi →</span><span class="gs-nextcard-d">7 things to check before hiring one</span></a>
+</div>
 
 <hr>
 
-No question is too small. Feel free to contact us via [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), our [contact form](https://haruka-legal.com/visa/#info) or [LINE](https://lin.ee/Sgysu6a).
+Please start by telling us about your current situation. The initial review and fee estimate are free of charge. For our fees, please see [here](https://haruka-legal.com/visa/#fees).<br>
+Feel free to contact us via [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) or our [contact form](https://haruka-legal.com/visa/#info).
