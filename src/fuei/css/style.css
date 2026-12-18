@@ -737,7 +737,7 @@ header.scrolled.sb-up .sitebar{height:30px}
   .hero-split { grid-template-columns: 1fr; gap: 28px; }
   .hero-split .hero-visual { order: 1; }
   .hero-split .hero-text { order: 2; padding: 0 24px; }
-  .hero-photo { aspect-ratio: 16 / 9; object-position: 50% 33%; }
+  .hero-photo { aspect-ratio: 16 / 9; object-position: 50% 50%; }
   .fee-teaser { padding: 32px 24px; }
   .fee-teaser .container { padding: 0; }
   .fee-teaser-list { grid-template-columns: 1fr; }

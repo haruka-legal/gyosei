@@ -32,7 +32,10 @@ faq:
 <section class="hero hero-w">
   <div class="hero-content hero-split">
     <div class="hero-visual">
-      <img class="hero-photo" src="{{ root }}images/hero-peony.jpg" alt="白い花瓶に生けたピンクの芍薬" width="1400" height="2097" fetchpriority="high">
+      <picture>
+        <source media="(max-width: 900px)" srcset="{{ root }}images/hero-peony-sp.jpg" width="1200" height="675">
+        <img class="hero-photo" src="{{ root }}images/hero-peony.jpg" alt="白い花瓶に生けたピンクの芍薬" width="1400" height="2097" fetchpriority="high">
+      </picture>
     </div>
     <div class="hero-text">
       <h1 class="hero-eyebrow">配信・動画販売の届出と身バレ・家バレ対策</h1>
