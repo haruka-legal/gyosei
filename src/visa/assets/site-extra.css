@@ -550,3 +550,22 @@ html[lang="es"] .fab-form span{font-size:8.5px}
   .guide-table{border:1px solid #c9d3e3;}
   .guide-table th,.guide-table td{border:1px solid #c9d3e3;}
 }
+/* 行政書士とは：できること・できないこと／注意の枠 */
+.info-page .gs-can{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 24px}
+.info-page .gs-col{border:1px solid var(--border);border-radius:10px;padding:18px 20px;background:#fff}
+.info-page .gs-yes{border-top:4px solid var(--blue)}
+.info-page .gs-no{border-top:4px solid #9aa6b5}
+.info-page .gs-col-title{font-weight:600;font-size:17.5px;margin:0 0 10px !important;color:var(--navy)}
+.info-page .gs-yes .gs-col-title i{color:var(--blue)}
+.info-page .gs-no .gs-col-title i{color:#7a8696}
+.info-page .gs-col ul,.info-page .gs-warn ul{list-style:disc;display:block;margin:0 0 0 20px;padding:0}
+.info-page .gs-col li,.info-page .gs-warn li{background:none;border:none;box-shadow:none;padding:0;margin:0 0 6px;line-height:1.7}
+.info-page .gs-warn{background:#f3f7fd;border-left:4px solid var(--navy);border-radius:0 10px 10px 0;padding:16px 20px;margin:8px 0 24px}
+.info-page .gs-warn-title{font-weight:600;color:var(--navy);margin:0 0 8px !important}
+@media (max-width:640px){.info-page .gs-can{grid-template-columns:1fr}}
+.info-page .guide-toc ol{list-style:decimal;display:block;margin:0 0 0 20px;padding:0}
+.info-page .guide-toc li{background:none;border:none;box-shadow:none;padding:0;margin:0 0 6px}
+.info-page .gs-list{border:1px solid var(--border);border-radius:10px;padding:18px 20px 12px;background:#fff;margin:20px 0 18px}
+.info-page .gs-list ul{list-style:disc;display:block;margin:0 0 0 20px;padding:0}
+.info-page .gs-list li{background:none;border:none;box-shadow:none;padding:0;margin:0 0 8px;line-height:1.75}
+.info-page .gs-list li strong{display:inline;font-size:inherit;margin:0}
