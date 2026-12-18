@@ -737,7 +737,7 @@ header.scrolled.sb-up .sitebar{height:30px}
   .hero-split { grid-template-columns: 1fr; gap: 28px; }
   .hero-split .hero-visual { order: 1; }
   .hero-split .hero-text { order: 2; padding: 0 24px; }
-  .hero-photo { aspect-ratio: 16 / 9; object-position: 40% 64%; }
+  .hero-photo { aspect-ratio: 16 / 9; object-position: 50% 33%; }
   .fee-teaser { padding: 32px 24px; }
   .fee-teaser .container { padding: 0; }
   .fee-teaser-list { grid-template-columns: 1fr; }
@@ -777,6 +777,6 @@ header.scrolled.sb-up .sitebar{height:30px}
   .hero-split { display: block; }
   .hero-split .hero-text { position: relative; z-index: 1; max-width: 500px; }
   .hero-split .hero-visual { position: absolute; top: 130px; right: 0; bottom: 0; width: 46vw; }
-  .hero-split .hero-photo { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 58%; }
+  .hero-split .hero-photo { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 42%; }
   .hero-w .hero-points li { padding-top: 10px; padding-bottom: 10px; }
 }
