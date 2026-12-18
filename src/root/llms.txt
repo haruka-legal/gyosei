@@ -6,7 +6,7 @@
 
 - [国際業務（日本語）](https://haruka-legal.com/gyosei/): 外国人を雇用する企業の在留資格・コンプライアンス支援（技術・人文知識・国際業務、特定技能、育成就労）と、日本で暮らす外国人の方・ご家族の在留資格の手続き（配偶者ビザ、更新・変更、永住・帰化）。詳細: https://haruka-legal.com/gyosei/llms.txt
 - [相続・遺言（日本語）](https://haruka-legal.com/souzoku/): 相続人調査・戸籍収集、法定相続情報一覧図、遺産分割協議書、預貯金等の名義変更、遺言書作成。詳細: https://haruka-legal.com/souzoku/llms.txt
-- [風俗営業・夜のお店の許可（日本語）](https://haruka-legal.com/fuei/): スナック・ラウンジ・バーの風俗営業許可（1号）、深夜酒類提供飲食店営業の届出、性風俗関連特殊営業の届出、物件の事前調査、営業所の図面作成。詳細: https://haruka-legal.com/fuei/llms.txt
+- [配信・動画販売の届出と夜のお店の許可（日本語）](https://haruka-legal.com/fuei/): OnlyFans・Fantia・myfansなどで動画や画像を販売・配信するときの届出（映像送信型性風俗特殊営業）、身バレ・家バレ対策（自宅の住所を出さない届出の相談など）。スナック・ラウンジ・バーの風俗営業許可（1号）、深夜酒類提供飲食店営業の届出、物件の事前調査、営業所の図面作成も扱う。詳細: https://haruka-legal.com/fuei/llms.txt
 - [For foreigners（English / Español / 日本語）](https://haruka-legal.com/visa/): Visa and residence status support for individuals and companies. Details: https://haruka-legal.com/visa/llms.txt
 - [宇宙ビジネスの許認可（日本語 / English）](https://haruka-legal.com/space/): 宇宙活動法の許可（人工衛星の管理・ロケットの打上げ）、衛星リモートセンシング法の許可・認定、宇宙企業が迎える海外技術者の在留資格。詳細: https://haruka-legal.com/space/llms.txt
 
