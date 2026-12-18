@@ -6,6 +6,7 @@ description: "For foreign nationals who want to start and run a company in Japan
 seoTitle: "Japan Business Manager Visa: 2025 Requirements"
 seoDescription: "Requirements for Japan's Business Manager visa since October 2025 (¥30 million capital, a full-time employee, Japanese ability) and how to set up a company from abroad."
 date: 2026-12-13
+updated: 2026-12-18
 tags: ["business-manager", "start-business", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "The requirements for Japan's Business Manager status of residence, and the order in which to set up a company and apply while you are still abroad."
 altUrls:
@@ -136,14 +137,14 @@ We can help prepare the business plan, but where the permit criteria require a p
 
 Before you set up a company or sign an office lease, we recommend checking whether your plan meets the requirements and what preparation it needs.
 
-Through our Visa Assessment service, we look at your planned business, capital, management experience or education and hiring plan, and identify the issues and the procedures you will need for your status of residence. You can contact us before your company is incorporated. The initial review of your situation and the fee estimate are free of charge. Detailed assessments based on your individual circumstances are provided as a paid service.
+Through our Preliminary Assessment service, we look at your planned business, capital, management experience or education and hiring plan, and identify the issues and the procedures you will need for your status of residence. You can contact us before your company is incorporated. The initial review of your situation and the fee estimate are free of charge. Detailed assessments based on your individual circumstances are provided as a paid service.
 
 **Our fees**
 
 | Service | Fee |
 |---|---|
 | Initial review of your situation and fee estimate | Free |
-| Visa Assessment | From ¥10,000 |
+| Preliminary Assessment | From ¥30,000 |
 | Certificate of Eligibility (from abroad) | From ¥330,000 |
 | Change of status of residence | From ¥330,000 |
 | Extension of period of stay | From ¥132,000 |

@@ -2,10 +2,9 @@
 layout: layouts/page.njk
 lang: ja
 permalink: /ja/assessment/
-title: "事前調査 | HARUKA Gyoseishoshi Office（遥か行政書士事務所）"
-heading: "事前調査"
-description: "申請の前に、行政書士があなたの状況を調べて、ご質問に書面（PDF）でお答えします。日本語・英語・スペイン語に対応しています。"
-noindex: true
+title: "在留資格の事前調査 | HARUKA Gyoseishoshi Office（遥か行政書士事務所）"
+heading: "在留資格の事前調査"
+description: "申請の前に、行政書士があなたの状況を調べて、選んだ項目ごとに書面（PDF）でお答えします。30,000円から。日本語・英語・スペイン語に対応しています。"
 altUrls:
   en: /assessment/
   es: /es/assessment/
@@ -13,9 +12,19 @@ altUrls:
 ---
 <div class="guide-summary">
 
-申請の前に、今の状況をはっきりさせましょう。<br>行政書士があなたの状況を調べて、ご質問に書面（PDF）でお答えします。
+申請の前に、今の状況で申請できるか、何に気をつけるべきかを確かめましょう。<br>行政書士があなたの状況を調べて、選んだ項目ごとに書面（PDF）でお答えします。
 
 </div>
+
+<div class="gs-list">
+<ul>
+<li>料金：30,000円〜（調べてほしい項目の数で決まります）</li>
+<li>お届け：資料とご回答がそろってから7営業日以内（優先対応は3営業日以内）</li>
+<li>回答の言語：日本語・英語・スペイン語</li>
+</ul>
+</div>
+
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=ja&amp;src=visa-ja">調べてほしい項目を選んで料金を見る<span>お申込みの送信だけでは契約は成立しません</span></a></p>
 
 <h2 id="who">こんな方に</h2>
 
@@ -27,27 +36,64 @@ altUrls:
 </ul>
 </div>
 
-<h2 id="receive">お届けするもの</h2>
+<h2 id="plans">料金の目安</h2>
+
+| プラン | 料金 | 調べられる項目 |
+|---|---|---|
+| ライト | 30,000円 | 3つまで |
+| スタンダード | 45,000円 | 5つまで |
+| 総合調査 | 65,000円 | 8つまで＋全体の方針 |
+| 在留資格選定・比較調査 | 80,000円〜 | どの在留資格が合うかを比べてご提案（1名分） |
 
 <div class="gs-list">
 <ul>
-<li>回答書（PDF）。日本語・英語・スペイン語から選べます</li>
-<li>調べてほしいことごとに「結論・理由・次にやること」</li>
-<li>回答書をお届けしてから14日以内の、内容についての確認のご質問1回</li>
+<li>優先対応（3営業日以内のお届け）：+15,000円（対応できる場合に限ります）</li>
+<li>2人以上の調査や、複雑な案件は個別にお見積もりします</li>
+<li>表示の金額がお支払いいただく総額です（消費税はかかりません）</li>
 </ul>
 </div>
+
+<h2 id="receive">お届けするもの</h2>
+
+<p>回答書（PDF）を、選んだ項目ごとに次の3つに分けてお届けします。</p>
+
+<div class="gs-list">
+<ul>
+<li>調査結果</li>
+<li>判断の理由と根拠</li>
+<li>今後の対応と注意点</li>
+</ul>
+</div>
+
+<p>回答書をお届けしてから14日以内であれば、内容についての確認のご質問を1回、無料でお受けします。資料が足りず判断できない点は、その理由と、判断に必要な資料をお知らせします。</p>
+
+<h2 id="why">まずは調査。その結果を見てから申請へ</h2>
+
+<div class="gs-list">
+<ul>
+<li>今の状況で申請できそうか、何が問題になりそうかが分かります</li>
+<li>何を準備すればよいかが分かるので、書類集めのやり直しが減ります</li>
+<li>自分で申請するか、専門家に頼むかを決める材料になります</li>
+<li>回答は書面なので、あとから何度でも読み返せます</li>
+</ul>
+</div>
+
+<div class="assessment-offer">
+<p class="assessment-offer-title">申請報酬10,000円OFF</p>
+<p>調査結果をお送りした日から3か月以内に、同じ案件で申請をご依頼いただいた場合は、申請報酬から10,000円をお引きします（割引前の申請報酬が100,000円以上の場合。顧問プランの割引とは併用できません）。</p>
+</div>
+
+<p>申請のご依頼がすでに決まっている方は、事前調査なしで申請をご依頼いただけます。</p>
 
 <h2 id="how">ご依頼の流れ</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">調べてほしいことを選ぶと、料金がその場で分かります</p></li><li><p class="gs-check-q">事務所で内容を確認し、契約の前に範囲と料金を確定します</p></li><li><p class="gs-check-q">契約とお支払いのあと、資料をお送りいただきます</p></li><li><p class="gs-check-q">回答書をお届けします（通常7営業日以内）</p></li>
+<li><p class="gs-check-q">調べてほしい項目を選ぶと、料金がその場で分かります</p></li><li><p class="gs-check-q">事務所で内容を確認し、契約の前に範囲と料金を確定します</p></li><li><p class="gs-check-q">契約とお支払いのあと、資料をお送りいただきます</p></li><li><p class="gs-check-q">資料とご回答がそろってから7営業日以内に、回答書をお届けします</p></li>
 </ol>
 
-<p>料金は30,000円からです。お申込みの前に、次のページで正確な金額を確認できます。</p>
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=ja&amp;src=visa-ja">調べてほしい項目を選んで料金を見る<span>お申込みの送信だけでは契約は成立しません</span></a></p>
 
-<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=ja&amp;src=visa-ja">調べてほしいことを選んで料金を見る<span>お申込みの送信だけでは契約は成立しません</span></a></p>
-
-<p class="assessment-note">事前調査は許可を保証するものではありません。許可するかどうかは入管が決めます。調査のあとに申請をご依頼いただいた場合は、調査の料金の一部を申請の報酬から差し引くことがあります。</p>
+<p class="assessment-note">事前調査は許可を保証するものではありません。許可するかどうかは入管が判断します。</p>
 
 <hr>
 

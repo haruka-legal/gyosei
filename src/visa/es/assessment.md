@@ -4,8 +4,7 @@ lang: es
 permalink: /es/assessment/
 title: "Evaluación previa | HARUKA Gyoseishoshi Office (trámites de inmigración en Japón)"
 heading: "Evaluación previa"
-description: "Antes de presentar su solicitud, una gyoseishoshi con habilitación oficial investiga su situación y responde a sus preguntas en un informe escrito (PDF), en español, inglés o japonés."
-noindex: true
+description: "Antes de presentar su solicitud, un gyoseishoshi investiga su situación y responde cada tema que elija en un informe escrito (PDF). Desde ¥30,000. En español, inglés o japonés."
 altUrls:
   en: /assessment/
   es: /es/assessment/
@@ -13,42 +12,89 @@ altUrls:
 ---
 <div class="guide-summary">
 
-Antes de presentar su solicitud, sepa en qué situación se encuentra.<br>Una gyoseishoshi con habilitación oficial investiga su caso y responde a sus preguntas en un informe escrito (PDF).
+Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué debe tener en cuenta.<br>Un gyoseishoshi investiga su situación y responde cada tema que elija en un informe escrito (PDF).
 
 </div>
+
+<div class="gs-list">
+<ul>
+<li>Tarifa: desde ¥30,000 (depende del número de temas que elija)</li>
+<li>Entrega: dentro de los 7 días hábiles siguientes a contar con todos sus documentos y respuestas (3 días hábiles con atención prioritaria)</li>
+<li>Idioma del informe: español, inglés o japonés</li>
+</ul>
+</div>
+
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Elija sus temas y vea la tarifa<span>El envío de la solicitud no supone la celebración de ningún contrato</span></a></p>
 
 <h2 id="who">Para quién es</h2>
 
 <div class="gs-list">
 <ul>
-<li>Quiere saber si puede renovar, cambiar u obtener un estatus de residencia antes de solicitarlo</li>
+<li>Quiere saber, antes de solicitarlo, si puede renovar, cambiar u obtener un estatus de residencia</li>
 <li>Quiere una respuesta profesional por escrito que pueda volver a leer</li>
-<li>Quizás prepare la solicitud usted mismo, pero quiere revisar antes los puntos clave</li>
+<li>Quizá presente la solicitud usted mismo, pero quiere comprobar antes los puntos clave</li>
+</ul>
+</div>
+
+<h2 id="plans">Tarifas</h2>
+
+| Plan | Tarifa | Temas |
+|---|---|---|
+| Ligera | ¥30,000 | Hasta 3 |
+| Estándar | ¥45,000 | Hasta 5 |
+| Integral | ¥65,000 | Hasta 8, más un plan general |
+| Evaluación de opciones de residencia | Desde ¥80,000 | Comparamos qué estatus le conviene y le recomendamos un camino (1 persona) |
+
+<div class="gs-list">
+<ul>
+<li>Atención prioritaria (entrega en 3 días hábiles): +¥15,000 (solo si podemos ofrecerla)</li>
+<li>Los casos de dos o más personas y los casos complejos se presupuestan de forma individual</li>
+<li>Los importes indicados son el total que usted paga (no se añade el impuesto al consumo)</li>
 </ul>
 </div>
 
 <h2 id="receive">Qué recibe</h2>
 
+<p>Un informe escrito (PDF). Para cada tema que elija, se divide en tres partes:</p>
+
 <div class="gs-list">
 <ul>
-<li>Un informe escrito (PDF) en español, inglés o japonés</li>
-<li>Para cada tema: la conclusión, los motivos y los próximos pasos</li>
-<li>Respuesta a una ronda de preguntas sobre el informe dentro de los 14 días siguientes a la entrega</li>
+<li>El resultado de la investigación</li>
+<li>Los motivos y el fundamento</li>
+<li>Los próximos pasos y los puntos de atención</li>
 </ul>
 </div>
+
+<p>Dentro de los 14 días siguientes a la entrega, puede hacernos una pregunta de aclaración sobre el informe sin costo. Si no podemos llegar a una conclusión sobre algún punto por falta de documentos, le indicamos el motivo y qué documentos necesitamos.</p>
+
+<h2 id="why">Primero la investigación; después, la decisión sobre la solicitud</h2>
+
+<div class="gs-list">
+<ul>
+<li>Sabrá si puede presentar la solicitud ahora y qué podría causar problemas</li>
+<li>Sabrá qué preparar, así evita reunir los documentos dos veces</li>
+<li>Le ayuda a decidir si presentar la solicitud usted mismo o contratar a un profesional</li>
+<li>Las respuestas son por escrito, así que puede volver a leerlas cuando quiera</li>
+</ul>
+</div>
+
+<div class="assessment-offer">
+<p class="assessment-offer-title">¥10,000 de descuento en los honorarios de tramitación</p>
+<p>Si, dentro de los 3 meses siguientes al envío de los resultados, nos contrata para tramitar la solicitud del mismo caso, descontamos ¥10,000 de nuestros honorarios de tramitación (cuando los honorarios antes del descuento son de ¥100,000 o más; no se combina con el descuento del plan mensual).</p>
+</div>
+
+<p>Si ya ha decidido contratarnos para su solicitud, puede hacerlo sin la Evaluación previa.</p>
 
 <h2 id="how">Cómo funciona</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">Elija los temas que desea que evaluemos y vea el precio al instante</p></li><li><p class="gs-check-q">Revisamos su solicitud y confirmamos el alcance y el precio antes de cualquier contrato</p></li><li><p class="gs-check-q">Tras el contrato y el pago, nos envía sus documentos</p></li><li><p class="gs-check-q">Le entregamos el informe, normalmente en 7 días hábiles</p></li>
+<li><p class="gs-check-q">Elija los temas que quiere que investiguemos y vea la tarifa al instante</p></li><li><p class="gs-check-q">Revisamos su solicitud y confirmamos el alcance y la tarifa antes de cualquier contrato</p></li><li><p class="gs-check-q">Tras el acuerdo y el pago, nos envía sus documentos</p></li><li><p class="gs-check-q">Le entregamos el informe dentro de los 7 días hábiles siguientes a contar con todos sus documentos y respuestas</p></li>
 </ol>
 
-<p>Los planes empiezan desde ¥30,000. Verá el precio exacto en la página siguiente antes de enviar la solicitud.</p>
+<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Elija sus temas y vea la tarifa<span>El envío de la solicitud no supone la celebración de ningún contrato</span></a></p>
 
-<p class="assessment-cta"><a class="btn-free" href="https://plan.haruka-legal.com/plan/?lang=es&amp;src=visa-es">Elegir temas y ver el precio<span>Enviar la solicitud no constituye un contrato</span></a></p>
-
-<p class="assessment-note">La evaluación no garantiza la aprobación; inmigración toma la decisión final. Si después nos pide presentar la solicitud, una parte del precio de la evaluación puede descontarse de los honorarios de la solicitud.</p>
+<p class="assessment-note">La evaluación no garantiza la aprobación. La decisión final corresponde a Inmigración.</p>
 
 <hr>
 
-¿Tiene preguntas antes de solicitarla? Contáctenos por [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) o nuestro [formulario de contacto](https://haruka-legal.com/visa/es/#info).
+¿Tiene preguntas antes de solicitarla? Escríbanos por [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) o nuestro [formulario de contacto](https://haruka-legal.com/visa/es/#info).

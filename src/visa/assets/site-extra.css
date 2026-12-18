@@ -627,3 +627,6 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 .assessment-cta{text-align:center;margin:28px 0 18px}
 .assessment-note{font-size:14px;color:#5a6478}
 .assessment-cta a.btn-free,.assessment-cta a.btn-free:visited{color:#fff;text-decoration:none}.assessment-cta a.btn-free span{color:#fff}
+.assessment-offer{border:2px solid #1f3b73;border-radius:10px;padding:16px 20px;margin:24px 0;background:#f3f7fd}
+.assessment-offer p{margin:0}
+.assessment-offer .assessment-offer-title{font-weight:700;font-size:1.15em;color:#1f3b73;margin-bottom:6px}
