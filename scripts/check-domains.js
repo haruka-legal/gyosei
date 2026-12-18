@@ -21,6 +21,7 @@ const BLOCKED_HOSTS = [
 
 // リンクしてよいドメイン
 const ALLOWED_HOSTS = [
+  "plan.haruka-legal.com", // 事前調査の申込みページ（自分の事務所のもの）
   "www.city.nagoya.jp", // 民泊記事の出典（名古屋市）
   "www.pref.ibaraki.jp", // 民泊記事の出典（茨城県）
   "www.city.edogawa.tokyo.jp", // 民泊記事の出典（江戸川区）

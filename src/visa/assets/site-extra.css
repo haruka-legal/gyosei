@@ -622,3 +622,11 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 .info-page .gs-nextcard-t{display:block;font-weight:600;color:var(--blue);font-size:17px;margin-bottom:4px}
 .info-page .gs-nextcard-d{display:block;color:var(--mid);font-size:15px;line-height:1.6}
 @media (max-width:640px){.info-page .gs-nextgrid{grid-template-columns:1fr}}
+
+/* 事前調査の商品ページ */
+.assessment-cta{text-align:center;margin:28px 0 18px}
+.assessment-note{font-size:14px;color:#5a6478}
+.assessment-cta a.btn-free,.assessment-cta a.btn-free:visited{color:#fff;text-decoration:none}.assessment-cta a.btn-free span{color:#fff}
+.assessment-offer{border:2px solid #1f3b73;border-radius:10px;padding:16px 20px;margin:24px 0;background:#f3f7fd}
+.assessment-offer p{margin:0}
+.assessment-offer .assessment-offer-title{font-weight:700;font-size:1.15em;color:#1f3b73;margin-bottom:6px}

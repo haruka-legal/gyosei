@@ -6,6 +6,7 @@ description: "Para personas extranjeras que quieren crear y dirigir una empresa 
 seoTitle: "Visa de Gestión Empresarial en Japón: requisitos 2025"
 seoDescription: "Requisitos de la visa de Gestión Empresarial en Japón desde octubre de 2025 (capital de 30 millones de yenes, un empleado a tiempo completo, japonés) y cómo constituir una empresa desde el extranjero."
 date: 2026-12-13
+updated: 2026-12-18
 tags: ["business-manager", "start-business", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "Los requisitos del estatus de residencia de Gestión Empresarial en Japón y el orden para constituir la empresa y presentar la solicitud desde el extranjero."
 altUrls:
@@ -136,14 +137,14 @@ Podemos ayudar a preparar el plan de negocio, pero cuando los criterios de autor
 
 Antes de constituir una empresa o firmar el contrato de una oficina, le recomendamos comprobar si su plan cumple los requisitos y qué preparativos necesita.
 
-En la Evaluación migratoria analizamos el negocio previsto, el capital, su experiencia o formación y el plan de contratación, e identificamos los puntos a resolver y los trámites necesarios para su estatus de residencia. Puede consultarnos aunque la empresa todavía no esté constituida. La revisión inicial de su situación y el presupuesto son gratuitos. Las evaluaciones detalladas de las circunstancias de cada caso se ofrecen como un servicio de pago.
+En la Evaluación previa analizamos el negocio previsto, el capital, su experiencia o formación y el plan de contratación, e identificamos los puntos a resolver y los trámites necesarios para su estatus de residencia. Puede consultarnos aunque la empresa todavía no esté constituida. La revisión inicial de su situación y el presupuesto son gratuitos. Las evaluaciones detalladas de las circunstancias de cada caso se ofrecen como un servicio de pago.
 
 **Nuestras tarifas**
 
 | Servicio | Tarifa |
 |---|---|
 | Revisión inicial de su situación y presupuesto | Gratuito |
-| Evaluación migratoria | Desde 10,000 yenes |
+| Evaluación previa | Desde 30,000 yenes |
 | Certificado de Elegibilidad (desde el extranjero) | Desde 330,000 yenes |
 | Cambio de estatus de residencia | Desde 330,000 yenes |
 | Prórroga del periodo de estancia | Desde 132,000 yenes |
