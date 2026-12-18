@@ -2,9 +2,9 @@
 permalink: /llms.txt
 eleventyExcludeFromCollections: true
 ---
-# 遥か行政書士事務所 風営サポート (HARUKA Gyoseishoshi Office — Entertainment Business Permits)
+# 遥か行政書士事務所 アダルト配信・動画販売の届出と夜のお店の許可 (HARUKA Gyoseishoshi Office)
 
-> 千代田区（神保町・御茶ノ水）の行政書士事務所による、スナック・ラウンジ・バーなどの風俗営業許可（1号・接待飲食等営業）と深夜酒類提供飲食店営業の届出、性風俗関連特殊営業（店舗型・無店舗型・映像送信型）の届出のサポートサイト。物件の事前調査（用途地域・保全対象施設）、営業所の図面作成、許可後の変更手続き、飲食店営業許可（保健所）に対応。主な対応エリアは千代田区（神田・神保町・御茶ノ水・水道橋）、中央区（銀座）、港区（新橋）、台東区・文京区（上野・湯島・千束・三ノ輪）、荒川区（日暮里・三河島）など東京都内。名義貸し、売春につながる営業形態、欠格事由を隠した申請の相談は取り扱わない。
+> 千代田区（神保町・御茶ノ水）の行政書士事務所のサイト。女性の行政書士が担当。主な業務は、OnlyFans・Fantia・myfans・FC2・ライブチャットなどでアダルトな動画や画像を販売・配信するときの風営法の届出（映像送信型性風俗特殊営業）と、身バレ・家バレ対策（自宅以外を事務所にする相談、届出で住所がどう扱われるかの説明など）。個人・副業・VTuberの方の相談にも対応し、オンラインで全国対応。あわせて、スナック・ラウンジ・バーなどの風俗営業許可（1号・接待飲食等営業）、深夜酒類提供飲食店営業の届出、店舗型・無店舗型の性風俗関連特殊営業の届出、物件の事前調査、営業所の図面作成にも対応する。名義貸し、売春につながる営業形態、欠格事由を隠した申請、わいせつ物・児童ポルノに当たる内容の相談は取り扱わない。
 
 ## 事務所情報
 
@@ -16,9 +16,16 @@ eleventyExcludeFromCollections: true
 
 - [トップページ]({{ site.url }}/)
 - [お役立ち記事一覧]({{ site.url }}/articles/)
-{%- for article in collections.articles %}
+
+## アダルト配信・動画販売の記事
+{%- for article in collections.articles %}{% if article.data.category == "配信・動画販売" %}
 - [{{ article.data.title }}]({{ site.url }}{{ article.url }}): {{ article.data.description }}
-{%- endfor %}
+{%- endif %}{% endfor %}
+
+## 夜のお店・その他の記事
+{%- for article in collections.articles %}{% if article.data.category != "配信・動画販売" %}
+- [{{ article.data.title }}]({{ site.url }}{{ article.url }}): {{ article.data.description }}
+{%- endif %}{% endfor %}
 
 ## 注意事項
 
