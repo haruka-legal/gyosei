@@ -569,3 +569,48 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 .info-page .gs-list ul{list-style:disc;display:block;margin:0 0 0 20px;padding:0}
 .info-page .gs-list li{background:none;border:none;box-shadow:none;padding:0;margin:0 0 8px;line-height:1.75}
 .info-page .gs-list li strong{display:inline;font-size:inherit;margin:0}
+/* 行政書士とは：流れの図・比較表・次のページへの案内 */
+.info-page .gs-flow{display:flex;align-items:stretch;gap:10px;margin:20px 0 26px}
+.info-page .gs-step{flex:1;background:#fff;border:1px solid var(--border);border-radius:10px;padding:18px 14px;text-align:center}
+.info-page .gs-step i{font-size:26px;color:#7a8696;margin-bottom:6px}
+.info-page .gs-step-main{border:2px solid var(--blue);background:var(--pale)}
+.info-page .gs-step-main i{color:var(--blue)}
+.info-page .gs-step-who{font-weight:600;color:var(--navy);font-size:17px;margin:0 0 6px !important}
+.info-page .gs-step p:last-child{font-size:14.5px;line-height:1.7;margin:0 !important}
+.info-page .gs-arrow{display:flex;align-items:center;color:var(--blue);font-size:18px}
+.info-page .gs-table-wrap{overflow-x:auto;margin:18px 0 22px}
+.info-page .gs-table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.65;background:#fff}
+.info-page .gs-table th,.info-page .gs-table td{border:1px solid var(--border);padding:11px 12px;text-align:left;vertical-align:top}
+.info-page .gs-table thead th{background:#f4f6f9;color:var(--navy);font-weight:600}
+.info-page .gs-table thead th.gs-th-main{background:var(--blue);color:#fff}
+.info-page .gs-table tbody th{background:#f8fafc;color:var(--navy);font-weight:600;white-space:nowrap}
+.info-page .gs-table td.gs-td-main{background:var(--pale)}
+.info-page .gs-table td.gs-td-same{text-align:center;color:#4a5563}
+.info-page .gs-next{border:2px solid var(--blue);border-radius:12px;padding:18px 22px;margin:30px 0;background:var(--pale)}
+.info-page .gs-next p{margin:0 0 6px !important;color:var(--navy);font-weight:600}
+.info-page .gs-next i{color:var(--blue);margin-right:4px}
+.info-page .gs-next a{font-size:18px;font-weight:600}
+/* 選び方：チェックリスト */
+.info-page ol.gs-check{list-style:none;margin:20px 0 24px;padding:0;counter-reset:gs;display:grid;gap:12px}
+.info-page ol.gs-check li{counter-increment:gs;position:relative;background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px 18px 14px 64px;margin:0;box-shadow:0 2px 10px rgba(26,111,224,.05)}
+.info-page ol.gs-check li::before{content:counter(gs);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center;font-size:16px}
+.info-page .gs-check-q{font-weight:600;color:var(--navy);font-size:17.5px;margin:0 0 6px !important;line-height:1.5}
+.info-page ol.gs-check li p:last-child{margin:0 !important;line-height:1.8}
+@media (max-width:640px){
+.info-page .gs-flow{flex-direction:column}
+.info-page .gs-arrow{justify-content:center;transform:rotate(90deg)}
+.info-page .gs-table{font-size:14.5px}
+.info-page .gs-table tbody th{white-space:normal}
+.info-page ol.gs-check li{padding-left:58px}
+}
+@media (max-width:640px){
+.info-page .gs-table,.info-page .gs-table tbody,.info-page .gs-table tr,.info-page .gs-table th,.info-page .gs-table td{display:block;width:100%}
+.info-page .gs-table thead{display:none}
+.info-page .gs-table{background:none}
+.info-page .gs-table tr{border:1px solid var(--border);border-radius:10px;margin:0 0 12px;overflow:hidden;background:#fff}
+.info-page .gs-table th,.info-page .gs-table td{border:none;padding:8px 14px}
+.info-page .gs-table tbody th{background:#f4f6f9;font-size:15.5px}
+.info-page .gs-table td::before{content:attr(data-label);display:block;font-size:12.5px;font-weight:600;color:#7a8696;margin-bottom:2px}
+.info-page .gs-table td.gs-td-main::before{color:var(--blue)}
+.info-page .gs-table td.gs-td-same{text-align:left}
+}
