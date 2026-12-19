@@ -50,7 +50,7 @@
 {% endfor %}
 </tbody>
 </table>
-{% if tb.note %}<p class="fee-tbl-note">※ {{ tb.note[lang] }}</p>{% endif %}
+{% if tb.note %}<p class="fee-tbl-note">※ {{ tb.note[lang] | safe }}</p>{% endif %}
 {% endfor %}
 </div>
 {% endfor %}
