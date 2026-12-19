@@ -120,6 +120,35 @@ faq:
 </div>
 
 <style>
+/* 事前調査：入口の2択と、選定・比較調査のカード */
+.as-choose-title{font-weight:700;color:var(--navy,#1f3b73);margin:6px 0 10px;font-size:16px}
+.as-choose{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:26px}
+.as-choice{display:flex;gap:14px;align-items:flex-start;border:1.5px solid var(--border,#c9d6ea);border-radius:12px;padding:16px 18px;background:#fff;color:inherit!important;text-decoration:none!important;transition:border-color .2s,box-shadow .2s}
+.as-choice:hover{border-color:var(--blue,#1a6fe0);box-shadow:0 6px 18px rgba(26,111,224,.12)}
+.as-choice-mark{flex:0 0 34px;height:34px;border-radius:50%;background:#e8effa;color:var(--navy,#1f3b73);font-weight:800;display:flex;align-items:center;justify-content:center}
+.as-choice-b .as-choice-mark{background:var(--navy,#1f3b73);color:#fff}
+.as-choice-body{display:flex;flex-direction:column;gap:4px;line-height:1.6}
+.as-choice-body strong{color:var(--navy,#1f3b73)}
+.as-choice-body span{font-size:14px;color:#5a6478}
+.as-choice-body em{font-style:normal;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0);margin-top:2px}
+.as-pathway{margin-top:26px;border:none;border-radius:14px;padding:26px 28px;background:linear-gradient(135deg,#14284f,#1f3b73);color:#fff}
+.as-pathway p{margin:0}
+.as-pw-lead{font-size:14px;color:#bcd0f2}
+.as-pw-name{font-size:22px;font-weight:700;margin-top:2px!important}
+.as-pw-price{font-size:26px;font-weight:700;margin-top:4px!important}
+.as-pw-price small{font-size:14px;font-weight:400;color:#d6e2f7}
+.as-pw-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px}
+.as-pw-sub{font-weight:700;color:#bcd0f2;font-size:14px;margin-bottom:6px!important}
+.as-pw-list{list-style:none;margin:0;padding:0}
+.as-pw-list li{position:relative;padding-left:24px;margin:6px 0;line-height:1.6;font-size:15px}
+.as-pw-list li:before{content:"✓";position:absolute;left:0;top:0;color:#7fb2ff;font-weight:800}
+.as-pw-btn{display:inline-block;margin-top:20px;background:#fff;color:var(--navy,#1f3b73)!important;font-weight:700;padding:12px 24px;border-radius:6px;text-decoration:none!important}
+.as-pw-btn:hover{opacity:.92}
+@media (max-width:760px){
+  .as-choose,.as-pw-cols{grid-template-columns:1fr}
+  .as-pathway{padding:22px 18px}
+}
+
 /* 料金表：事前調査のプランカード */
 .as-lead{margin:4px 0 18px;line-height:1.8}
 .as-cards{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:14px;align-items:center}
@@ -134,10 +163,6 @@ faq:
 .as-who{font-size:14px;color:#5a6478;margin-top:10px!important;line-height:1.6}
 .as-hint{margin-top:12px!important;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0)}
 .as-includes{font-size:14.5px;color:#3b4456;margin:18px 0 0;line-height:1.7}
-.as-pathway{margin-top:18px;border:1px dashed var(--border,#c9d6ea);border-radius:10px;padding:14px 18px;background:#fafcff}
-.as-pathway p{margin:0}
-.as-pathway-lead{font-size:14px;color:#5a6478}
-.as-pathway-desc{font-size:14.5px;margin-top:2px!important}
 .as-notes{margin:16px 0 0;padding-left:1.2em;font-size:14.5px;line-height:1.8;color:#3b4456}
 .as-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
 .as-more{font-weight:600}
@@ -394,15 +419,27 @@ faq:
     <div class="fees-category reveal as-group">
       <h3 class="fees-cat-title">申請の前に｜在留資格の事前調査</h3>
       <p class="as-lead">申請の前に、今の状況で申請できそうかを確かめてみませんか。選んだ項目ごとに、行政書士が書面（PDF）でお答えします。申請するかどうかは、結果を見てから決められます。</p>
-      <div class="as-cards">
+      <p class="as-choose-title">あなたはどちらですか？</p>
+      <div class="as-choose">
+        <a class="as-choice" href="#as-plans"><span class="as-choice-mark">A</span><span class="as-choice-body"><strong>取りたい在留資格・今の在留資格が決まっている</strong><span>「この申請、通りそう？」「今の働き方で大丈夫？」を確かめたい方</span><em>3つのプランを見る ↓</em></span></a>
+        <a class="as-choice as-choice-b" href="#as-pathway"><span class="as-choice-mark">B</span><span class="as-choice-body"><strong>どの在留資格が合うか分からない</strong><span>日本に来たい・働き方や家族の状況を変えたい、でも何を申請すればいいか分からない方</span><em>在留資格選定・比較調査を見る ↓</em></span></a>
+      </div>
+      <div class="as-cards" id="as-plans">
         <div class="as-card"><p class="as-name">ライト</p><p class="as-price">¥30,000</p><p class="as-items">3項目まで</p><p class="as-who">確認したいことがはっきりしている方に</p></div>
         <div class="as-card as-card-rec"><p class="as-badge">おすすめ</p><p class="as-name">スタンダード</p><p class="as-price">¥45,000</p><p class="as-items">5項目まで</p><p class="as-who">申請前の疑問や不安を、まとめて確かめたい方に</p><p class="as-hint">迷ったら、まずはこちら</p></div>
         <div class="as-card"><p class="as-name">総合調査</p><p class="as-price">¥65,000</p><p class="as-items">8項目まで＋全体の方針</p><p class="as-who">今後の手続きの進め方まで整理したい方に</p></div>
       </div>
-      <p class="as-includes">どのプランも、項目ごとに「調査結果」「判断の理由と根拠」「今後の対応と注意点」をお届けします。</p>
-      <div class="as-pathway"><p class="as-pathway-lead">どの在留資格が合うか分からない方は</p><p><strong>在留資格選定・比較調査</strong>　¥80,000〜</p><p class="as-pathway-desc">申請できそうな在留資格を3つまで比べて、ご提案します（1名分）。</p></div>
-      <ul class="as-notes"><li>お届け：必要な資料がすべてそろってから、通常7営業日以内</li><li>優先対応（3営業日以内）：+15,000円（対応できる案件のみ）</li><li>2人以上の調査や複雑な案件は、個別にお見積もりします</li></ul>
+      <p class="as-includes">どのプランも、項目ごとに「調査結果」「判断の理由と根拠」「今後の対応と注意点」をお答えします。</p>
+      <ul class="as-notes"><li>回答までの期間：必要な資料がすべてそろってから、通常7営業日以内</li><li>優先対応（3営業日以内）：+15,000円（対応できる案件のみ）</li><li>2人以上の調査や複雑な案件は、個別にお見積もりします</li></ul>
       <div class="as-actions"><a class="as-btn" href="https://plan.haruka-legal.com/plan/?lang=ja&amp;src=gyosei-fees">調べてほしい項目を選んで料金を見る</a><a class="as-more" href="https://haruka-legal.com/visa/ja/assessment/">事前調査の内容を詳しく見る →</a></div>
+      <div class="as-pathway" id="as-pathway">
+        <div class="as-pw-head"><p class="as-pw-lead">どの在留資格が合うか分からない方へ</p><p class="as-pw-name">在留資格選定・比較調査</p><p class="as-pw-price">¥80,000〜 <small>（1名分）</small></p></div>
+        <div class="as-pw-cols">
+          <div><p class="as-pw-sub">こんな方に</p><ul class="as-pw-list"><li>日本に来たいが、どのビザを申請すればいいか分からない</li><li>転職・起業・結婚などで、今の在留資格から変えたい</li><li>候補がいくつかあり、どれが有利か比べたい</li></ul></div>
+          <div><p class="as-pw-sub">調査でわかること</p><ul class="as-pw-list"><li>あなたの状況で申請できそうな在留資格を、3つまで比較</li><li>それぞれの要件と、満たしているかどうか</li><li>いちばんおすすめの在留資格と、その理由</li></ul></div>
+        </div>
+        <a class="as-pw-btn" href="https://plan.haruka-legal.com/plan/?lang=ja&amp;src=gyosei-fees">候補を比べてほしい</a>
+      </div>
     </div>
 
     <!-- 企業向け -->
