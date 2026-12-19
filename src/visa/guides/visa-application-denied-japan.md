@@ -42,7 +42,7 @@ Note that being asked to come to the immigration office does not necessarily mea
 
 **1. Your current status of residence and permitted activities**
 
-Check your current status on your residence card or passport. If your status of residence has been changed to Designated Activities for departure preparation, the information on your old residence card no longer shows your current status or expiry date. Check your current status and permitted activities with the permission stamp in your passport and the designation document (shiteisho).
+Check your current status on your residence card or passport. If your status of residence has been changed to Designated Activities for departure preparation, the information on your old residence card no longer shows your current status or expiry date. Check your current status and permitted activities by referring to the permission endorsement in your passport and your designation document (shiteisho).
 
 **2. Your current expiry date**
 
@@ -64,7 +64,7 @@ If you were granted a period of stay of more than 30 days and applied for an ext
 
 When a denial is issued, the special period ends at that point. Immigration may guide you through a change to the "Designated Activities" status for departure preparation. This change is not always granted.
 
-If you are changed to Designated Activities for departure preparation, note the following:
+If your status is changed to Designated Activities for departure preparation, note the following:
 
 - In practice, a period of stay of 30 or 31 days may be granted, but this depends on individual circumstances
 - If your period of stay is three months or less, no new residence card is issued. Your existing residence card becomes invalid and must be returned to immigration
@@ -117,7 +117,7 @@ What you can do after a denial depends on the reason for the denial, your curren
 
 We review your individual circumstances and assess whether reapplying is a viable option. We also explain the measures needed to address the reason for the denial and the options available to you. We can also help prepare the documents for reapplying.
 
-When you contact us, please let us know the following. If you are unsure about any of these details, please let us know.
+When you contact us, please let us know the following. If you are unsure about any of these details, just tell us what you know.
 
 - The country you are currently in
 - Your current status of residence and expiry date (if you are in Japan)

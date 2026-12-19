@@ -71,7 +71,7 @@ However, during the special period your status remains Designated Activities for
 
 **Your residence card becomes invalid**
 
-If your period of stay is three months or less, no new residence card is issued and your old residence card becomes invalid. In principle, you must return the invalid card to immigration within 14 days from the date it became invalid. The information on your old residence card no longer shows your current status or expiry date. Check your current status and expiry date with the permission stamp in your passport and your designation document.
+If your period of stay is three months or less, no new residence card is issued and your old residence card becomes invalid. In principle, you must return the invalid card to immigration within 14 days from the date it became invalid. The information on your old residence card no longer shows your current status or expiry date. Check your current status and expiry date by referring to the permission endorsement in your passport and your designation document (shiteisho).
 
 **You generally cannot work**
 
@@ -81,7 +81,7 @@ Work is generally not permitted under Designated Activities for departure prepar
 
 Even if you are thinking of reapplying, keep preparing to leave in case permission is not granted.
 
-- **Check your new expiry date** Confirm how long you can stay with the permission stamp in your passport.
+- **Check your new expiry date** Confirm how long you can stay by referring to the permission endorsement in your passport.
 - **Decide your departure date** Book your flight early so that you can leave by your expiry date.
 - **Return your residence card** Return your invalid residence card to immigration by the deadline.
 - **Make arrangements for housing, employment and other practical matters** Check what needs to be done before leaving Japan, such as your housing contract, telling your employer, filing a moving-out notice at your city office, and closing your bank account and cancelling your mobile phone contract.

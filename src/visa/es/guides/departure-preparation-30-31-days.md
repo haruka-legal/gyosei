@@ -95,7 +95,7 @@ Lo que puede hacer depende de si tiene 30 o 31 días, del motivo de la denegaci�
 
 Revisamos sus circunstancias y le explicamos la viabilidad de presentar una nueva solicitud y cómo podría regresar a Japón después de salir. También le ayudamos a preparar los documentos para la nueva solicitud.
 
-Cuando se ponga en contacto con nosotros, indíquenos su estatus de residencia, su fecha de vencimiento actual y el período de estancia concedido (30 o 31 días), el tipo de solicitud y la fecha de la denegación y el motivo de la denegación (si lo sabe).
+Cuando se ponga en contacto con nosotros, indíquenos su estatus de residencia, su fecha de vencimiento actual y el período de estancia concedido (30 o 31 días), el tipo de solicitud, la fecha de la denegación y el motivo de la denegación (si lo sabe).
 
 El primer contacto y la solicitud de presupuesto son gratuitos. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Dado que el tiempo disponible puede ser limitado, le recomendamos ponerse en contacto con nosotros cuanto antes. Nuestros servicios no garantizan la aprobación del estatus de residencia.
 
