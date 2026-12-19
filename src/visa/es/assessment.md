@@ -42,7 +42,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 <div class="plan-card"><p class="plan-name">Básico</p><p class="plan-price">¥30,000</p><p class="plan-items">Hasta 3 temas</p><p class="plan-who">Para quienes tienen claro lo que quieren consultar</p></div>
 <div class="plan-card plan-card-rec"><p class="plan-name">Estándar<span class="plan-badge">Recomendado</span></p><p class="plan-price">¥45,000</p><p class="plan-items">Hasta 5 temas</p><p class="plan-who">Para quienes quieren aclarar varias dudas o inquietudes antes de presentar la solicitud</p></div>
 <div class="plan-card"><p class="plan-name">Integral</p><p class="plan-price">¥65,000</p><p class="plan-items">Hasta 8 temas, más un plan general</p><p class="plan-who">Para quienes quieren ordenar también los próximos trámites y la forma de proceder</p></div>
-<div class="plan-card"><p class="plan-name">Evaluación de opciones de residencia</p><p class="plan-price">Desde ¥80,000</p><p class="plan-items">Comparamos hasta 3 opciones viables y le recomendamos la más adecuada (1 persona)</p><p class="plan-who">Para quienes no saben qué estatus de residencia les conviene</p></div>
+<div class="plan-card"><p class="plan-name">Evaluación de opciones de residencia</p><p class="plan-price">Desde ¥80,000</p><p class="plan-items">Comparamos hasta 3 estatus que podría solicitar y le recomendamos la más adecuada (1 persona)</p><p class="plan-who">Para quienes no saben qué estatus de residencia les conviene</p></div>
 </div>
 
 <div class="gs-list">

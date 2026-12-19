@@ -42,7 +42,7 @@ altUrls:
 <div class="plan-card"><p class="plan-name">ライト</p><p class="plan-price">30,000円</p><p class="plan-items">3項目まで</p><p class="plan-who">確認したいことがはっきりしている方に</p></div>
 <div class="plan-card plan-card-rec"><p class="plan-name">スタンダード<span class="plan-badge">おすすめ</span></p><p class="plan-price">45,000円</p><p class="plan-items">5項目まで</p><p class="plan-who">いくつかの疑問や申請前の不安をまとめて確認したい方に</p></div>
 <div class="plan-card"><p class="plan-name">総合調査</p><p class="plan-price">65,000円</p><p class="plan-items">8項目まで＋全体の方針</p><p class="plan-who">今後の手続きや対応の方針まで整理したい方に</p></div>
-<div class="plan-card"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-items">有力な候補を3つまで比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p></div>
+<div class="plan-card"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-items">申請できそうな在留資格を3つまで比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p></div>
 </div>
 
 <div class="gs-list">

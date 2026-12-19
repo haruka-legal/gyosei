@@ -59,9 +59,9 @@ module.exports = {
       },
       getTitle: { en: "What you will find out", es: "Qué sabrá", ja: "調査でわかること" },
       get: {
-        en: ["A comparison of up to 3 statuses of residence that suit your situation", "The requirements for each, and whether you meet them", "Our recommended option and the reasons"],
-        es: ["Una comparación de hasta 3 estatus de residencia adecuados a su situación", "Los requisitos de cada uno y si los cumple", "La opción que le recomendamos y los motivos"],
-        ja: ["あなたの状況で有力な在留資格を3つまで比較", "それぞれの要件と、満たしているかどうか", "いちばんおすすめの在留資格と、その理由"],
+        en: ["A comparison of up to 3 statuses of residence you may be able to apply for", "The requirements for each, and whether you meet them", "Our recommended option and the reasons"],
+        es: ["Una comparación de hasta 3 estatus de residencia que podría solicitar", "Los requisitos de cada uno y si los cumple", "La opción que le recomendamos y los motivos"],
+        ja: ["あなたの状況で申請できそうな在留資格を、3つまで比較", "それぞれの要件と、満たしているかどうか", "いちばんおすすめの在留資格と、その理由"],
       },
       cta: { en: "Ask us to compare your options", es: "Pídanos comparar sus opciones", ja: "候補を比べてほしい" },
     },

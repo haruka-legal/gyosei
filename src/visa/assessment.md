@@ -42,7 +42,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <div class="plan-card"><p class="plan-name">Basic</p><p class="plan-price">¥30,000</p><p class="plan-items">Up to 3 topics</p><p class="plan-who">For those with a clear question in mind</p></div>
 <div class="plan-card plan-card-rec"><p class="plan-name">Standard<span class="plan-badge">Recommended</span></p><p class="plan-price">¥45,000</p><p class="plan-items">Up to 5 topics</p><p class="plan-who">For those who want to check several questions or concerns before applying</p></div>
 <div class="plan-card"><p class="plan-name">Comprehensive</p><p class="plan-price">¥65,000</p><p class="plan-items">Up to 8 topics, plus an overall plan</p><p class="plan-who">For those who want a plan for the next steps and how to proceed</p></div>
-<div class="plan-card"><p class="plan-name">Visa Pathway Assessment</p><p class="plan-price">From ¥80,000</p><p class="plan-items">We compare up to 3 strong options and recommend one (1 person)</p><p class="plan-who">For those who do not know which status of residence suits them</p></div>
+<div class="plan-card"><p class="plan-name">Visa Pathway Assessment</p><p class="plan-price">From ¥80,000</p><p class="plan-items">We compare up to 3 statuses you may be able to apply for and recommend one (1 person)</p><p class="plan-who">For those who do not know which status of residence suits them</p></div>
 </div>
 
 <div class="gs-list">
