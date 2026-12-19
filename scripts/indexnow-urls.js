@@ -19,6 +19,7 @@ const MAP = [
   [/^src\/root\/index\.html$/, "/", null],
   [/^src\/root\/erabikata\/index\.html$/, "/erabikata/", null],
   [/^src\/root\/sakura\/((?:quiet|play)\/)?index\.html$/, "/sakura/$1", null],
+  [/^src\/root\/sakura\/journal\/([^/]+)\/index\.html$/, "/sakura/journal/$1/", null],
 ];
 
 let files = [];
