@@ -39,7 +39,12 @@
 <div class="fee-group as-group">
 <h3 class="fee-group-title">{{ as.title[lang] }}</h3>
 <p class="as-lead">{{ as.lead[lang] }}</p>
-<div class="as-cards">
+<p class="as-choose-title">{{ as.chooser.title[lang] }}</p>
+<div class="as-choose">
+<a class="as-choice" href="#as-plans"><span class="as-choice-mark">A</span><span class="as-choice-body"><strong>{{ as.chooser.a.title[lang] }}</strong><span>{{ as.chooser.a.desc[lang] }}</span><em>{{ as.chooser.a.go[lang] }} ↓</em></span></a>
+<a class="as-choice as-choice-b" href="#as-pathway"><span class="as-choice-mark">B</span><span class="as-choice-body"><strong>{{ as.chooser.b.title[lang] }}</strong><span>{{ as.chooser.b.desc[lang] }}</span><em>{{ as.chooser.b.go[lang] }} ↓</em></span></a>
+</div>
+<div class="as-cards" id="as-plans">
 {% for pl in as.plans %}<div class="as-card{% if pl.rec %} as-card-rec{% endif %}">
 {% if pl.badge %}<p class="as-badge">{{ pl.badge[lang] }}</p>{% endif %}
 <p class="as-name">{{ pl.name[lang] }}</p>
@@ -50,9 +55,16 @@
 </div>
 {% endfor %}</div>
 <p class="as-includes">{{ as.includes[lang] }}</p>
-<div class="as-pathway"><p class="as-pathway-lead">{{ as.pathway.lead[lang] }}</p><p><strong>{{ as.pathway.name[lang] }}</strong>　{{ price({jpy: as.pathway.jpy, from: true}) }}</p><p class="as-pathway-desc">{{ as.pathway.desc[lang] }}</p></div>
 <ul class="as-notes">{% for n in as.notes[lang] %}<li>{{ n }}</li>{% endfor %}</ul>
 <div class="as-actions"><a class="btn-free" href="{{ as.ctaUrl[lang] }}">{{ as.cta[lang] }}</a><a class="as-more" href="{{ as.moreUrl[lang] }}">{{ as.more[lang] }} →</a></div>
+<div class="as-pathway" id="as-pathway">
+<div class="as-pw-head"><p class="as-pw-lead">{{ as.pathway.lead[lang] }}</p><p class="as-pw-name">{{ as.pathway.name[lang] }}</p><p class="as-pw-price">{{ price({jpy: as.pathway.jpy, from: true}) }} <small>{{ as.pathway.per[lang] }}</small></p></div>
+<div class="as-pw-cols">
+<div><p class="as-pw-sub">{{ as.pathway.whoTitle[lang] }}</p><ul class="as-pw-list">{% for x in as.pathway.who[lang] %}<li>{{ x }}</li>{% endfor %}</ul></div>
+<div><p class="as-pw-sub">{{ as.pathway.getTitle[lang] }}</p><ul class="as-pw-list">{% for x in as.pathway.get[lang] %}<li>{{ x }}</li>{% endfor %}</ul></div>
+</div>
+<a class="as-pw-btn" href="{{ as.ctaUrl[lang] }}">{{ as.pathway.cta[lang] }}</a>
+</div>
 </div>
 {% for g in fees.groups %}
 <div class="fee-group">
