@@ -68,14 +68,14 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 
 <p>Dentro de los 14 días siguientes a la entrega, puede hacernos una pregunta de aclaración sobre el informe sin costo. Si no podemos llegar a una conclusión sobre algún punto por falta de documentos, le indicamos el motivo y qué documentos necesitamos.</p>
 
-<h2 id="why">Conozca sus opciones antes de presentar su solicitud</h2>
+<h2 id="why">Decida si presentar la solicitud después de ver los resultados</h2>
 
 <div class="gs-list">
 <ul>
-<li>Sabrá si puede presentar la solicitud ahora y qué podría causar problemas</li>
-<li>Sabrá qué preparar, así evita reunir los documentos dos veces</li>
-<li>Le ayuda a decidir si presentar la solicitud usted mismo o contratar a un profesional</li>
+<li>Sabrá si puede presentar la solicitud ahora y qué podría causar problemas, junto con los motivos de nuestra respuesta</li>
 <li>Las respuestas son por escrito, así que puede volver a leerlas cuando quiera</li>
+<li>Sabrá qué preparar, así evita reunir los documentos dos veces</li>
+<li>Después de la evaluación, usted decide libremente si nos encarga la solicitud. También puede presentarla usted mismo</li>
 </ul>
 </div>
 
@@ -84,7 +84,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 <p>Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de tramitar la solicitud del mismo caso, descontamos ¥10,000 de nuestros honorarios de tramitación (cuando los honorarios antes del descuento son de ¥100,000 o más). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.</p>
 </div>
 
-<p>Si desea que tramitemos su solicitud, es posible que pueda contratarnos para ello sin la Evaluación previa. Revisaremos su consulta y le indicaremos si es necesaria la evaluación.</p>
+<p>Si no hace falta la evaluación, puede contratarnos directamente para tramitar su solicitud. Revisaremos su consulta y le indicaremos si es necesaria la Evaluación previa.</p>
 
 <h2 id="how">Cómo funciona</h2>
 

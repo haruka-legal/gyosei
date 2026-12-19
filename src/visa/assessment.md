@@ -68,14 +68,14 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 
 <p>Within 14 days of delivery, you may ask one follow-up question about the report free of charge. If we cannot reach a conclusion on a point because documents are missing, we tell you why and which documents we need.</p>
 
-<h2 id="why">Understand your options before you apply</h2>
+<h2 id="why">Decide whether to apply after you see the results</h2>
 
 <div class="gs-list">
 <ul>
-<li>You learn whether you can apply now and what may cause problems</li>
-<li>You know what to prepare, so you are less likely to gather documents twice</li>
-<li>It helps you decide whether to apply yourself or hire a professional</li>
+<li>You learn whether you can apply now and what may cause problems, with the reasons behind our answer</li>
 <li>The answers are in writing, so you can read them again at any time</li>
+<li>You know what to prepare, so you are less likely to gather documents twice</li>
+<li>After the assessment, you are free to decide whether to hire us for your application. You may also apply yourself</li>
 </ul>
 </div>
 
@@ -84,7 +84,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <p>If, within 3 months from the date we send our report, we formally accept your application for the same case, we take ¥10,000 off our application service fee (when the fee before the discount is ¥100,000 or more). This cannot be combined with the retainer-plan discount; we apply whichever saves you more.</p>
 </div>
 
-<p>If you would like us to handle your application, you may be able to hire us for it without a Preliminary Assessment. We will review your inquiry and tell you whether an assessment is needed.</p>
+<p>If no assessment is needed, you can hire us for your application directly. We will review your inquiry and tell you whether a Preliminary Assessment is needed.</p>
 
 <h2 id="how">How it works</h2>
 
