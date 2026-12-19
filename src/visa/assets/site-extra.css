@@ -645,3 +645,29 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 .info-page .gs-rep-role{font-size:14px;color:var(--mid);margin:2px 0 10px !important}
 .info-page .gs-rep-body p{margin-bottom:10px}
 @media (max-width:640px){.info-page .gs-rep{grid-template-columns:1fr}}
+
+/* 料金表：事前調査のプランカード */
+.as-lead{margin:4px 0 18px;line-height:1.8}
+.as-cards{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:14px;align-items:center}
+.as-card{position:relative;border:1px solid var(--border,#c9d6ea);border-radius:12px;padding:22px 18px;background:#fff;text-align:center}
+.as-card p{margin:0}
+.as-card-rec{border:2px solid var(--navy,#1f3b73);background:#f3f7fd;padding:32px 20px 28px;box-shadow:0 10px 26px rgba(31,59,115,.14)}
+.as-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--navy,#1f3b73);color:#fff;font-size:13px;font-weight:700;padding:3px 14px;border-radius:999px;white-space:nowrap}
+.as-name{font-weight:700;color:var(--navy,#1f3b73);font-size:17px}
+.as-price{font-size:28px;font-weight:700;margin:8px 0 4px!important;color:#111}
+.as-card-rec .as-price{font-size:32px}
+.as-items{font-weight:600}
+.as-who{font-size:14px;color:#5a6478;margin-top:10px!important;line-height:1.6}
+.as-hint{margin-top:12px!important;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0)}
+.as-includes{font-size:14.5px;color:#3b4456;margin:18px 0 0;line-height:1.7}
+.as-pathway{margin-top:18px;border:1px dashed var(--border,#c9d6ea);border-radius:10px;padding:14px 18px;background:#fafcff}
+.as-pathway p{margin:0}
+.as-pathway-lead{font-size:14px;color:#5a6478}
+.as-pathway-desc{font-size:14.5px;margin-top:2px!important}
+.as-notes{margin:16px 0 0;padding-left:1.2em;font-size:14.5px;line-height:1.8;color:#3b4456}
+.as-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
+.as-more{font-weight:600}
+@media (max-width:760px){
+  .as-cards{grid-template-columns:1fr;gap:18px}
+  .as-card-rec{order:-1}
+}

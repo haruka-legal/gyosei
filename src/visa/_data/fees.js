@@ -12,26 +12,49 @@ module.exports = {
     monthly: { en: "Monthly", es: "Mensual", ja: "月額" },
   },
 
-  groups: [
-    {
-      title: { en: "Before You Apply — Preliminary Assessment", es: "Antes de solicitar — Evaluación previa", ja: "申請の前に｜在留資格の事前調査" },
-      tables: [
-        {
-          rows: [
-            { label: { en: "Basic (up to 3 topics)", es: "Básico (hasta 3 temas)", ja: "ライト（3項目まで）" }, jpy: 30000 },
-            { label: { en: "Standard (up to 5 topics) — Recommended", es: "Estándar (hasta 5 temas) — Recomendado", ja: "スタンダード（5項目まで）おすすめ" }, jpy: 45000 },
-            { label: { en: "Comprehensive (up to 8 topics, plus an overall plan)", es: "Integral (hasta 8 temas, más un plan general)", ja: "総合調査（8項目まで＋全体の方針）" }, jpy: 65000 },
-            { label: { en: "Visa Pathway Assessment (we compare up to 3 options and recommend one, 1 person)", es: "Evaluación de opciones de residencia (comparamos hasta 3 opciones y le recomendamos una, 1 persona)", ja: "在留資格選定・比較調査（候補を3つまで比べてご提案・1名分）" }, jpy: 80000, from: true },
-            { label: { en: "Priority service (delivery within 3 business days, eligible cases only)", es: "Atención prioritaria (entrega en 3 días hábiles, solo casos que lo permitan)", ja: "優先対応（3営業日以内のお届け・対応できる案件のみ）" }, jpy: 15000, plus: true },
-          ],
-          note: {
-            en: "We answer each topic you choose in a written report (PDF), usually within 7 business days after we have all the necessary documents. Cases involving two or more people, and complex cases, are quoted individually. <a href=\"/visa/assessment/\">Details and how to request</a>",
-            es: "Respondemos cada tema que elija en un informe escrito (PDF), normalmente en 7 días hábiles desde que tengamos todos los documentos necesarios. Los casos de dos o más personas y los casos complejos se presupuestan de forma individual. <a href=\"/visa/es/assessment/\">Detalles y cómo solicitarla</a>",
-            ja: "選んだ項目ごとに、書面（PDF）でお答えします。お届けは、必要な資料がすべてそろってから通常7営業日以内です。2人以上の調査や複雑な案件は、個別にお見積もりします。<a href=\"/visa/ja/assessment/\">詳しい内容とお申込み</a>",
-          },
-        },
-      ],
+  // 事前調査のプラン（料金表のいちばん上にカードで表示）
+  assessment: {
+    title: { en: "Before You Apply — Preliminary Assessment", es: "Antes de solicitar — Evaluación previa", ja: "申請の前に｜在留資格の事前調査" },
+    lead: {
+      en: "Before you apply, check whether you can apply in your current situation. We answer each topic you choose in a written report (PDF). After the assessment, you are free to decide whether to apply.",
+      es: "Antes de solicitar, compruebe si puede presentar la solicitud en su situación actual. Respondemos cada tema que elija en un informe escrito (PDF). Después de la evaluación, usted decide libremente si presenta la solicitud.",
+      ja: "申請の前に、今の状況で申請できそうかを確かめてみませんか。選んだ項目ごとに、行政書士が書面（PDF）でお答えします。申請するかどうかは、結果を見てから決められます。",
     },
+    plans: [
+      { name: { en: "Basic", es: "Básico", ja: "ライト" }, jpy: 30000,
+        items: { en: "Up to 3 topics", es: "Hasta 3 temas", ja: "3項目まで" },
+        who: { en: "When you have a clear question in mind", es: "Si tiene clara su consulta", ja: "確認したいことがはっきりしている方に" } },
+      { name: { en: "Standard", es: "Estándar", ja: "スタンダード" }, jpy: 45000, rec: true,
+        badge: { en: "Recommended", es: "Recomendado", ja: "おすすめ" },
+        items: { en: "Up to 5 topics", es: "Hasta 5 temas", ja: "5項目まで" },
+        who: { en: "When you want to check several questions or concerns before applying", es: "Si quiere aclarar varias dudas antes de solicitar", ja: "申請前の疑問や不安を、まとめて確かめたい方に" },
+        hint: { en: "Not sure which to choose? Start here.", es: "¿No sabe cuál elegir? Empiece por aquí.", ja: "迷ったら、まずはこちら" } },
+      { name: { en: "Comprehensive", es: "Integral", ja: "総合調査" }, jpy: 65000,
+        items: { en: "Up to 8 topics, plus an overall plan", es: "Hasta 8 temas, más un plan general", ja: "8項目まで＋全体の方針" },
+        who: { en: "When you want a plan for the next steps", es: "Si quiere ordenar también los próximos pasos", ja: "今後の手続きの進め方まで整理したい方に" } },
+    ],
+    includes: {
+      en: "Every plan includes: our findings, the reasons and grounds, and the next steps and points to note — for each topic.",
+      es: "Todos los planes incluyen, para cada tema: los resultados, los motivos y fundamentos, y los próximos pasos y puntos a tener en cuenta.",
+      ja: "どのプランも、項目ごとに「調査結果」「判断の理由と根拠」「今後の対応と注意点」をお届けします。",
+    },
+    pathway: {
+      lead: { en: "Not sure which status of residence suits you?", es: "¿No sabe qué estatus de residencia le conviene?", ja: "どの在留資格が合うか分からない方は" },
+      name: { en: "Visa Pathway Assessment", es: "Evaluación de opciones de residencia", ja: "在留資格選定・比較調査" }, jpy: 80000,
+      desc: { en: "We compare up to 3 strong options and recommend one (1 person).", es: "Comparamos hasta 3 opciones viables y le recomendamos una (1 persona).", ja: "有力な候補を3つまで比べて、ご提案します（1名分）。" },
+    },
+    notes: {
+      en: ["Delivery: usually within 7 business days after we have all the necessary documents", "Priority service (within 3 business days): +¥15,000 (eligible cases only)", "Cases involving two or more people, and complex cases, are quoted individually"],
+      es: ["Entrega: normalmente en 7 días hábiles desde que tengamos todos los documentos necesarios", "Atención prioritaria (en 3 días hábiles): +¥15,000 (solo casos que lo permitan)", "Los casos de dos o más personas y los casos complejos se presupuestan de forma individual"],
+      ja: ["お届け：必要な資料がすべてそろってから、通常7営業日以内", "優先対応（3営業日以内）：+15,000円（対応できる案件のみ）", "2人以上の調査や複雑な案件は、個別にお見積もりします"],
+    },
+    cta: { en: "Select your topics and view your fee", es: "Elija los temas y vea la tarifa", ja: "調べてほしい項目を選んで料金を見る" },
+    ctaUrl: { en: "https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-fees", es: "https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-fees", ja: "https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-fees" },
+    more: { en: "See what the assessment covers", es: "Ver en qué consiste la evaluación", ja: "事前調査の内容を詳しく見る" },
+    moreUrl: { en: "/visa/assessment/", es: "/visa/es/assessment/", ja: "/visa/ja/assessment/" },
+  },
+
+  groups: [
     {
       title: { en: "For Companies — Hiring Foreign Employees", es: "Para Empresas — Contratación de Extranjeros", ja: "企業向け｜外国人雇用サポート" },
       tables: [

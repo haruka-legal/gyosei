@@ -120,6 +120,34 @@ faq:
 </div>
 
 <style>
+/* 料金表：事前調査のプランカード */
+.as-lead{margin:4px 0 18px;line-height:1.8}
+.as-cards{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:14px;align-items:center}
+.as-card{position:relative;border:1px solid var(--border,#c9d6ea);border-radius:12px;padding:22px 18px;background:#fff;text-align:center}
+.as-card p{margin:0}
+.as-card-rec{border:2px solid var(--navy,#1f3b73);background:#f3f7fd;padding:32px 20px 28px;box-shadow:0 10px 26px rgba(31,59,115,.14)}
+.as-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--navy,#1f3b73);color:#fff;font-size:13px;font-weight:700;padding:3px 14px;border-radius:999px;white-space:nowrap}
+.as-name{font-weight:700;color:var(--navy,#1f3b73);font-size:17px}
+.as-price{font-size:28px;font-weight:700;margin:8px 0 4px!important;color:#111}
+.as-card-rec .as-price{font-size:32px}
+.as-items{font-weight:600}
+.as-who{font-size:14px;color:#5a6478;margin-top:10px!important;line-height:1.6}
+.as-hint{margin-top:12px!important;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0)}
+.as-includes{font-size:14.5px;color:#3b4456;margin:18px 0 0;line-height:1.7}
+.as-pathway{margin-top:18px;border:1px dashed var(--border,#c9d6ea);border-radius:10px;padding:14px 18px;background:#fafcff}
+.as-pathway p{margin:0}
+.as-pathway-lead{font-size:14px;color:#5a6478}
+.as-pathway-desc{font-size:14.5px;margin-top:2px!important}
+.as-notes{margin:16px 0 0;padding-left:1.2em;font-size:14.5px;line-height:1.8;color:#3b4456}
+.as-actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
+.as-more{font-weight:600}
+@media (max-width:760px){
+  .as-cards{grid-template-columns:1fr;gap:18px}
+  .as-card-rec{order:-1}
+}
+.as-btn{display:inline-block;background:var(--navy,#1f3b73);color:#fff!important;padding:12px 24px;border-radius:6px;font-weight:700;text-decoration:none}
+.as-btn:hover{opacity:.9}
+
 .flow-more{margin-top:12px}
 .flow-more>summary{cursor:pointer;color:var(--blue);font-size:14px;font-weight:600;list-style:none;display:inline-block;padding:4px 0}
 .flow-more>summary::-webkit-details-marker{display:none}
@@ -363,21 +391,18 @@ faq:
 
 
     <!-- 事前調査 -->
-    <div class="fees-category reveal">
+    <div class="fees-category reveal as-group">
       <h3 class="fees-cat-title">申請の前に｜在留資格の事前調査</h3>
-      <table class="fees-table">
-        <thead>
-          <tr><th>業務</th><th>料金</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>ライト（3項目まで）</td><td>¥30,000</td></tr>
-          <tr><td>スタンダード（5項目まで）おすすめ</td><td>¥45,000</td></tr>
-          <tr><td>総合調査（8項目まで＋全体の方針）</td><td>¥65,000</td></tr>
-          <tr><td>在留資格選定・比較調査（候補を3つまで比べてご提案・1名分）</td><td>¥80,000〜</td></tr>
-          <tr><td>優先対応（3営業日以内のお届け・対応できる案件のみ）</td><td>＋¥15,000</td></tr>
-        </tbody>
-      </table>
-      <p class="fees-note">※ 選んだ項目ごとに、書面（PDF）でお答えします。お届けは、必要な資料がすべてそろってから通常7営業日以内です。2人以上の調査や複雑な案件は、個別にお見積もりします。<a href="https://haruka-legal.com/visa/ja/assessment/">詳しい内容とお申込み</a></p>
+      <p class="as-lead">申請の前に、今の状況で申請できそうかを確かめてみませんか。選んだ項目ごとに、行政書士が書面（PDF）でお答えします。申請するかどうかは、結果を見てから決められます。</p>
+      <div class="as-cards">
+        <div class="as-card"><p class="as-name">ライト</p><p class="as-price">¥30,000</p><p class="as-items">3項目まで</p><p class="as-who">確認したいことがはっきりしている方に</p></div>
+        <div class="as-card as-card-rec"><p class="as-badge">おすすめ</p><p class="as-name">スタンダード</p><p class="as-price">¥45,000</p><p class="as-items">5項目まで</p><p class="as-who">申請前の疑問や不安を、まとめて確かめたい方に</p><p class="as-hint">迷ったら、まずはこちら</p></div>
+        <div class="as-card"><p class="as-name">総合調査</p><p class="as-price">¥65,000</p><p class="as-items">8項目まで＋全体の方針</p><p class="as-who">今後の手続きの進め方まで整理したい方に</p></div>
+      </div>
+      <p class="as-includes">どのプランも、項目ごとに「調査結果」「判断の理由と根拠」「今後の対応と注意点」をお届けします。</p>
+      <div class="as-pathway"><p class="as-pathway-lead">どの在留資格が合うか分からない方は</p><p><strong>在留資格選定・比較調査</strong>　¥80,000〜</p><p class="as-pathway-desc">有力な候補を3つまで比べて、ご提案します（1名分）。</p></div>
+      <ul class="as-notes"><li>お届け：必要な資料がすべてそろってから、通常7営業日以内</li><li>優先対応（3営業日以内）：+15,000円（対応できる案件のみ）</li><li>2人以上の調査や複雑な案件は、個別にお見積もりします</li></ul>
+      <div class="as-actions"><a class="as-btn" href="https://plan.haruka-legal.com/plan/?lang=ja&amp;src=gyosei-fees">調べてほしい項目を選んで料金を見る</a><a class="as-more" href="https://haruka-legal.com/visa/ja/assessment/">事前調査の内容を詳しく見る →</a></div>
     </div>
 
     <!-- 企業向け -->

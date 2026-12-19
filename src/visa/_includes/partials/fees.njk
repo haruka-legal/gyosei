@@ -35,6 +35,25 @@
 <p class="sec-lead" style="margin-bottom:20px">{{ f.lead }}</p>
 {% include "partials/currency-toggle.njk" %}
 
+{% set as = fees.assessment %}
+<div class="fee-group as-group">
+<h3 class="fee-group-title">{{ as.title[lang] }}</h3>
+<p class="as-lead">{{ as.lead[lang] }}</p>
+<div class="as-cards">
+{% for pl in as.plans %}<div class="as-card{% if pl.rec %} as-card-rec{% endif %}">
+{% if pl.badge %}<p class="as-badge">{{ pl.badge[lang] }}</p>{% endif %}
+<p class="as-name">{{ pl.name[lang] }}</p>
+<p class="as-price">{{ price(pl) }}</p>
+<p class="as-items">{{ pl.items[lang] }}</p>
+<p class="as-who">{{ pl.who[lang] }}</p>
+{% if pl.hint %}<p class="as-hint">{{ pl.hint[lang] }}</p>{% endif %}
+</div>
+{% endfor %}</div>
+<p class="as-includes">{{ as.includes[lang] }}</p>
+<div class="as-pathway"><p class="as-pathway-lead">{{ as.pathway.lead[lang] }}</p><p><strong>{{ as.pathway.name[lang] }}</strong>　{{ price({jpy: as.pathway.jpy, from: true}) }}</p><p class="as-pathway-desc">{{ as.pathway.desc[lang] }}</p></div>
+<ul class="as-notes">{% for n in as.notes[lang] %}<li>{{ n }}</li>{% endfor %}</ul>
+<div class="as-actions"><a class="btn-free" href="{{ as.ctaUrl[lang] }}">{{ as.cta[lang] }}</a><a class="as-more" href="{{ as.moreUrl[lang] }}">{{ as.more[lang] }} →</a></div>
+</div>
 {% for g in fees.groups %}
 <div class="fee-group">
 <h3 class="fee-group-title">{{ g.title[lang] }}</h3>
