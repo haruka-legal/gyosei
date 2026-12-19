@@ -19,16 +19,16 @@ Al elegir uno para su trámite de estatus de residencia, no se fije solo en el p
 
 </div>
 
-<h2 id="checklist">7 puntos que comprobar antes de contratar a un gyoseishoshi</h2>
+<h2 id="checklist">7 aspectos que debe comprobar antes de contratar a un gyoseishoshi</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">¿Es realmente un gyoseishoshi?</p><p>En principio, la ley prohíbe que personas o empresas sin habilitación preparen documentos de solicitud a cambio de una remuneración. Puede comprobar el registro en el <a href="https://www.gyosei.or.jp/members-search">buscador de miembros</a> de la Federación Japonesa de Asociaciones de Gyoseishoshi (en japonés).</p></li>
+<li><p class="gs-check-q">¿Es realmente un gyoseishoshi?</p><p>En principio, la ley prohíbe que personas o empresas sin habilitación preparen documentos dirigidos a la administración, como las solicitudes de visa, a cambio de una remuneración. Puede comprobar el registro en el <a href="https://www.gyosei.or.jp/members-search">buscador de miembros</a> de la Federación Japonesa de Asociaciones de Gyoseishoshi (en japonés).</p></li>
 <li><p class="gs-check-q">¿Le explica sus posibilidades de aprobación y los riesgos?</p><p>Una denegación le cuesta tiempo y dinero, y es posible que en la siguiente solicitud deba explicar en qué se diferencia de la anterior. Compruebe si le explica las posibilidades de denegación, sus motivos y otras alternativas.</p></li>
 <li><p class="gs-check-q">¿Se ocupa de trámites de estatus de residencia?</p><p>Cada gyoseishoshi tiene su especialidad. Asegúrese de que puede atender su tipo de caso.</p></li>
 <li><p class="gs-check-q">¿Están claros los honorarios y lo que incluyen?</p><p>Conviene confirmar de antemano los cargos adicionales, los gastos, qué ocurre si se deniega la solicitud y las condiciones de reembolso.</p></li>
-<li><p class="gs-check-q">¿Hasta dónde puede encargarse del trámite?</p><p>Compruebe si solo prepara los documentos o si también puede presentarlos ante inmigración como gestor de solicitudes (shinsei toritsugi). Sin un gestor, por lo general deberá presentar la solicitud usted mismo.</p></li>
+<li><p class="gs-check-q">¿Hasta dónde puede encargarse del trámite?</p><p>Compruebe si solo prepara los documentos o si también está autorizado para presentarlos ante inmigración en su nombre (shinsei toritsugi). En caso contrario, por lo general la solicitud la presenta usted u otra persona autorizada por la ley.</p></li>
 <li><p class="gs-check-q">¿Sus explicaciones y su forma de trabajar se adaptan a usted?</p><p>También importa que explique con claridad y cómo le informa del avance del trámite.</p></li>
-<li><p class="gs-check-q">¿Los idiomas y los medios de contacto se adaptan a usted?</p><p>Compruebe si puede consultar en el idioma que prefiere y si trabaja por correo electrónico o en línea. Algunos despachos también atienden consultas desde el extranjero.</p></li>
+<li><p class="gs-check-q">¿Puede atenderle en el idioma que prefiere?</p><p>Compruebe si puede consultar en el idioma que prefiere y si trabaja por correo electrónico o en línea. Algunos despachos también atienden consultas desde el extranjero.</p></li>
 </ol>
 
 <div class="gs-warn">
@@ -55,7 +55,7 @@ Algunos despachos ofrecen una primera consulta o revisión gratuita. Compare var
 
 Puede consultarnos aunque no tenga todo preparado.
 
-<h2 id="next">Siga leyendo</h2>
+<h2 id="next">Más información</h2>
 
 <div class="gs-nextgrid">
 <a class="gs-nextcard" href="{{ '/es/gyoseishoshi/' | url }}"><span class="gs-nextcard-t">¿Qué es un gyoseishoshi? →</span><span class="gs-nextcard-d">Sus funciones y las ventajas de contratarlo</span></a>
@@ -64,5 +64,5 @@ Puede consultarnos aunque no tenga todo preparado.
 
 <hr>
 
-En HARUKA Gyoseishoshi Office, la revisión inicial de su situación y el presupuesto son gratuitos. Si se necesita una evaluación detallada o una consulta individual, le informaremos de la tarifa por adelantado. Atendemos consultas por correo electrónico y chat en inglés, español y japonés. Puede consultar nuestras tarifas [aquí](https://haruka-legal.com/visa/es/#fees).<br>
-Ninguna duda es demasiado pequeña. Contáctenos por [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) o nuestro [formulario de contacto](https://haruka-legal.com/visa/es/#info).
+Cuéntenos su situación actual y lo que desea conseguir. Las consultas iniciales de información y los presupuestos son gratuitos. Si se requiere una consulta individual o una evaluación detallada, le informaremos previamente del alcance del servicio y de los honorarios. [Ver nuestros honorarios](https://haruka-legal.com/visa/es/#fees).<br>
+Ofrecemos atención por escrito en español, inglés y japonés. Puede ponerse en contacto con nosotros por [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) o nuestro [formulario de contacto](https://haruka-legal.com/visa/es/#info).

@@ -639,3 +639,9 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 .plan-price{font-size:1.5em;font-weight:700;margin:6px 0 2px!important}
 .plan-items{font-size:.95em}
 .plan-who{font-size:.9em;color:#5a6478;margin-top:8px!important}
+.info-page .gs-rep{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:start;border:1px solid var(--border);border-radius:12px;padding:18px;background:#fff;margin:18px 0 24px}
+.info-page .gs-rep img{width:100%;height:auto;border-radius:8px;display:block}
+.info-page .gs-rep-name{font-size:20px;font-weight:600;color:var(--navy);margin:0 !important}
+.info-page .gs-rep-role{font-size:14px;color:var(--mid);margin:2px 0 10px !important}
+.info-page .gs-rep-body p{margin-bottom:10px}
+@media (max-width:640px){.info-page .gs-rep{grid-template-columns:1fr}}

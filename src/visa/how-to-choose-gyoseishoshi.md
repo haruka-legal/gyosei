@@ -22,13 +22,13 @@ When choosing one for your status of residence application, look beyond the pric
 <h2 id="checklist">7 things to check before hiring a gyoseishoshi</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">Are they really a gyoseishoshi?</p><p>In principle, the law prohibits unqualified people or businesses from preparing application documents for a fee. You can check registration using the <a href="https://www.gyosei.or.jp/members-search">member search</a> of the Japan Federation of Gyoseishoshi Associations (in Japanese).</p></li>
+<li><p class="gs-check-q">Are they really a gyoseishoshi?</p><p>In principle, the law prohibits unqualified people or businesses from preparing documents for submission to government offices, such as visa applications, for a fee. You can check registration using the <a href="https://www.gyosei.or.jp/members-search">member search</a> of the Japan Federation of Gyoseishoshi Associations (in Japanese).</p></li>
 <li><p class="gs-check-q">Do they explain your chances of approval and the risks?</p><p>A refusal costs you time and money, and you may need to explain how a new application differs from the previous one. Check whether they explain the chances of refusal, the reasons and any other options.</p></li>
-<li><p class="gs-check-q">Do they handle status of residence procedures?</p><p>Each gyoseishoshi has their own specialty. Make sure they can handle your type of case.</p></li>
+<li><p class="gs-check-q">Do they handle immigration and residence procedures?</p><p>Each gyoseishoshi has their own specialty. Make sure they can handle your type of case.</p></li>
 <li><p class="gs-check-q">Are the fees and the scope of work clear?</p><p>It helps to check in advance about additional fees, expenses, what happens if your application is refused, and refund conditions.</p></li>
-<li><p class="gs-check-q">How much of the procedure can you leave to them?</p><p>Check whether they only prepare documents or can also submit them to immigration as an application agent (shinsei toritsugi). Without an application agent, you will generally submit the application yourself.</p></li>
+<li><p class="gs-check-q">How much of the procedure can you leave to them?</p><p>Check whether they only prepare documents or are also authorized to submit them to immigration on your behalf (shinsei toritsugi). Otherwise, the application is generally submitted by you or another person permitted by law.</p></li>
 <li><p class="gs-check-q">Do their explanations and approach suit you?</p><p>Clear explanations and how they keep you updated on progress also matter.</p></li>
-<li><p class="gs-check-q">Do their languages and communication methods suit you?</p><p>Check whether you can consult in your preferred language and whether they work by email or online. Some offices also accept consultations from abroad.</p></li>
+<li><p class="gs-check-q">Can they communicate in your preferred language?</p><p>Check whether you can consult in your preferred language and whether they work by email or online. Some offices also accept consultations from abroad.</p></li>
 </ol>
 
 <div class="gs-warn">
@@ -64,5 +64,5 @@ You can consult us even if you do not have everything ready.
 
 <hr>
 
-At HARUKA Gyoseishoshi Office, the initial review of your situation and the fee estimate are free of charge. If a detailed assessment or individual consultation is needed, we will tell you the fee in advance. We accept inquiries by email and chat in English, Spanish and Japanese. For our fees, please see [here](https://haruka-legal.com/visa/#fees).<br>
-No question is too small. Please feel free to contact us via [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) or our [contact form](https://haruka-legal.com/visa/#info).
+Tell us about your current situation and what you would like to achieve. Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of work and fees in advance. [View our fees](https://haruka-legal.com/visa/#fees).<br>
+We offer written support in English, Spanish and Japanese. Please contact us via [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) or our [contact form](https://haruka-legal.com/visa/#info).
