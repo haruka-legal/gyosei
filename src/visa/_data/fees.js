@@ -34,9 +34,9 @@ module.exports = {
         who: { en: "When you want a plan for the next steps", es: "Si quiere ordenar también los próximos pasos", ja: "今後の手続きの進め方まで整理したい方に" } },
     ],
     includes: {
-      en: "Every plan includes: our findings, the reasons and grounds, and the next steps and points to note — for each topic.",
-      es: "Todos los planes incluyen, para cada tema: los resultados, los motivos y fundamentos, y los próximos pasos y puntos a tener en cuenta.",
-      ja: "どのプランも、項目ごとに「調査結果」「判断の理由と根拠」「今後の対応と注意点」をお届けします。",
+      en: "In every plan, we answer each topic with our findings, the reasons and grounds, and the next steps and points to note.",
+      es: "En todos los planes, respondemos cada tema con los resultados, los motivos y fundamentos, y los próximos pasos y puntos a tener en cuenta.",
+      ja: "どのプランも、項目ごとに「調査結果」「判断の理由と根拠」「今後の対応と注意点」をお答えします。",
     },
     chooser: {
       title: { en: "Which describes you?", es: "¿Cuál es su caso?", ja: "あなたはどちらですか？" },
@@ -57,7 +57,7 @@ module.exports = {
         es: ["Quiere venir a Japón pero no sabe qué visa solicitar", "Quiere cambiar su estatus actual por un nuevo empleo, un negocio o un matrimonio", "Tiene varias opciones y quiere saber cuál le conviene más"],
         ja: ["日本に来たいが、どのビザを申請すればいいか分からない", "転職・起業・結婚などで、今の在留資格から変えたい", "候補がいくつかあり、どれが有利か比べたい"],
       },
-      getTitle: { en: "What you receive", es: "Qué recibe", ja: "お届けするもの" },
+      getTitle: { en: "What you will find out", es: "Qué sabrá", ja: "調査でわかること" },
       get: {
         en: ["A comparison of up to 3 statuses of residence that suit your situation", "The requirements for each, and whether you meet them", "Our recommended option and the reasons"],
         es: ["Una comparación de hasta 3 estatus de residencia adecuados a su situación", "Los requisitos de cada uno y si los cumple", "La opción que le recomendamos y los motivos"],
@@ -66,9 +66,9 @@ module.exports = {
       cta: { en: "Ask us to compare your options", es: "Pídanos comparar sus opciones", ja: "候補を比べてほしい" },
     },
     notes: {
-      en: ["Delivery: usually within 7 business days after we have all the necessary documents", "Priority service (within 3 business days): +¥15,000 (eligible cases only)", "Cases involving two or more people, and complex cases, are quoted individually"],
-      es: ["Entrega: normalmente en 7 días hábiles desde que tengamos todos los documentos necesarios", "Atención prioritaria (en 3 días hábiles): +¥15,000 (solo casos que lo permitan)", "Los casos de dos o más personas y los casos complejos se presupuestan de forma individual"],
-      ja: ["お届け：必要な資料がすべてそろってから、通常7営業日以内", "優先対応（3営業日以内）：+15,000円（対応できる案件のみ）", "2人以上の調査や複雑な案件は、個別にお見積もりします"],
+      en: ["Time to answer: usually within 7 business days after we have all the necessary documents", "Priority service (within 3 business days): +¥15,000 (eligible cases only)", "Cases involving two or more people, and complex cases, are quoted individually"],
+      es: ["Plazo de respuesta: normalmente 7 días hábiles desde que tengamos todos los documentos necesarios", "Atención prioritaria (en 3 días hábiles): +¥15,000 (solo casos que lo permitan)", "Los casos de dos o más personas y los casos complejos se presupuestan de forma individual"],
+      ja: ["回答までの期間：必要な資料がすべてそろってから、通常7営業日以内", "優先対応（3営業日以内）：+15,000円（対応できる案件のみ）", "2人以上の調査や複雑な案件は、個別にお見積もりします"],
     },
     cta: { en: "Select your topics and view your fee", es: "Elija los temas y vea la tarifa", ja: "調べてほしい項目を選んで料金を見る" },
     ctaUrl: { en: "https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-fees", es: "https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-fees", ja: "https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-fees" },
