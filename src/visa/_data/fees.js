@@ -14,6 +14,25 @@ module.exports = {
 
   groups: [
     {
+      title: { en: "Before You Apply — Preliminary Assessment", es: "Antes de solicitar — Evaluación previa", ja: "申請の前に｜在留資格の事前調査" },
+      tables: [
+        {
+          rows: [
+            { label: { en: "Basic (up to 3 topics)", es: "Básico (hasta 3 temas)", ja: "ライト（3項目まで）" }, jpy: 30000 },
+            { label: { en: "Standard (up to 5 topics) — Recommended", es: "Estándar (hasta 5 temas) — Recomendado", ja: "スタンダード（5項目まで）おすすめ" }, jpy: 45000 },
+            { label: { en: "Comprehensive (up to 8 topics, plus an overall plan)", es: "Integral (hasta 8 temas, más un plan general)", ja: "総合調査（8項目まで＋全体の方針）" }, jpy: 65000 },
+            { label: { en: "Visa Pathway Assessment (we compare up to 3 options and recommend one, 1 person)", es: "Evaluación de opciones de residencia (comparamos hasta 3 opciones y le recomendamos una, 1 persona)", ja: "在留資格選定・比較調査（候補を3つまで比べてご提案・1名分）" }, jpy: 80000, from: true },
+            { label: { en: "Priority service (delivery within 3 business days, eligible cases only)", es: "Atención prioritaria (entrega en 3 días hábiles, solo casos que lo permitan)", ja: "優先対応（3営業日以内のお届け・対応できる案件のみ）" }, jpy: 15000, plus: true },
+          ],
+          note: {
+            en: "We answer each topic you choose in a written report (PDF), usually within 7 business days after we have all the necessary documents. Cases involving two or more people, and complex cases, are quoted individually. <a href=\"/visa/assessment/\">Details and how to request</a>",
+            es: "Respondemos cada tema que elija en un informe escrito (PDF), normalmente en 7 días hábiles desde que tengamos todos los documentos necesarios. Los casos de dos o más personas y los casos complejos se presupuestan de forma individual. <a href=\"/visa/es/assessment/\">Detalles y cómo solicitarla</a>",
+            ja: "選んだ項目ごとに、書面（PDF）でお答えします。お届けは、必要な資料がすべてそろってから通常7営業日以内です。2人以上の調査や複雑な案件は、個別にお見積もりします。<a href=\"/visa/ja/assessment/\">詳しい内容とお申込み</a>",
+          },
+        },
+      ],
+    },
+    {
       title: { en: "For Companies — Hiring Foreign Employees", es: "Para Empresas — Contratación de Extranjeros", ja: "企業向け｜外国人雇用サポート" },
       tables: [
         {
