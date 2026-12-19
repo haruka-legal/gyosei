@@ -76,7 +76,7 @@ Si sus actividades ya no corresponden a su [estatus de residencia](/visa/es/guid
 
 <h2 id="denied">Si se deniega la prórroga o el cambio</h2>
 
-Si se deniega la prórroga o el cambio, es posible que le permitan cambiar al estatus de **Actividades Designadas (特定活動)** para prepararse a salir de Japón. Sin embargo, no está garantizado, y el tiempo de estancia permitido varía según la persona.
+Si se [deniega](/visa/es/guides/visa-application-denied-japan/) la prórroga o el cambio, es posible que le permitan cambiar al estatus de **Actividades Designadas (特定活動)** para prepararse a salir de Japón. Sin embargo, no está garantizado, y el tiempo de estancia permitido varía según la persona.
 
 Puede preguntar en inmigración el motivo de la denegación. Revise el motivo y su fecha de vencimiento actual, y consulte de inmediato con inmigración qué hacer a continuación.
 

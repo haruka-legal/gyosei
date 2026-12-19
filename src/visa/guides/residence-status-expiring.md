@@ -76,7 +76,7 @@ If your activities no longer match your current [status of residence](/visa/guid
 
 <h2 id="denied">If your extension or change is denied</h2>
 
-If your extension or change is denied, you may be allowed to change to **Designated Activities (特定活動)** status so you can prepare to leave Japan. However, this is not guaranteed, and the length of stay allowed differs from person to person.
+If your extension or change is [denied](/visa/guides/visa-application-denied-japan/), you may be allowed to change to **Designated Activities (特定活動)** status so you can prepare to leave Japan. However, this is not guaranteed, and the length of stay allowed differs from person to person.
 
 You can ask immigration for the reason for the denial. Check the reason and your current expiry date, and contact immigration right away about what to do next.
 
