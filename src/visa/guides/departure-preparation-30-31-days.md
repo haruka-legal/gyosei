@@ -50,7 +50,7 @@ If you have been granted a period of stay of more than 30 days and submit an app
 
 <h2 id="30">If you were granted 30 days</h2>
 
-The law does not impose a blanket prohibition on reapplying, but the special period does not apply. If you have not received new permission by your expiry date, you must leave Japan by that date unless another lawful basis for staying applies.
+The law does not impose a blanket prohibition on reapplying, but the special period does not apply. If you have not received new permission by your expiry date, you must leave Japan by that date unless another lawful basis for staying applies. In practice, reapplying from within Japan may be difficult, so confirm your options with immigration in advance.
 
 If reapplying in Japan is difficult, another option may be to leave Japan and apply for a Certificate of Eligibility (COE) through an eligible representative in Japan, such as your prospective employer or a qualifying family member. However, depending on the reason for the previous denial, this application may also be refused. A COE does not guarantee visa issuance or permission to enter Japan.
 
@@ -63,7 +63,7 @@ However, during the special period your status remains Designated Activities for
 <h2 id="reapply">How to reapply</h2>
 
 - **You must apply for a change of status, not an extension** To change from Designated Activities for departure preparation back to your previous status or another status, you file an Application for Change of Status of Residence.
-- **Consult immigration in advance** Before applying, it is important to explain your situation to the relevant examination section of your immigration office and confirm the procedure.
+- **Consult immigration in advance** Before applying, it is important to explain your situation to the relevant examination section of your immigration office and confirm the procedure. For example, the Tokyo Regional Immigration Services Bureau asks applicants changing from Designated Activities for departure preparation to consult its examination department by the day before applying through its application reservation system.
 - **Online applications are not available** Holders of Designated Activities status for departure preparation are not eligible to use the online residence application system. Contact your immigration office in advance to confirm how to apply in person.
 - **Consider whether you have enough time to reapply** Even if you can address the reason for the denial, you may not be able to gather the necessary documents before your expiry date.
 
@@ -93,7 +93,7 @@ If you stay in Japan beyond the period permitted by law, including the special p
 
 What you can do depends on whether you have 30 or 31 days, the reason for the denial and the documents you can prepare. Your time is limited.
 
-We review your individual circumstances and assess whether reapplying is a viable option and how you could return to Japan after leaving. We can also help prepare the documents for reapplying.
+We review your individual circumstances and assess whether reapplying is a viable option and explain the options for returning to Japan after departure. We can also help prepare the documents for reapplying.
 
 When you contact us, please let us know your current status of residence, expiry date and granted period of stay (30 or 31 days), the type of application and the date it was denied, and the reason for the denial (if known).
 
@@ -107,4 +107,5 @@ HARUKA Gyoseishoshi Office helps you consider reapplying after a denial and prep
 - [Application for Change of Status of Residence — Immigration Services Agency of Japan](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
 - [Returning your residence card — Immigration Services Agency of Japan (in Japanese)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00020.html)
 - [Q&A on online applications — Immigration Services Agency of Japan (in Japanese)](https://www.moj.go.jp/isa/applications/online/online-QA.html)
-- [Immigration Control and Refugee Recognition Act (Articles 19, 19-3, 19-14, 19-15, 20 and 24) — e-Gov (in Japanese)](https://laws.e-gov.go.jp/law/326CO0000000319)
+- [Applications requiring prior consultation with the examination department (application reservation system) — Tokyo Regional Immigration Services Bureau (in Japanese)](https://www.moj.go.jp/isa/about/region/tokyo/shinsei_yoyaku.html)
+- [Immigration Control and Refugee Recognition Act (Articles 5, 7-2, 19, 19-3, 19-14, 19-15, 20, 21 and 24) — e-Gov (in Japanese)](https://laws.e-gov.go.jp/law/326CO0000000319)

@@ -29,7 +29,7 @@ Tenga en cuenta que el hecho de que inmigración le pida acudir a la ventanilla 
 <ol>
 <li><a href="#first">Tres aspectos que debe comprobar primero</a></li>
 <li><a href="#stay">¿Hasta cuándo puede quedarse en Japón?</a></li>
-<li><a href="#30-31">El período de preparación de salida de 30 o 31 días</a></li>
+<li><a href="#30-31">El período de 30 o 31 días para preparar la salida de Japón</a></li>
 <li><a href="#reapply">Aspectos clave al presentar una nueva solicitud</a></li>
 <li><a href="#appeal">¿Puede recurrir o acudir a los tribunales?</a></li>
 <li><a href="#coe">Si no se expide el Certificado de Elegibilidad (COE)</a></li>
@@ -62,17 +62,17 @@ La denegación no implica por sí sola la pérdida inmediata de su estatus de re
 
 Si se le había concedido un período de estancia superior a 30 días y presentó la solicitud de prórroga o de cambio a más tardar en la fecha de vencimiento, pero no se había resuelto al finalizar ese día, puede permanecer en Japón durante el [período especial](/visa/es/guides/residence-status-expiring/#special-period). Durante el período especial puede seguir realizando las actividades permitidas por su estatus original. El período especial dura hasta que se resuelve la solicitud o hasta el final del día en que se cumplen dos meses desde la fecha de vencimiento original, lo que ocurra primero.
 
-Cuando se notifica la resolución denegatoria, el período especial termina en ese momento. Inmigración puede indicarle el trámite para cambiar al estatus de Actividades Designadas para preparar la salida. Este cambio no siempre se concede.
+Cuando la resolución denegatoria surte efecto, finaliza el período especial. Inmigración puede indicarle el trámite para cambiar al estatus de Actividades Designadas para preparar la salida. Este cambio no siempre se concede.
 
 Si se autoriza el cambio a Actividades Designadas para preparar la salida, tenga en cuenta lo siguiente:
 
 - En la práctica, puede concederse un período de estancia de 30 o 31 días, pero depende de las circunstancias de cada caso
 - Si su período de estancia es de tres meses o menos, no se expide una nueva tarjeta de residencia. La tarjeta anterior pierde su validez y debe devolverse a inmigración
-- Por lo general, no se permite trabajar. Compruebe en el documento de designación de actividades las actividades que tiene permitidas
+- Por lo general, no se permite trabajar. Consulte en el documento de designación qué actividades tiene autorizadas
 
 Si el período especial terminó y no se le ha concedido un nuevo estatus, estará en situación irregular (permanencia ilegal) salvo que tenga otro fundamento legal para quedarse. Consulte de inmediato con la oficina de inmigración los pasos que debe seguir.
 
-<h2 id="30-31">El período de preparación de salida de 30 o 31 días</h2>
+<h2 id="30-31">El período de 30 o 31 días para preparar la salida de Japón</h2>
 
 Que se le concedan 30 o 31 días para preparar la salida determina si el período especial puede aplicarse si presenta una nueva solicitud. Esto se debe a que la ley excluye del período especial a las personas con un período de estancia de 30 días o menos. Con 30 días no se aplica; con 31 días se aplica si se cumplen los requisitos. Incluso con 31 días, no se garantiza la autorización del cambio de estatus solicitado.
 
@@ -81,7 +81,7 @@ Explicamos la diferencia entre 30 y 31 días y qué hacer durante el período de
 <h2 id="reapply">Aspectos clave al presentar una nueva solicitud</h2>
 
 - **Identificar con precisión el motivo de la denegación** Lo que debe hacer depende de si faltaron documentos o explicaciones, de si no cumple los requisitos o de si hubo algún problema con su situación migratoria anterior.
-- **Tomar medidas según el motivo** Debe tomar las medidas adecuadas según el motivo de la denegación, por ejemplo aportando los documentos que faltaron o revisando su explicación. Si presenta una nueva solicitud sin abordar adecuadamente los motivos de la denegación, pueden volver a denegársela.
+- **Tomar medidas según el motivo** Adopte las medidas necesarias para subsanar los problemas detectados, por ejemplo aportando los documentos que faltaron o revisando su explicación. Si presenta una nueva solicitud sin abordar adecuadamente los motivos de la denegación, pueden volver a denegársela.
 - **Revisar la solicitud anterior** Inmigración conserva el registro de su solicitud anterior. Si su explicación anterior contenía algún error o sus circunstancias cambiaron después, explique con exactitud el motivo y los antecedentes.
 - **Tener en cuenta el tiempo necesario** Aunque sea posible subsanar los problemas que motivaron la denegación, es posible que no logre reunir los documentos necesarios antes de la fecha de vencimiento.
 - **Si presentar una nueva solicitud es difícil, considerar otras opciones** Valore si cumple los requisitos de otro estatus, si puede presentar la solicitud más adelante o si puede solicitarse un Certificado de Elegibilidad después de salir de Japón.
@@ -115,16 +115,16 @@ La denegación de la expedición de un COE es distinta de la denegación de una 
 
 Lo que puede hacer después de una denegación depende del motivo, de su estatus y fecha de vencimiento actuales y de los documentos que pueda reunir.
 
-Revisamos sus circunstancias y le explicamos la viabilidad de presentar una nueva solicitud, las medidas necesarias para responder al motivo de la denegación y las opciones que tiene. También le ayudamos a preparar los documentos para la nueva solicitud.
+Revisamos sus circunstancias y le explicamos la viabilidad de presentar una nueva solicitud, las medidas necesarias para abordar los motivos de la denegación y las opciones que tiene. También le ayudamos a preparar los documentos para la nueva solicitud.
 
-Cuando se ponga en contacto con nosotros, indíquenos lo siguiente. Si desconoce alguno de estos datos, indíquenoslo.
+Cuando se ponga en contacto con nosotros, facilítenos la siguiente información. Si desconoce algún dato, no hay problema.
 
 - El país en el que se encuentra
 - Su estatus de residencia y fecha de vencimiento actuales (si está en Japón)
-- El tipo de solicitud denegada y la fecha
+- El tipo de solicitud y la fecha de la denegación
 - El motivo de la denegación o de la no expedición (si lo sabe)
 
-El primer contacto y la solicitud de presupuesto son gratuitos. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Dado que el tiempo disponible puede ser limitado, le recomendamos ponerse en contacto con nosotros cuanto antes. Nuestros servicios no garantizan la aprobación del estatus de residencia ni la expedición del Certificado de Elegibilidad.
+Solicitar información sobre nuestros servicios o pedir un presupuesto es gratuito. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Dado que el tiempo disponible puede ser limitado, le recomendamos ponerse en contacto con nosotros cuanto antes. Nuestros servicios no garantizan la aprobación del estatus de residencia ni la expedición del Certificado de Elegibilidad.
 
 Lo importante es comprobar enseguida el motivo de la denegación y su fecha de vencimiento actual, y decidir los siguientes pasos teniendo en cuenta esa fecha.<br>
 HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de una denegación y prepara los documentos de solicitud. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
@@ -135,7 +135,7 @@ HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de un
 - [Solicitud de cambio de estatus de residencia — Agencia de Servicios de Inmigración de Japón](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
 - [Solicitud del Certificado de Elegibilidad — Agencia de Servicios de Inmigración de Japón](https://www.moj.go.jp/isa/applications/procedures/16-1.html)
 - [Ejemplos de denegación de prórroga y cambio — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan66.html)
-- [Ley de Control de Inmigración y Reconocimiento de Refugiados (arts. 19, 19-3, 20, 21 y 24) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/326CO0000000319)
+- [Ley de Control de Inmigración y Reconocimiento de Refugiados (arts. 5, 7-2, 19, 19-3, 19-14, 19-15, 20, 21, 22-4, 24 y 70) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/326CO0000000319)
 - [Ley de Procedimiento Administrativo (art. 3, apdo. 1, n.º 10) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/405AC0000000088)
 - [Ley de Recursos Administrativos (art. 7, apdo. 1, n.º 10) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/426AC0000000068)
 - [Ley de Litigios Administrativos (arts. 14 y 25) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/337AC0000000139)

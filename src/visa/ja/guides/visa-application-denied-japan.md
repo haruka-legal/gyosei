@@ -133,7 +133,7 @@ altUrls:
 - [在留資格変更許可申請｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
 - [在留資格認定証明書交付申請｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/procedures/16-1.html)
 - [在留期間の更新許可申請及び在留資格の変更許可申請に係る不許可事例について｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan66.html)
-- [出入国管理及び難民認定法（第19条・第19条の3・第20条・第21条・第24条）｜e-Gov法令検索](https://laws.e-gov.go.jp/law/326CO0000000319)
+- [出入国管理及び難民認定法（第5条・第7条の2・第19条・第19条の3・第19条の14・第19条の15・第20条・第21条・第22条の4・第24条・第70条）｜e-Gov法令検索](https://laws.e-gov.go.jp/law/326CO0000000319)
 - [行政手続法（第3条第1項第10号）｜e-Gov法令検索](https://laws.e-gov.go.jp/law/405AC0000000088)
 - [行政不服審査法（第7条第1項第10号）｜e-Gov法令検索](https://laws.e-gov.go.jp/law/426AC0000000068)
 - [行政事件訴訟法（第14条・第25条）｜e-Gov法令検索](https://laws.e-gov.go.jp/law/337AC0000000139)

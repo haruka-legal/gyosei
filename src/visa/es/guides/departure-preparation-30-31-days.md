@@ -50,7 +50,7 @@ Si se le ha concedido un período de estancia superior a 30 días y presenta una
 
 <h2 id="30">Si le concedieron 30 días</h2>
 
-La legislación no establece una prohibición general de presentar una nueva solicitud, pero el período especial no se aplica. Si no ha recibido un nuevo permiso a más tardar en la fecha de vencimiento, deberá salir de Japón a más tardar en esa fecha, salvo que tenga otro fundamento legal para quedarse.
+La legislación no establece una prohibición general de presentar una nueva solicitud, pero el período especial no se aplica. Si llega la fecha de vencimiento sin haber obtenido una nueva autorización, deberá salir de Japón ese mismo día como máximo, salvo que tenga otro fundamento legal para quedarse. En la práctica, presentar una nueva solicitud desde Japón puede resultar difícil, por lo que conviene consultar previamente con la oficina de inmigración.
 
 Si presentar una nueva solicitud desde Japón es difícil, otra opción puede ser salir de Japón y solicitar un Certificado de Elegibilidad (COE) a través de un representante autorizado en Japón, como su futuro empleador o un familiar que reúna los requisitos. Sin embargo, según el motivo de la denegación anterior, esta nueva solicitud también podría ser denegada. La expedición del COE no garantiza la concesión de la visa ni la autorización de entrada en Japón.
 
@@ -63,7 +63,7 @@ Sin embargo, durante el período especial su estatus sigue siendo Actividades De
 <h2 id="reapply">Cómo presentar una nueva solicitud</h2>
 
 - **Debe solicitar un cambio de estatus, no una prórroga** Para pasar de Actividades Designadas para preparar la salida a su estatus anterior u otro estatus, debe presentar una solicitud de cambio de estatus de residencia.
-- **Consultar antes con inmigración** Antes de presentar la solicitud, es importante explicar su situación al departamento de inmigración encargado de examinar las solicitudes y confirmar el trámite.
+- **Consultar antes con inmigración** Antes de presentar la solicitud, es importante explicar su situación al departamento de inmigración encargado de examinar las solicitudes y confirmar el trámite. Por ejemplo, la Oficina Regional de Inmigración de Tokio pide a quienes solicitan el cambio desde Actividades Designadas para preparar la salida que consulten con su departamento de examen, a más tardar el día anterior a presentar la solicitud mediante su sistema de reserva.
 - **No es posible presentar la solicitud en línea** Las personas con el estatus de Actividades Designadas para preparar su salida de Japón no pueden utilizar el sistema de solicitudes de residencia en línea. Consulte con antelación en la oficina de inmigración cómo presentar la solicitud.
 - **Comprobar si dispone de tiempo suficiente** Aunque sea posible subsanar los problemas que motivaron la denegación, es posible que no logre reunir los documentos necesarios antes de la fecha de vencimiento.
 
@@ -75,7 +75,7 @@ Si su período de estancia es de tres meses o menos, no se expide una nueva tarj
 
 **Por lo general, no puede trabajar**
 
-Por lo general, no se permite trabajar con Actividades Designadas para preparar la salida. No puede seguir trabajando solo porque su estatus anterior lo permitía o porque antes tenía permiso para realizar actividades no previstas en su estatus de residencia. Compruebe en el documento de designación de actividades las actividades que tiene permitidas.
+Por lo general, no se permite trabajar con Actividades Designadas para preparar la salida. No puede seguir trabajando solo porque su estatus anterior lo permitía o porque antes tenía permiso para realizar actividades no previstas en su estatus de residencia. Consulte en el documento de designación qué actividades tiene autorizadas.
 
 <h2 id="todo">Qué hacer antes de salir de Japón</h2>
 
@@ -97,7 +97,7 @@ Revisamos sus circunstancias y le explicamos la viabilidad de presentar una nuev
 
 Cuando se ponga en contacto con nosotros, indíquenos su estatus de residencia, su fecha de vencimiento actual y el período de estancia concedido (30 o 31 días), el tipo de solicitud, la fecha de la denegación y el motivo de la denegación (si lo sabe).
 
-El primer contacto y la solicitud de presupuesto son gratuitos. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Dado que el tiempo disponible puede ser limitado, le recomendamos ponerse en contacto con nosotros cuanto antes. Nuestros servicios no garantizan la aprobación del estatus de residencia.
+Solicitar información sobre nuestros servicios o pedir un presupuesto es gratuito. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Dado que el tiempo disponible puede ser limitado, le recomendamos ponerse en contacto con nosotros cuanto antes. Nuestros servicios no garantizan la aprobación del estatus de residencia.
 
 Lo importante es comprobar su nueva fecha de vencimiento y si tiene 30 o 31 días, y decidir cuanto antes si presentará una nueva solicitud mientras prepara su salida.<br>
 HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de una denegación y prepara los documentos de solicitud. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
@@ -107,4 +107,5 @@ HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de un
 - [Solicitud de cambio de estatus de residencia — Agencia de Servicios de Inmigración de Japón](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
 - [Devolución de la tarjeta de residencia — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00020.html)
 - [Preguntas y respuestas sobre las solicitudes en línea — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/online/online-QA.html)
-- [Ley de Control de Inmigración y Reconocimiento de Refugiados (arts. 19, 19-3, 19-14, 19-15, 20 y 24) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/326CO0000000319)
+- [Solicitudes que requieren consulta previa con el departamento de examen (sistema de reserva de solicitudes) — Oficina Regional de Inmigración de Tokio (en japonés)](https://www.moj.go.jp/isa/about/region/tokyo/shinsei_yoyaku.html)
+- [Ley de Control de Inmigración y Reconocimiento de Refugiados (arts. 5, 7-2, 19, 19-3, 19-14, 19-15, 20, 21 y 24) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/326CO0000000319)

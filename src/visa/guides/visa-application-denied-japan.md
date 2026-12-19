@@ -62,7 +62,7 @@ A denial does not automatically invalidate your existing status of residence. Yo
 
 If you were granted a period of stay of more than 30 days and applied for an extension or change by the expiry date, but no decision was made by that date, you can stay in Japan during the [special period](/visa/guides/residence-status-expiring/#special-period). During the special period, you can continue the activities permitted under your original status. The special period lasts until a decision is made on your application or until the end of the day two months after your original expiry date, whichever comes first.
 
-When a denial is issued, the special period ends at that point. Immigration may guide you through a change to the "Designated Activities" status for departure preparation. This change is not always granted.
+Once the denial takes effect, any remaining special period ends. Immigration may guide you through a change to the "Designated Activities" status for departure preparation. This change is not always granted.
 
 If your status is changed to Designated Activities for departure preparation, note the following:
 
@@ -80,8 +80,8 @@ For the difference between 30 and 31 days and what to do during the departure pr
 
 <h2 id="reapply">Reapplying: what matters</h2>
 
-- **Understand the reason for the denial accurately** The appropriate next steps depend on whether documents or explanations were insufficient, whether you do not meet the requirements, or whether there was a problem with your immigration history.
-- **Address the reason for the denial** You need to respond to the reason, for example by adding missing documents or revising your explanation. If you reapply without adequately addressing the reasons for the denial, you may be denied again.
+- **Identify the exact reason for the denial** The appropriate next steps depend on whether documents or explanations were insufficient, whether you do not meet the requirements, or whether there was a problem with your immigration history.
+- **Address the reason for the denial** You need to address the reasons for the denial, for example by submitting missing documents or revising your explanation. If you reapply without adequately addressing the reasons for the denial, you may be denied again.
 - **Review your previous application** Immigration keeps a record of your previous application. If your previous explanation contained an error, or your circumstances have changed since then, accurately explain the reasons and relevant circumstances.
 - **Consider the time you need** Even if you can address the reason, you may not be able to gather the necessary documents before your expiry date.
 - **If reapplying is difficult, consider other options** Consider whether you meet the requirements for a different status, whether you can apply again at a later time, or whether a Certificate of Eligibility can be applied for after you leave Japan.
@@ -102,7 +102,7 @@ If your Certificate of Eligibility (COE) is not issued, first check the notice o
 
 If the applicant is outside Japan, there is no expiry date in Japan to worry about while preparing to reapply. If the applicant is in Japan, applying for a Certificate of Eligibility does not extend their current period of stay.
 
-A COE not being issued is different from a visa refusal by a Japanese embassy or consulate. The two involve separate procedures. This guide covers the non-issuance of a Certificate of Eligibility by immigration.
+Non-issuance of a COE is different from a visa refusal by a Japanese embassy or consulate. The two involve separate procedures. This guide covers the non-issuance of a Certificate of Eligibility by immigration.
 
 <h2 id="caution">What to be careful about after a denial</h2>
 
@@ -121,7 +121,7 @@ When you contact us, please let us know the following. If you are unsure about a
 
 - The country you are currently in
 - Your current status of residence and expiry date (if you are in Japan)
-- The type of application that was refused, and the date
+- The type of application and the date of refusal
 - The reason for the denial or non-issuance (if known)
 
 Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of our services and the applicable fees in advance. Consultations in English and Spanish are available by email or chat. Consultations in Japanese are also available by video call. As your time may be limited, we recommend contacting us as early as possible. Our support does not guarantee the approval of a status of residence or the issuance of a Certificate of Eligibility.
@@ -135,7 +135,7 @@ HARUKA Gyoseishoshi Office helps you consider reapplying after a denial and prep
 - [Application for Change of Status of Residence — Immigration Services Agency of Japan](https://www.moj.go.jp/isa/applications/procedures/16-2.html)
 - [Application for Certificate of Eligibility — Immigration Services Agency of Japan](https://www.moj.go.jp/isa/applications/procedures/16-1.html)
 - [Examples of denied extension and change applications — Immigration Services Agency of Japan (in Japanese)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan66.html)
-- [Immigration Control and Refugee Recognition Act (Articles 19, 19-3, 20, 21 and 24) — e-Gov (in Japanese)](https://laws.e-gov.go.jp/law/326CO0000000319)
+- [Immigration Control and Refugee Recognition Act (Articles 5, 7-2, 19, 19-3, 19-14, 19-15, 20, 21, 22-4, 24 and 70) — e-Gov (in Japanese)](https://laws.e-gov.go.jp/law/326CO0000000319)
 - [Administrative Procedure Act (Article 3(1)(x)) — e-Gov (in Japanese)](https://laws.e-gov.go.jp/law/405AC0000000088)
 - [Administrative Complaint Review Act (Article 7(1)(x)) — e-Gov (in Japanese)](https://laws.e-gov.go.jp/law/426AC0000000068)
 - [Administrative Case Litigation Act (Articles 14 and 25) — e-Gov (in Japanese)](https://laws.e-gov.go.jp/law/337AC0000000139)
