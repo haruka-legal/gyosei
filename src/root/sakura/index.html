@@ -21,16 +21,52 @@ a{color:#641F36}a:hover{color:#211F20}
 </style>
 <style>
 html{scroll-behavior:smooth}img{max-width:100%}
-@media (max-width:700px){#seasons>div:last-child{grid-template-columns:1fr 1fr!important;gap:16px!important}#seasons figcaption p:last-child{font-size:18px!important}
- h1{font-size:44px!important}
- h2{font-size:32px!important}
- header{padding:24px 20px!important}
- header nav{gap:14px 20px!important;font-size:11px!important}
- section[id]{padding-left:20px!important;padding-right:20px!important}
- section > div{padding-left:20px!important;padding-right:20px!important}
- #top > div{padding-top:72px!important;padding-bottom:96px!important}
- article > div{padding:32px 24px 36px!important}
- section[style*="flex"]{gap:32px!important;padding-bottom:96px!important}
+@media (max-width:700px){
+ /* header: compact */
+ header{padding:16px 22px 14px!important;gap:10px!important}
+ header>a{font-size:16px!important}
+ header nav{gap:6px 18px!important;font-size:11.5px!important;letter-spacing:.12em!important}
+ header nav a[href="#inquiry"]{padding:4px 0 1px!important}
+ /* first view */
+ #top>img{aspect-ratio:3/2!important}
+ #top>div{padding:32px 22px 0!important}
+ #top>div>p:first-child{margin:0 0 14px!important}
+ h1{font-size:44px!important;margin:0 0 16px!important}
+ /* section rhythm: 72px between sections, 22px sides */
+ #seasons{padding:72px 22px 0!important}
+ #seasons>div:first-child{margin:0 auto 32px!important}
+ #seasons>div:first-child>p:first-child{margin:0 0 14px!important}
+ #seasons h2{font-size:32px!important;margin:0 0 16px!important}
+ #seasons>div:last-child{grid-template-columns:1fr 1fr!important;gap:24px 14px!important}
+ #seasons figcaption{padding-top:10px!important}
+ #seasons figcaption p:first-child{margin:0 0 4px!important}
+ #seasons figcaption p:last-child{font-size:18px!important}
+ #worlds{padding:72px 22px!important}
+ #worlds h2{font-size:28px!important;margin:0 0 28px!important}
+ #worlds>div{gap:24px!important}
+ #worlds article>div{padding:22px 22px 24px!important}
+ #worlds article p:first-child{margin:0 0 10px!important}
+ #worlds article h3{font-size:34px!important;margin:0 0 12px!important}
+ #worlds article p:nth-of-type(2){margin:0 0 16px!important}
+ #worlds article a{padding:4px 0 2px!important}
+ #services,#process,#journal{padding:0 22px 72px!important}
+ #journal>div{margin:0 0 24px!important}
+ #journal h2{font-size:28px!important}
+ #journal h3{font-size:24px!important}
+ #services h2,#process h2{font-size:28px!important;margin:0 0 24px!important}
+ #services>div,#process>ol{gap:28px!important}
+ #services>div>div{padding-top:20px!important}
+ #services>div>div>p:first-child{margin:0 0 6px!important}
+ #services h3{font-size:24px!important;margin:0 0 8px!important}
+ #process li{padding-top:18px!important}
+ #process li>p:first-child{margin:0 0 6px!important}
+ #about{padding:0 22px 72px!important}
+ #about>p:first-child{margin:0 0 16px!important}
+ #about>p:nth-child(2){font-size:24px!important;margin:0 0 20px!important}
+ #inquiry>div{padding:72px 22px!important}
+ #inquiry h2{font-size:36px!important;margin:0 0 16px!important}
+ #inquiry>div>p:nth-of-type(1){margin:0 0 32px!important}
+ footer{padding:32px 22px 40px!important}
 }
 </style>
 </head>
@@ -43,6 +79,7 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <a href="#worlds" style="color: #211F20; text-decoration: none">TWO WORLDS</a>
 <a href="#services" style="color: #211F20; text-decoration: none">SERVICES</a>
 <a href="#process" style="color: #211F20; text-decoration: none">PROCESS</a>
+<a href="#journal" style="color: #211F20; text-decoration: none">JOURNAL</a>
 <a href="#about" style="color: #211F20; text-decoration: none">ABOUT</a>
 <a href="#inquiry" style="color: #641F36; text-decoration: none; border-bottom: 1px solid #641F36; padding: 12px 0 2px">PRIVATE INQUIRY</a>
 </nav>
@@ -143,6 +180,19 @@ html{scroll-behavior:smooth}img{max-width:100%}
 <p style="margin: 0; color: #4A4446; font-size: 14px">If you wish, we handle the filings and applications that follow.</p>
 </li>
 </ol>
+</section>
+
+<section id="journal" style="max-width: 1200px; margin: 0 auto; padding: 0 32px 200px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px; margin: 0 0 64px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 28px; letter-spacing: 0.06em">Journal</h2>
+<a href="/sakura/journal/" style="font-size: 12px; letter-spacing: 0.16em; color: #641F36; text-decoration: none; border-bottom: 1px solid #641F36; padding: 12px 0 2px">ALL ARTICLES</a>
+</div>
+<a href="/sakura/journal/us-long-stay/" style="display: block; max-width: 760px; border-top: 1px solid #DDD5CB; padding-top: 28px; color: #211F20; text-decoration: none">
+<p style="margin: 0 0 12px; font-size: 12px; letter-spacing: 0.2em; color: #641F36">LONG STAY · UNITED STATES</p>
+<h3 style="margin: 0 0 14px; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.25">How Long Can Americans Stay in Japan? Long-Stay Visa Requirements for Up to One Year</h3>
+<p style="margin: 0 0 20px; color: #4A4446; font-size: 14px">Beyond the 90-day visa-free stay: who qualifies for the Long Stay program, how to apply and what to know before you plan several months in Japan.</p>
+<span style="font-size: 12px; letter-spacing: 0.16em; color: #641F36; border-bottom: 1px solid #641F36; padding-bottom: 2px">READ THE ARTICLE</span>
+</a>
 </section>
 
 <section id="about" style="max-width: 640px; margin: 0 auto; padding: 0 32px 200px; text-align: center">
