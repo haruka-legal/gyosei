@@ -125,4 +125,5 @@ altUrls:
 
 - [「技術・人文知識・国際業務」の在留資格の明確化等について（令和8年4月改定。別紙1 実務研修、別紙3 事例、別紙4 言語能力を用いる対人業務〔令和8年10月更新〕）｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan69.html)
 - [就労資格証明書交付申請｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/procedures/16-9.html)
+- [在留資格の取消し（入管法第22条の4）｜出入国在留管理庁](https://www.moj.go.jp/isa/applications/procedures/torikeshi_00002.html)
 - [出入国管理及び難民認定法（別表第一の二・第19条・第19条の2・第21条・第22条の4・第70条・第73条）｜e-Gov法令検索](https://laws.e-gov.go.jp/law/326CO0000000319)
