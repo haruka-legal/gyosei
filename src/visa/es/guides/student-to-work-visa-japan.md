@@ -82,7 +82,7 @@ En el caso de Ingeniero/especialista en humanidades/servicios internacionales, e
 Para los graduados universitarios, la relación entre su carrera y su trabajo se evalúa de forma relativamente flexible. Los graduados de escuelas de formación profesional (senmon gakko), por regla general, deben tener el título de "senmonshi" (que se otorga al completar un programa reconocido de dos años o más) o de "kodo senmonshi" (que se otorga al completar un programa reconocido de cuatro años). Puede comprobarlo en su diploma. Además, la relación entre lo que estudiaron y su trabajo se evalúa de forma más estricta (en algunos programas certificados por el Gobierno se evalúa de forma más flexible).
 
 **Si el trabajo requiere conocimientos o competencias especializadas**<br>
-Este estatus cubre trabajos que requieren conocimientos o competencias especializadas, o trabajos que requieren una forma de pensar o una sensibilidad propias de una cultura extranjera (como la interpretación y la traducción). No cubre trabajos que consisten principalmente en tareas sencillas, como el trabajo en una línea de producción o la caja y la reposición en una tienda.
+Este estatus cubre trabajos que requieren conocimientos o competencias especializadas, o trabajos que requieren una forma de pensar o una sensibilidad propias de una cultura extranjera (como la interpretación y la traducción). No cubre [trabajos que consisten principalmente en tareas sencillas](/visa/es/guides/job-matches-visa-japan/), como el trabajo en una línea de producción o la caja y la reposición en una tienda.
 
 **Su salario**<br>
 Debe recibir un salario (remuneración) igual o superior al que recibiría una persona japonesa por el mismo trabajo.

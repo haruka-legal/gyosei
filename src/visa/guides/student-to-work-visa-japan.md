@@ -82,7 +82,7 @@ For Engineer/Specialist in Humanities/International Services, the status most of
 For university graduates, the connection between your major and your job is assessed relatively flexibly. Graduates of vocational schools (senmon gakko) generally need to hold the title of "senmonshi" (awarded on completing an approved program of two years or more) or "kodo senmonshi" (awarded on completing an approved four-year program). You can check this on your diploma. The connection between what you studied and your job is assessed more strictly (it is assessed more flexibly for some programs certified by the government).
 
 **Whether your job requires specialized knowledge or skills**<br>
-This status covers work that requires specialized knowledge or skills, or work that requires a way of thinking or sensitivity rooted in a foreign culture (such as interpreting and translation). Jobs that mainly involve simple tasks, such as factory line work or working the register and stocking shelves in a store, are not covered.
+This status covers work that requires specialized knowledge or skills, or work that requires a way of thinking or sensitivity rooted in a foreign culture (such as interpreting and translation). [Jobs that mainly involve simple tasks](/visa/guides/job-matches-visa-japan/), such as factory line work or working the register and stocking shelves in a store, are not covered.
 
 **Your salary**<br>
 You must receive a salary (remuneration) at least equal to what a Japanese national would receive for the same work.
