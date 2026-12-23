@@ -8,6 +8,13 @@ seoDescription: "La diferencia entre 30 y 31 días de preparación de salida en 
 date: 2026-12-19
 tags: ["refusal", "departure-preparation", "special-period", "designated-activities", "status-of-residence"]
 excerptText: "Que el período de preparación de salida sea de 30 o 31 días determina si puede aplicarse el período especial si presenta una nueva solicitud. Le explicamos la diferencia y qué hacer antes de salir."
+faq:
+  - q: "¿Qué diferencia hay entre 30 y 31 días de preparación para la salida?"
+    a: "Con 31 días, puede aplicarse el período especial si vuelve a presentar la solicitud antes de la fecha de vencimiento y no se ha tomado una decisión en esa fecha. Con 30 días o menos, la ley no permite aplicar el período especial."
+  - q: "¿Puedo trabajar durante el período de preparación para la salida?"
+    a: "Por lo general, no. Es igual tanto si le concedieron 30 días como 31 días."
+  - q: "¿Cómo vuelvo a solicitar desde el estatus de preparación para la salida?"
+    a: "Debe presentar una Solicitud de Cambio de Estatus de Residencia, no una prórroga. La aprobación no está garantizada y, si vuelve a solicitar sin resolver el motivo de la denegación anterior, puede ser denegada de nuevo."
 altUrls:
   en: /guides/departure-preparation-30-31-days/
   es: /es/guides/departure-preparation-30-31-days/

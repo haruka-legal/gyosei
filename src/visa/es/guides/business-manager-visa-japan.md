@@ -9,6 +9,13 @@ date: 2026-12-13
 updated: 2026-12-18
 tags: ["business-manager", "start-business", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "Los requisitos del estatus de residencia de Gestión Empresarial en Japón y el orden para constituir la empresa y presentar la solicitud desde el extranjero."
+faq:
+  - q: "¿Cuáles son los requisitos principales de la visa de Gestión Empresarial desde octubre de 2025?"
+    a: "En principio: un negocio de ¥30 millones o más, al menos un empleado a tiempo completo con un estatus que cumpla las condiciones, un nivel de japonés equivalente al B2 del MCER por parte del solicitante o de un empleado a tiempo completo, al menos 3 años de experiencia en gestión o un título relacionado, un plan de negocio revisado por un profesional cualificado y una oficina en Japón."
+  - q: "¿Puedo usar mi casa como oficina?"
+    a: "En principio, no. Necesita una oficina en Japón para gestionar el negocio, y en principio no se acepta usar su vivienda como oficina."
+  - q: "¿Basta con invertir dinero o figurar como director?"
+    a: "No. Debe participar realmente en la gestión o administración del negocio, por ejemplo tomando las decisiones importantes y dirigiendo sus operaciones."
 altUrls:
   en: /guides/business-manager-visa-japan/
   es: /es/guides/business-manager-visa-japan/

@@ -9,6 +9,13 @@ date: 2026-12-13
 updated: 2026-12-18
 tags: ["business-manager", "start-business", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "The requirements for Japan's Business Manager status of residence, and the order in which to set up a company and apply while you are still abroad."
+faq:
+  - q: "What are the main requirements for the Business Manager visa since October 2025?"
+    a: "In principle: a business scale of ¥30 million or more, at least one full-time employee with a qualifying status, Japanese ability equivalent to CEFR B2 held by the applicant or a full-time employee, at least 3 years of management experience or a relevant degree, a business plan reviewed by a qualified professional, and an office in Japan."
+  - q: "Can I use my home as the office?"
+    a: "In principle, no. You need an office for running the business in Japan, and using your home as the office is, in principle, not accepted."
+  - q: "Is investing money or being listed as a director enough?"
+    a: "No. You must actually take part in running or managing the business, for example by making key decisions and directing its operations."
 altUrls:
   en: /guides/business-manager-visa-japan/
   es: /es/guides/business-manager-visa-japan/

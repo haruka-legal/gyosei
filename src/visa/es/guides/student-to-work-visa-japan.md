@@ -9,6 +9,13 @@ date: 2026-11-30
 updated: 2026-12-18
 tags: ["students", "status-of-residence", "work"]
 excerptText: "Si empieza a trabajar en abril, solicite el cambio entre el 1 de diciembre y finales de enero. Qué confirmar con la empresa, qué revisar si le preocupa la aprobación y qué tener en cuenta después de graduarse."
+faq:
+  - q: "¿Cuándo debo solicitar el cambio de visa de estudiante a visa de trabajo para empezar en abril?"
+    a: "Entre el 1 de diciembre y finales de enero. No es un plazo legal, y presentarla en ese período no garantiza la aprobación antes de la fecha de inicio, así que empiece a prepararse pronto."
+  - q: "¿Puedo empezar a trabajar antes de que se apruebe el cambio de estatus?"
+    a: "No. No puede empezar a trabajar como empleado para su nuevo empleador hasta recibir la aprobación. Si no llega antes de la fecha de inicio, pida a su empleador que la cambie."
+  - q: "¿Puedo presentar la solicitud antes de graduarme?"
+    a: "Sí. Puede presentarla antes de graduarse con un certificado de graduación prevista u otro documento similar. Por lo general, después de graduarse presenta el certificado de graduación y recibe su nueva tarjeta de residencia."
 altUrls:
   en: /guides/student-to-work-visa-japan/
   es: /es/guides/student-to-work-visa-japan/

@@ -9,6 +9,13 @@ date: 2026-12-08
 updated: 2026-12-18
 tags: ["spouse-visa", "family", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "If you are married to a Japanese national or permanent resident, you can apply for a spouse status of residence. Eligibility, the application process, required documents and what you need to know after approval."
+faq:
+  - q: "Can I work with a spouse visa in Japan?"
+    a: "Yes. Neither Spouse or Child of Japanese National nor Spouse or Child of Permanent Resident imposes immigration-related employment restrictions. You can work as an employee, work part-time or start your own business."
+  - q: "Can I apply for a spouse visa if we are only engaged?"
+    a: "No. Your marriage must be legally valid before you apply. You cannot apply as a spouse if you are only engaged or in an unmarried partnership."
+  - q: "Does marrying a permanent resident make me a permanent resident?"
+    a: "No. Obtaining the Spouse or Child of Permanent Resident status does not make you a permanent resident. You need to submit a separate application for permanent residence."
 altUrls:
   en: /guides/spouse-visa-japan/
   es: /es/guides/spouse-visa-japan/

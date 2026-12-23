@@ -9,6 +9,13 @@ date: 2026-11-30
 updated: 2026-12-18
 tags: ["students", "status-of-residence", "work"]
 excerptText: "For an April start, apply between December 1 and the end of January. What to confirm with your future employer, points to check if you are worried about approval, and what to watch out for after graduation."
+faq:
+  - q: "When should I apply to change from a student visa to a work visa for an April start?"
+    a: "Between December 1 and the end of January. This is not a legal deadline, and applying within it does not guarantee approval by your start date, so start preparing early."
+  - q: "Can I start working before my change of status is approved?"
+    a: "No. You cannot start working for your new employer as an employee until you receive approval. If approval does not come by your start date, ask your employer to adjust it."
+  - q: "Can I apply before I graduate?"
+    a: "Yes. You can apply before graduation using a certificate of expected graduation or similar documents. As a rule, you then submit your graduation certificate after graduating and receive your new residence card."
 altUrls:
   en: /guides/student-to-work-visa-japan/
   es: /es/guides/student-to-work-visa-japan/

@@ -9,6 +9,13 @@ date: 2026-11-16
 updated: 2026-11-26
 tags: ["parents", "family", "designated-activities", "status-of-residence"]
 excerptText: "Japan has no general status of residence for bringing your parents to live with you. Learn the rules for parents of Highly Skilled Professionals and the exceptional treatment of elderly parents."
+faq:
+  - q: "Can I bring my parents to Japan on a Dependent visa?"
+    a: "No. Parents are not eligible for the Dependent status, even if you are a permanent resident or the spouse of a Japanese national. Japan has no generally available status of residence for bringing your parents to live with you."
+  - q: "Can Highly Skilled Professionals bring their parents to Japan?"
+    a: "Yes, under certain conditions, under Designated Activities status: to care for a child under seven or to support a pregnancy, with a household income of at least ¥8 million a year, and the parent must live with the Highly Skilled Professional."
+  - q: "Can my parents visit me in Japan for a short time?"
+    a: "For short visits, your parents may be able to come to Japan under the Temporary Visitor status."
 altUrls:
   en: /guides/bringing-parents-to-japan/
   es: /es/guides/bringing-parents-to-japan/

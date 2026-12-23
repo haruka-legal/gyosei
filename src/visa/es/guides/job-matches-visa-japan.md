@@ -8,6 +8,13 @@ seoDescription: "¿Trabajo en fábrica o tienda con la visa de Ingeniero / Espec
 date: 2026-12-23
 tags: ["work", "status-of-residence", "engineer-humanities", "extension-of-stay"]
 excerptText: "Con el estatus de Ingeniero / Especialista en Humanidades / Servicios Internacionales, su trabajo principal debe requerir conocimientos especializados o competencias profesionales. Le explicamos cómo valorar las tareas operativas y cómo comprobar su situación."
+faq:
+  - q: "¿Puedo trabajar en una fábrica o una tienda con el estatus de Ingeniero/Especialista en Humanidades/Servicios Internacionales?"
+    a: "Si el trabajo operativo o manual rutinario, como el montaje en línea, la atención al cliente, la caja o la clasificación de mercancías, se convierte en la parte principal de su trabajo, puede considerarse fuera de su estatus. Trabajar en una fábrica o una tienda no es un problema en sí mismo si su trabajo principal requiere conocimientos o habilidades especializados."
+  - q: "¿Mi cargo decide si mi trabajo cumple los requisitos?"
+    a: "No. Lo que importa es su trabajo real y los conocimientos y habilidades que requiere, no su cargo ni el puesto que figura en su contrato."
+  - q: "¿Cuándo debo comprobar si mi trabajo corresponde a mi estatus?"
+    a: "Lo antes posible. No espere hasta la próxima renovación."
 altUrls:
   en: /guides/job-matches-visa-japan/
   es: /es/guides/job-matches-visa-japan/

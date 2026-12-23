@@ -8,6 +8,13 @@ seoDescription: "The difference between a 30-day and 31-day departure preparatio
 date: 2026-12-19
 tags: ["refusal", "departure-preparation", "special-period", "designated-activities", "status-of-residence"]
 excerptText: "Whether your departure preparation period is 30 or 31 days determines whether the special period can apply if you reapply. Here is the difference and what to do before you leave."
+faq:
+  - q: "What is the difference between 30 days and 31 days of departure preparation?"
+    a: "With 31 days, the special period can apply if you reapply by the expiry date and no decision has been made by that date. With 30 days or less, the special period does not apply by law."
+  - q: "Can I work during the departure preparation period?"
+    a: "Generally, no. This is the same whether you were granted 30 days or 31 days."
+  - q: "How do I reapply from departure preparation status?"
+    a: "You file an Application for Change of Status of Residence, not an extension. Approval is not guaranteed, and if you reapply without addressing the reason for the previous denial, you may be denied again."
 altUrls:
   en: /guides/departure-preparation-30-31-days/
   es: /es/guides/departure-preparation-30-31-days/

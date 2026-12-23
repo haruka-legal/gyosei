@@ -9,6 +9,13 @@ date: 2026-11-16
 updated: 2026-11-26
 tags: ["parents", "family", "designated-activities", "status-of-residence"]
 excerptText: "Japón no cuenta con un estatus de residencia general para traer a sus padres a vivir con usted. Conozca las condiciones para los padres de profesionales altamente calificados y los casos excepcionales de padres de edad avanzada."
+faq:
+  - q: "¿Puedo traer a mis padres a Japón con una visa de Dependiente?"
+    a: "No. Los padres no pueden obtener el estatus de Dependiente, aunque usted sea residente permanente o cónyuge de un nacional japonés. Japón no tiene un estatus de residencia de aplicación general para traer a sus padres a vivir con usted."
+  - q: "¿Los Profesionales Altamente Calificados pueden traer a sus padres?"
+    a: "Sí, con ciertas condiciones y con el estatus de Actividades Designadas: para cuidar a un hijo menor de siete años o apoyar durante un embarazo, con ingresos del hogar de al menos ¥8 millones al año, y el padre o la madre debe vivir con el Profesional Altamente Calificado."
+  - q: "¿Mis padres pueden visitarme en Japón por poco tiempo?"
+    a: "Para visitas cortas, es posible que sus padres puedan venir a Japón con el estatus de Visitante Temporal."
 altUrls:
   en: /guides/bringing-parents-to-japan/
   es: /es/guides/bringing-parents-to-japan/

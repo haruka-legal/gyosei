@@ -9,6 +9,13 @@ date: 2026-11-15
 updated: 2026-11-26
 tags: ["re-entry-permit", "status-of-residence", "travel"]
 excerptText: "La diferencia entre el permiso especial de reingreso y el permiso de reingreso al salir de Japón de viaje o para visitar su país, y qué hacer si no puede volver a tiempo."
+faq:
+  - q: "¿Necesito un permiso de reingreso para viajar al extranjero desde Japón?"
+    a: "Si regresa dentro de un año desde la salida, puede usar el permiso especial de reingreso indicando su intención al salir (dos años para los residentes permanentes especiales). Si piensa estar fuera más de un año, obtenga un permiso de reingreso de inmigración antes de salir (hasta 5 años)."
+  - q: "¿Qué pasa si no regreso antes del plazo?"
+    a: "Pierde su estatus de residencia. Esto también se aplica a los residentes permanentes. El plazo del permiso especial de reingreso no se puede prorrogar mientras está en el extranjero."
+  - q: "¿Quién no puede usar el permiso especial de reingreso?"
+    a: "Las personas con un período de estancia de 3 meses o menos, las personas con estatus de Visitante Temporal y las personas designadas por inmigración, como aquellas cuyo estatus de residencia está en proceso de revocación."
 altUrls:
   en: /guides/re-entry-permit-japan/
   es: /es/guides/re-entry-permit-japan/

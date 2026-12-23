@@ -8,6 +8,13 @@ seoDescription: "If your visa extension or change of status is denied in Japan: 
 date: 2026-12-19
 tags: ["refusal", "extension-of-stay", "change-of-status", "special-period", "status-of-residence"]
 excerptText: "If your extension or change of status is denied, first check your current status, expiry date and the reason for the denial. Here is what to know about staying, reapplying and the 30/31-day departure period."
+faq:
+  - q: "Can I stay in Japan after my visa renewal or change of status is denied?"
+    a: "If your original period of stay has not yet expired, you can generally stay until that date. If it has already expired, you may be allowed to change to Designated Activities for departure preparation. Check your new expiry date and prepare to leave while you consider reapplying."
+  - q: "Can I ask immigration why my application was denied?"
+    a: "Yes, you can ask immigration to explain the reason. However, not every detail of the review will necessarily be disclosed, so record the explanation as accurately as you can."
+  - q: "Does being asked to come to the immigration office mean my application was denied?"
+    a: "Not necessarily. Check the notice and follow immigration's instructions."
 altUrls:
   en: /guides/visa-application-denied-japan/
   es: /es/guides/visa-application-denied-japan/

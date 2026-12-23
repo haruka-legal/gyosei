@@ -9,6 +9,13 @@ date: 2026-12-08
 updated: 2026-12-18
 tags: ["spouse-visa", "family", "status-of-residence", "certificate-of-eligibility"]
 excerptText: "Si está casado con una persona de nacionalidad japonesa o con un residente permanente, puede solicitar el estatus de residencia de cónyuge. Requisitos, procedimiento, documentos y qué saber una vez concedido."
+faq:
+  - q: "¿Puedo trabajar con una visa de cónyuge en Japón?"
+    a: "Sí. Ni Cónyuge o Hijo de Nacional Japonés ni Cónyuge o Hijo de Residente Permanente tienen restricciones laborales en materia de inmigración. Puede trabajar como empleado, a tiempo parcial o iniciar su propio negocio."
+  - q: "¿Puedo solicitar la visa de cónyuge si solo estamos comprometidos?"
+    a: "No. Su matrimonio debe ser legalmente válido antes de presentar la solicitud. No puede solicitarla como cónyuge si solo están comprometidos o son pareja de hecho."
+  - q: "¿Casarme con un residente permanente me convierte en residente permanente?"
+    a: "No. Obtener el estatus de Cónyuge o Hijo de Residente Permanente no le convierte en residente permanente. Debe presentar una solicitud aparte de residencia permanente."
 altUrls:
   en: /guides/spouse-visa-japan/
   es: /es/guides/spouse-visa-japan/
