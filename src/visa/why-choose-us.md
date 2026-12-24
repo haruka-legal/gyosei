@@ -22,7 +22,7 @@ We listen to your situation and goals, and propose the approach that suits you.
 <h2 id="features">Our five commitments</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">Personalized support</p><p>We learn about your current situation and future plans, and work through the options with you. We do not force your case into a fixed template.</p></li>
+<li><p class="gs-check-q">Support tailored to your circumstances</p><p>We learn about your current situation and future plans, and work through the options with you. Even for uncommon or complicated cases, we do not force your case into a fixed template — we research what is needed and then explain your options.</p></li>
 <li><p class="gs-check-q">Making the process easier for you</p><p>We organize document requests and questions whenever possible to minimize unnecessary back-and-forth. You confirm the key points in writing, and we proceed once you are satisfied.</p></li>
 <li><p class="gs-check-q">Honest and transparent advice</p><p>We explain not only your chances of approval but also possible issues and other options. We provide honest advice, including whether professional assistance is necessary. There is no pressure to hire us.</p></li>
 <li><p class="gs-check-q">Direct communication with our representative</p><p>From your first consultation until the process is complete, our representative gyoseishoshi is your point of contact. You will not need to explain your situation again from the beginning.</p></li>

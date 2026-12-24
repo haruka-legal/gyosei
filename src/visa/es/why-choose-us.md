@@ -22,7 +22,7 @@ Escuchamos su situación y sus objetivos, y le proponemos la forma de avanzar qu
 <h2 id="features">Nuestros cinco compromisos</h2>
 
 <ol class="gs-check">
-<li><p class="gs-check-q">Atención personalizada</p><p>Conocemos su situación actual y sus planes, y revisamos las opciones junto con usted. No encajamos su caso en un modelo fijo.</p></li>
+<li><p class="gs-check-q">Atención adaptada a sus circunstancias</p><p>Conocemos su situación actual y sus planes, y revisamos las opciones junto con usted. Aunque su caso sea poco común o complejo, no lo encajamos en un modelo fijo: investigamos lo necesario y le explicamos sus opciones.</p></li>
 <li><p class="gs-check-q">Facilitamos sus trámites</p><p>Siempre que sea posible, agrupamos las solicitudes de documentos y las preguntas para reducir los intercambios innecesarios. Usted confirma por escrito los puntos importantes y seguimos adelante cuando esté conforme.</p></li>
 <li><p class="gs-check-q">Transparencia sobre los riesgos</p><p>Le explicamos no solo sus posibilidades de aprobación, sino también los posibles problemas y otras alternativas. Le asesoramos con honestidad, incluso sobre si necesita asistencia profesional. No le presionamos para que nos contrate.</p></li>
 <li><p class="gs-check-q">Atención directa de nuestra representante</p><p>Desde la primera consulta hasta el final del trámite, nuestra gyoseishoshi representante es su persona de contacto. No tendrá que volver a explicar su situación desde el principio.</p></li>
