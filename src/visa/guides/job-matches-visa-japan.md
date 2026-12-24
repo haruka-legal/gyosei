@@ -8,13 +8,6 @@ seoDescription: "Doing factory or store work on an Engineer/Specialist in Humani
 date: 2026-12-23
 tags: ["work", "status-of-residence", "engineer-humanities", "extension-of-stay"]
 excerptText: "Under the Engineer/Specialist in Humanities/International Services status, your main work must require specialized knowledge or skills. Here is how to think about operational tasks and how to check your situation."
-faq:
-  - q: "Can I do factory or store work under the Engineer/Specialist in Humanities/International Services status?"
-    a: "If routine operational or manual work, such as line assembly, serving customers, register work or sorting goods, becomes the main part of your job, it may be judged to fall outside your status. Working at a factory or store is not a problem in itself if your main work requires specialized knowledge or skills."
-  - q: "Does my job title decide whether my work qualifies?"
-    a: "No. What matters is your actual work and the knowledge and skills it requires, not your title or the job title in your employment contract."
-  - q: "When should I check whether my job matches my status?"
-    a: "As early as possible. Do not wait until your next renewal."
 altUrls:
   en: /guides/job-matches-visa-japan/
   es: /es/guides/job-matches-visa-japan/

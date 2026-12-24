@@ -9,13 +9,6 @@ date: 2026-11-26
 updated: 2026-11-30
 tags: ["job-search", "status-of-residence", "work"]
 excerptText: "Cinco pasos para buscar trabajo en Japón: qué permite su estatus de residencia, los servicios públicos gratuitos de empleo y los trámites migratorios tras recibir una oferta."
-faq:
-  - q: "¿Su oficina puede buscarme trabajo en Japón?"
-    a: "No. En Japón, gestionar un negocio de colocación laboral generalmente requiere autorización del gobierno, y nuestra oficina no ofrece ese servicio. Cuando reciba una oferta de trabajo, podemos asesorarle sobre su estatus de residencia y ayudarle a preparar los documentos de la solicitud."
-  - q: "¿Cuántas horas pueden trabajar los estudiantes y los dependientes?"
-    a: "Con el permiso general para realizar actividades distintas a las permitidas, por lo general hasta 28 horas por semana, sumando las horas de todos los lugares de trabajo. Los estudiantes pueden trabajar hasta 8 horas al día solo durante las vacaciones largas establecidas por su escuela."
-  - q: "¿Dónde pueden buscar trabajo los residentes extranjeros en Japón?"
-    a: "Puede usar los servicios para extranjeros de Hello Work (el servicio público de empleo de Japón), el centro de carreras de su escuela o una agencia de colocación autorizada."
 altUrls:
   en: /guides/job-search-in-japan/
   es: /es/guides/job-search-in-japan/

@@ -32,19 +32,6 @@ isGuide: true
   ]
 }
 </script>
-{% if faq %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {% for item in faq %}
-    { "@type": "Question", "name": {{ item.q | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | dump | safe }} } }{% if not loop.last %},{% endif %}
-    {% endfor %}
-  ]
-}
-</script>
-{% endif %}
 {% endblock %}
 
 <article class="guide-article">
@@ -60,17 +47,6 @@ isGuide: true
       {{ content | safe }}
 <!--/search-body-->
     </div>
-    {% if faq %}
-    <section class="guide-faq" aria-labelledby="guide-faq-title">
-      <h2 id="guide-faq-title">{% if lang == 'en' %}Frequently asked questions{% elif lang == 'es' %}Preguntas frecuentes{% else %}よくある質問{% endif %}</h2>
-      {% for item in faq %}
-      <details class="guide-faq-item">
-        <summary>{{ item.q }}</summary>
-        <p>{{ item.a }}</p>
-      </details>
-      {% endfor %}
-    </section>
-    {% endif %}
     {% set cta = {
       en: { title: "Contact us", text: "Your initial inquiry and quote are free. Communication in English and Spanish is in writing — by chat (LINE, WhatsApp) or email through our contact form. Video consultations are available in Japanese. We generally reply within 24 hours.", form: "Contact form", formUrl: "/#info" },
       es: { title: "Contáctenos", text: "La consulta inicial y el presupuesto son gratuitos. La comunicación en inglés y español es por escrito: por chat (LINE, WhatsApp) o por correo electrónico mediante nuestro formulario. Las consultas por videollamada están disponibles en japonés. Por lo general, respondemos en 24 horas.", form: "Formulario de contacto", formUrl: "/es/#info" },

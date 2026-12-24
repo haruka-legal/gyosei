@@ -9,13 +9,6 @@ date: 2026-11-15
 updated: 2026-11-26
 tags: ["permanent-residency", "status-of-residence", "guideline-2026"]
 excerptText: "Los tres requisitos de la residencia permanente en Japón, la regla de los 10 años y sus excepciones, y qué cambia con las directrices revisadas en octubre de 2026."
-faq:
-  - q: "¿Cuáles son los requisitos para la residencia permanente en Japón?"
-    a: "Buena conducta, la capacidad de mantenerse de forma independiente y que su residencia permanente sea de interés para Japón. Los dos primeros no se aplican a los cónyuges e hijos de nacionales japoneses, residentes permanentes y residentes permanentes especiales."
-  - q: "¿Cuántos años debo vivir en Japón para la residencia permanente?"
-    a: "En principio, al menos 10 años de residencia continua, incluidos al menos 5 años con un estatus laboral o basado en la condición personal, y debe tener el período de estancia más largo disponible para su estatus actual."
-  - q: "¿Cuánto cuesta la tasa de la residencia permanente?"
-    a: "Para las solicitudes recibidas a partir del 1 de octubre de 2026, la tasa es, en principio, de ¥200,000."
 altUrls:
   en: /guides/permanent-residency-japan/
   es: /es/guides/permanent-residency-japan/

@@ -697,12 +697,3 @@ html[lang="es"] .fab-form span{font-size:8.5px}
   .as-pathway{padding:22px 18px}
 }
 
-/* ガイド記事末の「よくある質問」 */
-.guide-faq{margin:48px 0 8px}
-.guide-faq h2{font-size:1.25rem;margin:0 0 16px}
-.guide-faq-item{border-bottom:1px solid #e3e8ef;padding:4px 0}
-.guide-faq-item summary{cursor:pointer;list-style:none;padding:14px 32px 14px 0;font-weight:700;line-height:1.6;position:relative}
-.guide-faq-item summary::-webkit-details-marker{display:none}
-.guide-faq-item summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:1.2rem;color:var(--blue,#1f6fd1)}
-.guide-faq-item[open] summary::after{content:"−"}
-.guide-faq-item p{margin:0 0 16px;line-height:1.9}

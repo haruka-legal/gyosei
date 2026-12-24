@@ -9,13 +9,6 @@ date: 2026-11-14
 updated: 2026-11-26
 tags: ["extension-of-stay", "change-of-status", "special-period", "overstay", "status-of-residence"]
 excerptText: "If your period of stay is about to expire, the most important thing is to apply to immigration by the expiry date. This guide explains when you can apply, the special period, and what to do if your stay has already expired."
-faq:
-  - q: "When can I apply to extend my period of stay?"
-    a: "If your period of stay is 6 months or longer, you can apply from 3 months before it expires up to the expiry date."
-  - q: "Can I stay in Japan if my expiry date passes while my application is under review?"
-    a: "Yes, if your period of stay is longer than 30 days and you applied by the expiry date. This is the special period, and it lasts until a decision is made or until the end of the day 2 months after your original expiry date, whichever comes first."
-  - q: "What if my period of stay has already expired without an application?"
-    a: "You become an overstayer. Contact immigration immediately."
 altUrls:
   en: /guides/residence-status-expiring/
   es: /es/guides/residence-status-expiring/

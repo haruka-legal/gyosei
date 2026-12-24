@@ -9,13 +9,6 @@ date: 2026-11-26
 updated: 2026-11-30
 tags: ["work", "certificate-of-eligibility", "visa"]
 excerptText: "How to move from abroad to a job in Japan: the Certificate of Eligibility, visa and landing permission, the main statuses of residence, and warning signs with agents."
-faq:
-  - q: "Can I work in Japan on a tourist visa?"
-    a: "Generally, no. Under the Temporary Visitor status, such as for tourism, you cannot engage in paid employment, and a change from Temporary Visitor to another status is not approved unless there are unavoidable special circumstances."
-  - q: "What is the process for working in Japan from abroad?"
-    a: "Find a job in Japan, have your employer or another representative apply for a Certificate of Eligibility in Japan, receive it (it can be sent by email and is generally valid for three months), apply for a visa at the Japanese embassy or consulate, then receive landing permission and start work."
-  - q: "Does your office introduce employers in Japan?"
-    a: "No. Our office does not provide job placement services or introduce employers. We advise on the status of residence you need to work in Japan and help prepare documents."
 altUrls:
   en: /guides/work-in-japan-from-abroad/
   es: /es/guides/work-in-japan-from-abroad/

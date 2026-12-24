@@ -8,13 +8,6 @@ date: 2026-11-15
 updated: 2026-11-26
 tags: ["re-entry-permit", "status-of-residence", "travel"]
 excerptText: "The difference between the Special Re-entry Permit and the Re-entry Permit when you leave Japan for a trip or a visit home, and what to do if you cannot return in time."
-faq:
-  - q: "Do I need a re-entry permit to travel abroad from Japan?"
-    a: "If you will return within one year of departure, you can use the Special Re-entry Permit simply by stating your intention when you leave (within two years for special permanent residents). If you plan to be away for more than one year, get a Re-entry Permit from immigration before you leave (up to 5 years)."
-  - q: "What happens if I do not return by the deadline?"
-    a: "You lose your status of residence. This applies to permanent residents too. The deadline of the Special Re-entry Permit cannot be extended while you are abroad."
-  - q: "Who cannot use the Special Re-entry Permit?"
-    a: "People with a period of stay of 3 months or less, people with Temporary Visitor status, and people designated by immigration, such as those whose status of residence is in the process of being revoked."
 altUrls:
   en: /guides/re-entry-permit-japan/
   es: /es/guides/re-entry-permit-japan/

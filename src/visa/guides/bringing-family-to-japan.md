@@ -9,13 +9,6 @@ date: 2026-11-15
 updated: 2026-11-26
 tags: ["dependent-visa", "family", "status-of-residence", "work-visa"]
 excerptText: "Whether you can bring your family depends on your own status of residence. This guide explains who the Dependent status covers, which statuses cannot bring family, and the application steps."
-faq:
-  - q: "Who can join me in Japan under the Dependent status?"
-    a: "A spouse you are legally married to and children you support, including adopted children. Parents and siblings are, in principle, not covered by the Dependent status."
-  - q: "Can I bring my family if I have Specified Skilled Worker (i) status?"
-    a: "In principle, no. People with Specified Skilled Worker (i) or Technical Intern Training status cannot bring their family under the Dependent status. Once you move to Specified Skilled Worker (ii), you can bring your spouse and children."
-  - q: "Can my family work in Japan on Dependent status?"
-    a: "Not automatically. They need Permission to Engage in Activity Other Than That Permitted. With the general (comprehensive) permission, they can, in principle, work up to 28 hours a week, but not at premises of businesses such as certain bars, pachinko parlors or adult entertainment businesses, except where individual permission is allowed."
 altUrls:
   en: /guides/bringing-family-to-japan/
   es: /es/guides/bringing-family-to-japan/

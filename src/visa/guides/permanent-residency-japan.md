@@ -9,13 +9,6 @@ date: 2026-11-15
 updated: 2026-11-26
 tags: ["permanent-residency", "status-of-residence", "guideline-2026"]
 excerptText: "The three requirements for permanent residency in Japan, the 10-year rule and its exceptions, and what changes with the guideline revised in October 2026."
-faq:
-  - q: "What are the requirements for permanent residency in Japan?"
-    a: "Good conduct, the ability to support yourself independently, and your permanent residence being in Japan's interest. The first two do not apply to spouses and children of Japanese nationals, permanent residents and special permanent residents."
-  - q: "How many years do I need to live in Japan for permanent residency?"
-    a: "In principle, at least 10 years of continuous residence, including at least 5 years with a work or residence-based status, and you must hold the longest period of stay available for your current status."
-  - q: "How much is the permanent residency fee?"
-    a: "For applications received on or after October 1, 2026, the fee is, in principle, ¥200,000."
 altUrls:
   en: /guides/permanent-residency-japan/
   es: /es/guides/permanent-residency-japan/

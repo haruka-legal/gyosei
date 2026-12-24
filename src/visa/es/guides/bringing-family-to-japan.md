@@ -9,13 +9,6 @@ date: 2026-11-15
 updated: 2026-11-26
 tags: ["dependent-visa", "family", "status-of-residence", "work-visa"]
 excerptText: "Que pueda traer a su familia depende de su propio estatus de residencia. Esta guía explica a quién cubre el estatus de Dependiente, con qué estatus no se puede traer a la familia y los pasos del trámite."
-faq:
-  - q: "¿Quién puede acompañarme a Japón con el estatus de Dependiente?"
-    a: "Su cónyuge legalmente casado y los hijos que usted mantiene, incluidos los hijos adoptivos. En principio, los padres y los hermanos no están incluidos en el estatus de Dependiente."
-  - q: "¿Puedo traer a mi familia si tengo el estatus de Trabajador con Habilidades Específicas (i)?"
-    a: "En principio, no. Las personas con el estatus de Trabajador con Habilidades Específicas (i) o de Prácticas Técnicas no pueden traer a su familia con el estatus de Dependiente. Si pasa a Trabajador con Habilidades Específicas (ii), puede traer a su cónyuge y a sus hijos."
-  - q: "¿Mi familia puede trabajar en Japón con el estatus de Dependiente?"
-    a: "No de forma automática. Necesita el permiso para realizar actividades distintas a las permitidas por su estatus de residencia. Con el permiso general, en principio puede trabajar hasta 28 horas por semana, pero no en locales de negocios como ciertos bares, salones de pachinko o negocios de entretenimiento para adultos, salvo cuando se admite un permiso individual."
 altUrls:
   en: /guides/bringing-family-to-japan/
   es: /es/guides/bringing-family-to-japan/

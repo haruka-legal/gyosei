@@ -9,13 +9,6 @@ date: 2026-11-14
 updated: 2026-11-26
 tags: ["extension-of-stay", "change-of-status", "special-period", "overstay", "status-of-residence"]
 excerptText: "Si su período de estancia está por vencer, lo más importante es presentar la solicitud ante inmigración a más tardar en la fecha de vencimiento. Esta guía explica cuándo solicitarla, el período especial y qué hacer si la estancia ya venció."
-faq:
-  - q: "¿Cuándo puedo solicitar la prórroga de mi período de estancia?"
-    a: "Si su período de estancia es de 6 meses o más, puede solicitarla desde 3 meses antes del vencimiento hasta la fecha de vencimiento."
-  - q: "¿Puedo quedarme en Japón si la fecha de vencimiento pasa mientras se revisa mi solicitud?"
-    a: "Sí, si su período de estancia es superior a 30 días y presentó la solicitud antes de la fecha de vencimiento. Es el período especial, que dura hasta que se toma una decisión o hasta el final del día en que se cumplen 2 meses desde la fecha de vencimiento original, lo que ocurra primero."
-  - q: "¿Qué pasa si mi período de estancia ya venció sin haber presentado una solicitud?"
-    a: "Se convierte en una persona en situación de estancia irregular (overstay). Contacte con inmigración de inmediato."
 altUrls:
   en: /guides/residence-status-expiring/
   es: /es/guides/residence-status-expiring/

@@ -8,13 +8,6 @@ seoDescription: "Si le deniegan la prórroga o el cambio de estatus en Japón: q
 date: 2026-12-19
 tags: ["refusal", "extension-of-stay", "change-of-status", "special-period", "status-of-residence"]
 excerptText: "Si le deniegan la prórroga o el cambio de estatus, compruebe primero su estatus actual, la fecha de vencimiento y el motivo. Le explicamos cuánto puede quedarse, cómo presentar una nueva solicitud y el período de 30 o 31 días."
-faq:
-  - q: "¿Puedo quedarme en Japón si me deniegan la renovación o el cambio de estatus?"
-    a: "Si su período de estancia original aún no ha vencido, por lo general puede quedarse hasta esa fecha. Si ya venció, es posible que le permitan cambiar a Actividades Designadas para preparar la salida. Compruebe su nueva fecha de vencimiento y prepárese para salir mientras estudia si puede volver a solicitar."
-  - q: "¿Puedo preguntar a inmigración por qué denegaron mi solicitud?"
-    a: "Sí, puede pedir a inmigración que le explique el motivo. Sin embargo, no siempre se revelan todos los detalles de la revisión, así que anote la explicación con la mayor precisión posible."
-  - q: "Si me piden ir a la oficina de inmigración, ¿significa que denegaron mi solicitud?"
-    a: "No necesariamente. Revise la notificación y siga las instrucciones de inmigración."
 altUrls:
   en: /guides/visa-application-denied-japan/
   es: /es/guides/visa-application-denied-japan/

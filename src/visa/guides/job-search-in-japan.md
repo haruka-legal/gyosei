@@ -9,13 +9,6 @@ date: 2026-11-26
 updated: 2026-11-30
 tags: ["job-search", "status-of-residence", "work"]
 excerptText: "Five steps for finding a job in Japan, from checking what your status of residence allows to free public employment services and the immigration procedures after a job offer."
-faq:
-  - q: "Can your office find me a job in Japan?"
-    a: "No. Running a job placement business in Japan generally requires government authorization, and our office does not provide job placement services. After you receive a job offer, we can advise you on your status of residence and help prepare your application documents."
-  - q: "How many hours can students and dependents work?"
-    a: "With the general Permission to Engage in Activities Other Than That Permitted, generally up to 28 hours a week, with hours at all workplaces added together. Students can work up to 8 hours a day only during long vacations set by their school's rules."
-  - q: "Where can foreign residents look for work in Japan?"
-    a: "You can use the services for foreign nationals at Hello Work (Japan's public employment service), your school's career center, or a licensed recruitment agency."
 altUrls:
   en: /guides/job-search-in-japan/
   es: /es/guides/job-search-in-japan/

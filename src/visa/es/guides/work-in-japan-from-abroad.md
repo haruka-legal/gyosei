@@ -9,13 +9,6 @@ date: 2026-11-26
 updated: 2026-11-30
 tags: ["work", "certificate-of-eligibility", "visa"]
 excerptText: "Cómo pasar de vivir en el extranjero a trabajar en Japón: el Certificado de Elegibilidad, la visa y la autorización de entrada, los principales estatus y las señales de alerta con los intermediarios."
-faq:
-  - q: "¿Puedo trabajar en Japón con una visa de turista?"
-    a: "Por lo general, no. Con el estatus de Visitante Temporal, como el de turismo, no puede realizar trabajos remunerados, y el cambio de Visitante Temporal a otro estatus no se aprueba salvo que existan circunstancias especiales inevitables."
-  - q: "¿Cuál es el proceso para trabajar en Japón desde el extranjero?"
-    a: "Encontrar un trabajo en Japón, que su empleador u otro representante solicite en Japón el Certificado de Elegibilidad, recibirlo (puede enviarse por correo electrónico y, por lo general, es válido durante tres meses), solicitar la visa en la embajada o el consulado de Japón y, después, recibir el permiso de desembarque y empezar a trabajar."
-  - q: "¿Su oficina presenta empleadores en Japón?"
-    a: "No. Nuestra oficina no ofrece servicios de colocación laboral ni presenta empleadores. Le asesoramos sobre el estatus de residencia que necesita para trabajar en Japón y le ayudamos a preparar los documentos."
 altUrls:
   en: /guides/work-in-japan-from-abroad/
   es: /es/guides/work-in-japan-from-abroad/
