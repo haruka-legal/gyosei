@@ -66,5 +66,6 @@ module.exports = [
     ["tokutei-ginou-jidosha-unso", "トラック・タクシー・バスの運転手"],
     ["anime-game-creator", "アニメ・ゲーム会社"],
     ["kougyou", "モデル・俳優・アーティスト（興行）"],
+    ["cosplay-guest-visa", "海外のコスプレイヤーをイベントに招く"],
   ]},
 ];
