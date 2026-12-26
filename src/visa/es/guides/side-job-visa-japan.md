@@ -41,17 +41,17 @@ Los trámites necesarios para un trabajo secundario dependen de si ese trabajo e
 
 **Trabajos dentro del ámbito de su estatus**
 
-Por ejemplo, un ingeniero que desarrolla sistemas para otra empresa, o un intérprete que hace traducciones para otra empresa. No necesita permiso para realizar actividades fuera del ámbito de su estatus de residencia. Sin embargo, si celebra un contrato de carácter continuado con otra empresa, debe notificar el nuevo contrato a las autoridades de inmigración en un plazo de 14 días desde su celebración.
+Por ejemplo, un ingeniero que desarrolla sistemas para otra empresa o un intérprete que hace traducciones para otra empresa. Si el trabajo está dentro del ámbito de su estatus de residencia, no necesita ningún permiso adicional. Sin embargo, si tiene una tarjeta de residencia y celebra un contrato de carácter continuado con otra empresa o entidad, debe notificar el nuevo contrato a las autoridades de inmigración en un plazo de 14 días desde su celebración.
 
 Tenga en cuenta que esta notificación no es un permiso para el trabajo secundario. Presentarla no significa que inmigración haya confirmado que ese trabajo está dentro del ámbito de su estatus.
 
 **Trabajos fuera del ámbito de su estatus**
 
-Para realizar actividades remuneradas o un negocio con ingresos fuera del ámbito de su estatus actual, en principio necesita obtener antes el Permiso para Realizar Actividades Distintas de las Permitidas por el estatus de residencia (shikakugai katsudo kyoka). Hay excepciones en las que no se necesita este permiso, como los honorarios por una conferencia impartida fuera de una actividad profesional.
+Para realizar actividades remuneradas o gestionar un negocio que genere ingresos fuera del ámbito de su estatus actual, en principio necesita obtener antes el Permiso para Realizar Actividades Distintas de las Permitidas por el estatus de residencia (shikakugai katsudo kyoka). Hay excepciones en las que no se necesita este permiso, como los honorarios por una conferencia que no se realiza como parte de una actividad empresarial o profesional habitual.
 
-Sin embargo, para obtener este permiso, entre otros requisitos, la actividad debe corresponder en principio a otro estatus de residencia que permita trabajar (salvo los de Trabajador con Habilidades Específicas y Formación Técnica en Prácticas), el trabajo secundario no debe interferir con las actividades correspondientes a su estatus de residencia actual y su empleador principal debe dar su consentimiento. Los trabajos a tiempo parcial habituales, como trabajar como cajero en una tienda de conveniencia, atender mesas en un restaurante o clasificar mercancías en un almacén, normalmente no cumplen estos requisitos. Además, las personas con este estatus de residencia no pueden obtener este permiso para trabajar en determinados establecimientos de ocio regulados por la legislación japonesa, como los clubes con servicio de acompañantes y los salones de pachinko.
+Sin embargo, para obtener este permiso, entre otros requisitos, la actividad debe corresponder en principio a otro estatus de residencia que permita trabajar (salvo los de Trabajador con Habilidades Específicas y Formación Técnica en Prácticas), el trabajo secundario no debe interferir con las actividades correspondientes a su estatus de residencia actual y su empleador principal debe dar su consentimiento. Los trabajos a tiempo parcial habituales, como trabajar como cajero en una tienda de conveniencia, atender mesas en un restaurante o clasificar mercancías en un almacén, normalmente no cumplen estos requisitos. Además, las personas con este estatus de residencia no pueden obtener este permiso para trabajar en determinados establecimientos de ocio regulados por la legislación japonesa, como los locales donde el personal atiende y entretiene personalmente a los clientes (hostess clubs) y los salones de pachinko.
 
-Los estudiantes y otros determinados residentes extranjeros pueden trabajar hasta 28 horas semanales si obtienen un permiso de carácter general para realizar actividades fuera del ámbito de su estatus de residencia. Por regla general, este tipo de permiso no está disponible para quienes trabajan en empresas privadas con el estatus de Ingeniero / Especialista en Humanidades / Servicios Internacionales. Según el tipo o la escala de la actividad, puede que necesite cambiar de estatus de residencia en lugar de obtener este permiso.
+Los estudiantes y otros determinados residentes extranjeros pueden trabajar hasta 28 horas semanales si obtienen un permiso de carácter general para realizar actividades fuera del ámbito de su estatus de residencia. Por regla general, este tipo de permiso no está disponible para los trabajadores con el estatus de Ingeniero / Especialista en Humanidades / Servicios Internacionales. Según el tipo o la escala de la actividad, puede que necesite cambiar de estatus de residencia en lugar de obtener este permiso.
 
 **Cómo se determina si una actividad está permitida**
 
@@ -80,23 +80,23 @@ Si ya ha empezado un trabajo secundario, es importante comprobar que tiene el pe
 
 <h2 id="help">Consulte con nuestro despacho</h2>
 
-Si su trabajo secundario está dentro del ámbito de su estatus actual y qué trámites necesita debe valorarse caso por caso, según el tipo de trabajo, con quién se celebra el contrato y el tipo de contrato.
+Es necesario determinar, caso por caso, si su trabajo secundario está comprendido en el ámbito de su estatus de residencia actual y qué trámites necesita, teniendo en cuenta las actividades que realizará, la entidad contratante y el tipo de contrato.
 
 Podemos ayudarle con preguntas como estas:
 
-- ¿Puedo hacer el trabajo secundario que estoy pensando con mi estatus de residencia actual?
+- ¿Puedo realizar el trabajo secundario que tengo previsto con mi estatus de residencia actual?
 - ¿Necesito presentar una notificación u obtener permiso para realizar actividades fuera del ámbito de mi estatus de residencia?
 - ¿Cómo puede afectar mi trabajo secundario a la próxima renovación?
 
-En la [Evaluación previa](/visa/es/assessment/), un gyoseishoshi (profesional autorizado en Japón para realizar trámites administrativos) revisa su situación y le explica en un informe escrito (PDF) los trámites que necesita y los puntos a tener en cuenta. También le ayudamos a solicitar el permiso para realizar actividades fuera del ámbito de su estatus de residencia o el Certificado de Autorización de Empleo.
+Mediante nuestra [Evaluación previa](/visa/es/assessment/), un gyoseishoshi (profesional autorizado en Japón para realizar trámites administrativos) revisa su situación y le explica en un informe escrito (PDF) los trámites que necesita y los puntos a tener en cuenta. También le ayudamos a solicitar el permiso para realizar actividades fuera del ámbito de su estatus de residencia o el Certificado de Autorización de Empleo.
 
 Cuando se ponga en contacto con nosotros, facilítenos la siguiente información:
 
 - Su estatus de residencia y la fecha de vencimiento de su período de estancia
-- El trabajo que hace en su empresa actual
+- Las funciones que desempeña en su empresa actual
 - Las actividades que tiene previsto realizar como trabajo secundario y el tipo de contrato (contrato laboral, contrato de prestación de servicios, etc.)
 
-Solicitar información sobre nuestros servicios o pedir un presupuesto es gratuito. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Nuestros servicios no garantizan la aprobación de su solicitud.
+Solicitar información sobre nuestros servicios o pedir un presupuesto es gratuito. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Nuestros servicios no garantizan un resultado favorable de su solicitud.
 
 Lo importante es comprobar los trámites necesarios antes de empezar un trabajo secundario.<br>
 HARUKA Gyoseishoshi Office le ayuda a emprender nuevas formas de trabajar respetando las normas de su estatus de residencia, tanto con evaluaciones previas como con trámites de solicitud. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
@@ -108,5 +108,7 @@ HARUKA Gyoseishoshi Office le ayuda a emprender nuevas formas de trabajar respet
 - [Notificación sobre la organización con la que tiene contrato — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00015.html)
 - [Preguntas y respuestas sobre las notificaciones de la organización a la que pertenece (art. 19-16) — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/content/001398559.pdf)
 - [Aclaración sobre el estatus de Ingeniero / Especialista en Humanidades / Servicios Internacionales — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan69.html)
+- [Directrices para el cambio del estatus de residencia y la prórroga del período de estancia — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00058.html)
 - [Solicitud del Certificado de Autorización de Empleo — Agencia de Servicios de Inmigración de Japón (en japonés)](https://www.moj.go.jp/isa/applications/procedures/16-9.html)
 - [Ley de Control de Inmigración y Reconocimiento de Refugiados (tabla anexa I(2), arts. 19, 19-2 y 19-16) — e-Gov (en japonés)](https://laws.e-gov.go.jp/law/326CO0000000319)
+- Reglamento de aplicación de la Ley de Control de Inmigración y Reconocimiento de Refugiados (art. 19-3)
