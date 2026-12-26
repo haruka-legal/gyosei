@@ -28,7 +28,6 @@ header nav{display:flex;flex-wrap:wrap;gap:36px;font-size:12px;letter-spacing:.1
 article{max-width:720px;margin:0 auto;padding:56px 32px 120px}
 .topline{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 0 20px}
 .eyebrow{margin:0;font-size:12px;letter-spacing:.3em;color:#641F36}
-.lang{font-size:12px;letter-spacing:.12em;color:#5E5859}.lang a{color:#5E5859}.lang span{color:#211F20}
 h1{margin:0 0 16px;font-family:"Noto Serif JP",serif;font-weight:500;font-size:30px;line-height:1.4}
 .date{margin:0 0 40px;font-size:13px;color:#5E5859}
 .lead-box{border-top:1px solid #641F36;border-bottom:1px solid #DDD5CB;padding:24px 0;margin:0 0 40px}.lead-box p{margin:0}
@@ -39,16 +38,20 @@ p{margin:0 0 18px}ul,ol{margin:0 0 22px;padding-left:1.4em}li{margin:0 0 10px}
 .closing{margin:64px 0 0;padding:32px;background:#fff;border:1px solid #DDD5CB}.closing p:last-child{margin:0}
 .refs-h{font-size:16px}
 footer{max-width:1200px;margin:0 auto;padding:48px 32px 64px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font-size:12px;color:#5E5859}footer a{color:#5E5859}
-@media (max-width:700px){header{padding:24px 20px}header nav{gap:14px 20px;font-size:11px}article{padding:32px 20px 96px}h1{font-size:24px}h2{font-size:19px}.closing{padding:24px 20px}}
+@media (max-width:700px){header{padding:24px 20px}header{position:relative}header nav{gap:14px 20px;font-size:11px}header .lang{position:absolute;top:10px;right:16px}article{padding:32px 20px 96px}h1{font-size:24px}h2{font-size:19px}.closing{padding:24px 20px}}
+</style>
+<style>
+.lang .ls{display:none}.lang a:hover{background:#F1ECE5}
+@media (max-width:700px){.lang .lf{display:none}.lang .ls{display:inline}.lang{font-size:11.5px!important}.lang svg{margin:0 3px 0 6px!important}.lang a,.lang span[aria-current]{padding:4px 9px!important}header>a{font-size:14px!important;letter-spacing:.2em!important}}
 </style>
 </head>
 <body>
 <header>
 <a class="brand" href="/sakura/">SAKURA GRAMERCY</a>
-<nav aria-label="Main"><a href="/sakura/quiet/">QUIET JAPAN</a><a href="/sakura/play/">JAPAN AT PLAY</a><a href="/sakura/journal/">JOURNAL</a></nav>
+<nav aria-label="Main" style="align-items:center"><a href="/sakura/quiet/">QUIET JAPAN</a><a href="/sakura/play/">JAPAN AT PLAY</a><a href="/sakura/journal/">JOURNAL</a><p class="lang" role="navigation" aria-label="Language" style="margin: 0; display: inline-flex; align-items: center; border: 1px solid #CFC6BB; border-radius: 999px; padding: 3px; font-size: 12px; letter-spacing: 0.06em; line-height: 1.4; color: #5E5859; background: #FFFFFF"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 6px 0 8px; flex: none"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"/></svg><a href="/sakura/journal/us-long-stay/" hreflang="en" lang="en" style="color: #211F20; text-decoration: none; padding: 5px 12px; border-radius: 999px"><span class="lf">English</span><span class="ls">EN</span></a><span aria-current="true" style="background: #211F20; color: #FAF7F2; border-radius: 999px; padding: 5px 12px"><span class="lf">日本語</span><span class="ls">日本語</span></span></p></nav>
 </header>
 <article>
-<div class="topline"><p class="eyebrow">JOURNAL</p><p class="lang" style="margin:0"><a href="/sakura/journal/us-long-stay/" hreflang="en" lang="en">English</a> · <span aria-current="true">日本語</span></p></div>
+<div class="topline"><p class="eyebrow">JOURNAL</p></div>
 <h1>アメリカ人は日本に何か月滞在できる？最長1年間滞在できるロングステイの条件と申請方法</h1>
 <p class="date">公開日：2026年12月19日</p>
 <div class="lead-box"><p>米国籍の方は、観光目的であれば、原則としてビザなしで最長90日間日本に滞在できます。</p><p>18歳以上で3,000万円以上の預貯金があり、所定の医療保険に加入しているなどの条件を満たす方には、観光や保養を目的とする長期滞在制度「ロングステイ」という選択肢があります。</p><p>在留期間は6か月で、更新が許可されれば最長1年間です。この制度では就労は認められておらず、お子さまも同行の対象外です。</p></div>
