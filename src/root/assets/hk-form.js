@@ -32,6 +32,7 @@
       errReq: ' is required', errEmail: 'Please check your email address', errTopic: 'Please select at least one topic', errAgree: 'Please agree to the Privacy Policy',
       errSend: 'Your message could not be sent. Please try again later or email us at ' + MAIL + '.',
       space: ['Space Activities Act (launch / spacecraft control)', 'Satellite remote sensing license / certification', 'Radio station license (satellite / earth station)', 'Export control (FEFTA)', 'Visas for engineers, researchers or executives', 'Setting up a business in Japan', 'Not sure which applies', 'Other'],
+      sakura: ['Private Assessment', 'Seasonal Stay (Long Stay visa)', 'Second Home (before or after buying a home)', 'Japan Expansion (business in Japan)', 'Not sure yet', 'Other'],
       visa: ['Work visa / Residence status', 'Visa renewal / Change of status', 'Starting or running a business in Japan', 'International marriage', 'Family visa', 'Permanent residence / Naturalization', 'Hiring foreign employees', 'Not sure which applies', 'Other']
     },
     es: {
@@ -47,6 +48,7 @@
       errSend: 'No se pudo enviar el mensaje. Inténtelo de nuevo más tarde o escríbanos a ' + MAIL + '.',
       visa: ['Visa de trabajo / Estatus de residencia', 'Renovación de visa / Cambio de estatus', 'Iniciar o gestionar un negocio en Japón', 'Matrimonio internacional', 'Visa familiar', 'Residencia permanente / Naturalización', 'Contratación de trabajadores extranjeros', 'No sé qué opción elegir', 'Otro']
     },
+    jaSakura: ['Private Assessment（事前調査）', 'Seasonal Stay（ロングステイ）', 'Second Home（別荘・セカンドハウス）', 'Japan Expansion（日本での事業展開）', 'まだ決まっていない', 'その他'],
     jaVisa: ['就労ビザ・在留資格', 'ビザの更新・変更', '日本での起業・会社経営', '国際結婚', '家族のビザ', '永住・帰化', '外国人の雇用', 'どれを選べばよいか分からない', 'その他']
   };
 
@@ -61,8 +63,8 @@
     var id = function (k) { return 'hkf' + n + '-' + k; };
     var label = function (k, txt, req) { return '<label for="' + id(k) + '">' + esc(txt) + '<span class="hkf-badge' + (req ? ' is-req' : '') + '">' + esc(req ? t.req : t.opt) + '</span></label>'; };
     var topicHtml;
-    if (mode === 'visa' || mode === 'space') {
-      var list = mode === 'space' ? (t.space || t.visa) : (lang === 'ja' ? T.jaVisa : t.visa);
+    if (mode === 'visa' || mode === 'space' || mode === 'sakura') {
+      var list = mode === 'space' ? (t.space || t.visa) : mode === 'sakura' ? (lang === 'ja' ? T.jaSakura : (t.sakura || t.visa)) : (lang === 'ja' ? T.jaVisa : t.visa);
       topicHtml = '<fieldset class="hkf-row hkf-checks" id="' + id('topic') + '"><legend>' + esc(t.topicMulti) + '<span class="hkf-badge is-req">' + esc(t.req) + '</span></legend>' +
         list.map(function (v, i) { return '<label class="hkf-check"><input type="checkbox" name="topic" value="' + esc(v) + '"><span>' + esc(v) + '</span></label>'; }).join('') +
         '<p class="hkf-err" data-for="topic"></p></fieldset>';
@@ -98,7 +100,7 @@
       need('name', t.name);
       if (!v('email')) { err('email', t.email + t.errReq); ok = false; first = first || 'email'; }
       else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))) { err('email', t.errEmail); ok = false; first = first || 'email'; } else err('email', '');
-      var topics = (mode === 'visa' || mode === 'space') ? Array.prototype.filter.call(form.querySelectorAll('input[name="topic"]'), function (c) { return c.checked; }).map(function (c) { return c.value; }).join(' / ') : v('topic');
+      var topics = (mode === 'visa' || mode === 'space' || mode === 'sakura') ? Array.prototype.filter.call(form.querySelectorAll('input[name="topic"]'), function (c) { return c.checked; }).map(function (c) { return c.value; }).join(' / ') : v('topic');
       if (!topics) { err('topic', t.errTopic); ok = false; first = first || 'topic'; } else err('topic', '');
       if (!form.elements.agree.checked) { err('agree', t.errAgree); ok = false; } else err('agree', '');
       if (!ok) { var f = form.querySelector('#' + id(first)); if (f && f.focus) f.focus(); return; }
