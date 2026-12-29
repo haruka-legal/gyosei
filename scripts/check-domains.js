@@ -63,6 +63,8 @@ const ALLOWED_HOSTS = [
   "www.w3.org",
   "www.sitemaps.org",
   // 記事で一次情報として引用する公的機関
+  "www.no-trouble.caa.go.jp", // 特定商取引法ガイド（消費者庁）
+  "www.jftc.go.jp", // 公正取引委員会（フリーランス法）
   "www.moj.go.jp",
   "www.mext.go.jp", "www.cas.go.jp", "www.japaneselawtranslation.go.jp", "kouseisaiyou.mhlw.go.jp",
   "www.vn.emb-japan.go.jp", // 在ベトナム日本国大使館（政府資料の掲載）
