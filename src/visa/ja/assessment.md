@@ -39,14 +39,15 @@ altUrls:
 <h2 id="plans">料金の目安</h2>
 
 <div class="plan-cards">
-<div class="plan-card"><p class="plan-name">ライト</p><p class="plan-price">30,000円</p><p class="plan-items">3項目まで</p><p class="plan-who">確認したいことがはっきりしている方に</p></div>
-<div class="plan-card plan-card-rec"><p class="plan-name">スタンダード<span class="plan-badge">おすすめ</span></p><p class="plan-price">45,000円</p><p class="plan-items">5項目まで</p><p class="plan-who">いくつかの疑問や申請前の不安をまとめて確認したい方に</p></div>
-<div class="plan-card"><p class="plan-name">総合調査</p><p class="plan-price">65,000円</p><p class="plan-items">8項目まで＋全体の方針</p><p class="plan-who">今後の手続きや対応の方針まで整理したい方に</p></div>
-<div class="plan-card"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-items">申請できそうな在留資格を3つまで比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p></div>
+<div class="plan-card"><p class="plan-name">ライト</p><p class="plan-price">30,000円</p><p class="plan-credit">申請に進むと10,000円差し引き</p><p class="plan-items">3項目まで</p><p class="plan-who">確認したいことがはっきりしている方に</p></div>
+<div class="plan-card plan-card-rec"><p class="plan-name">スタンダード<span class="plan-badge">おすすめ</span></p><p class="plan-price">45,000円</p><p class="plan-credit">申請に進むと20,000円差し引き</p><p class="plan-items">5項目まで</p><p class="plan-who">いくつかの疑問や申請前の不安をまとめて確認したい方に</p></div>
+<div class="plan-card"><p class="plan-name">総合調査</p><p class="plan-price">65,000円</p><p class="plan-credit">申請に進むと30,000円差し引き</p><p class="plan-items">8項目まで＋全体の方針</p><p class="plan-who">今後の手続きや対応の方針まで整理したい方に</p></div>
+<div class="plan-card"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-credit">申請に進むと40,000円差し引き</p><p class="plan-items">申請できる可能性のある在留資格をすべて洗い出し、比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p></div>
 </div>
 
 <div class="gs-list">
 <ul>
+<li>事前調査のあと3か月以内に、在留資格認定証明書・在留資格変更・永住許可・帰化の申請をご依頼いただいた場合、上記の金額を申請の報酬から差し引きます（1回の調査につき申請1件まで。差し引く額は申請の報酬が上限です）</li>
 <li>優先対応（3営業日以内のお届け）：+15,000円（対応できる案件に限ります）</li>
 <li>2人以上の調査や、複雑な案件は個別にお見積もりします</li>
 <li>表示料金に消費税を別途加算することはありません</li>

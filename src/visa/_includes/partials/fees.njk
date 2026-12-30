@@ -49,6 +49,7 @@
 {% if pl.badge %}<p class="as-badge">{{ pl.badge[lang] }}</p>{% endif %}
 <p class="as-name">{{ pl.name[lang] }}</p>
 <p class="as-price">{{ price(pl) }}</p>
+{% if pl.credit %}<p class="as-credit">{{ as.creditLabel[lang] | replace("{n}", pl.credit.toLocaleString("en-US")) }}</p>{% endif %}
 <p class="as-items">{{ pl.items[lang] }}</p>
 <p class="as-who">{{ pl.who[lang] }}</p>
 {% if pl.hint %}<p class="as-hint">{{ pl.hint[lang] }}</p>{% endif %}
@@ -58,7 +59,7 @@
 <ul class="as-notes">{% for n in as.notes[lang] %}<li>{{ n }}</li>{% endfor %}</ul>
 <div class="as-actions"><a class="btn-free" href="{{ as.ctaUrl[lang] }}">{{ as.cta[lang] }}</a><a class="as-more" href="{{ as.moreUrl[lang] }}">{{ as.more[lang] }} →</a></div>
 <div class="as-pathway" id="as-pathway">
-<div class="as-pw-head"><p class="as-pw-lead">{{ as.pathway.lead[lang] }}</p><p class="as-pw-name">{{ as.pathway.name[lang] }}</p><p class="as-pw-price">{{ price({jpy: as.pathway.jpy, from: true}) }} <small>{{ as.pathway.per[lang] }}</small></p></div>
+<div class="as-pw-head"><p class="as-pw-lead">{{ as.pathway.lead[lang] }}</p><p class="as-pw-name">{{ as.pathway.name[lang] }}</p><p class="as-pw-price">{{ price({jpy: as.pathway.jpy, from: true}) }} <small>{{ as.pathway.per[lang] }}</small></p><p class="as-pw-credit">{{ as.creditLabel[lang] | replace("{n}", as.pathway.credit.toLocaleString("en-US")) }}</p></div>
 <div class="as-pw-cols">
 <div><p class="as-pw-sub">{{ as.pathway.whoTitle[lang] }}</p><ul class="as-pw-list">{% for x in as.pathway.who[lang] %}<li>{{ x }}</li>{% endfor %}</ul></div>
 <div><p class="as-pw-sub">{{ as.pathway.getTitle[lang] }}</p><ul class="as-pw-list">{% for x in as.pathway.get[lang] %}<li>{{ x }}</li>{% endfor %}</ul></div>
