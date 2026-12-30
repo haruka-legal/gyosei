@@ -147,7 +147,7 @@ Through our Preliminary Assessment service, we look at your planned business, ca
 | Preliminary Assessment | From ¥30,000 |
 | Certificate of Eligibility (from abroad) | From ¥330,000 |
 | Change of status of residence | From ¥330,000 |
-| Extension of period of stay | From ¥132,000 |
+| Extension of period of stay | From ¥130,000 |
 
 These are our professional fees. Company formation costs, government fees and the fees of other professionals are separate. We will give you a quote before you formally engage our services. Our support does not guarantee that a status of residence will be granted.
 

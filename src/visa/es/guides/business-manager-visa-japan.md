@@ -147,7 +147,7 @@ En la Evaluación previa analizamos el negocio previsto, el capital, su experien
 | Evaluación previa | Desde 30,000 yenes |
 | Certificado de Elegibilidad (desde el extranjero) | Desde 330,000 yenes |
 | Cambio de estatus de residencia | Desde 330,000 yenes |
-| Prórroga del periodo de estancia | Desde 132,000 yenes |
+| Prórroga del periodo de estancia | Desde 130,000 yenes |
 
 Estos son nuestros honorarios. Los gastos de constitución de la empresa, las tasas oficiales y los honorarios de otros profesionales se pagan aparte. Le facilitaremos un presupuesto antes de formalizar la contratación de nuestros servicios. Nuestros servicios no garantizan la obtención del estatus de residencia.
 

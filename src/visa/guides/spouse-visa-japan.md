@@ -195,8 +195,8 @@ Contact us before you apply if:
 |---|---|
 | Initial review of your situation and fee estimate | Free |
 | Preliminary Assessment | From ¥30,000 |
-| Certificate of Eligibility (bringing your spouse from abroad) | ¥121,000 |
-| Change of status of residence | ¥121,000 |
+| Certificate of Eligibility (bringing your spouse from abroad) | ¥120,000 |
+| Change of status of residence | ¥120,000 |
 | Extension of period of stay | ¥55,000 |
 | International marriage procedure support | From ¥55,000 |
 

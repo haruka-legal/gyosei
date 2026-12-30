@@ -195,8 +195,8 @@ Consúltenos antes de presentar la solicitud si:
 |---|---|
 | Revisión inicial de su situación y presupuesto | Gratuita |
 | Evaluación previa | Desde 30,000 yenes |
-| Certificado de Elegibilidad (traer a su cónyuge desde el extranjero) | 121,000 yenes |
-| Cambio de estatus de residencia | 121,000 yenes |
+| Certificado de Elegibilidad (traer a su cónyuge desde el extranjero) | 120,000 yenes |
+| Cambio de estatus de residencia | 120,000 yenes |
 | Prórroga del periodo de estancia | 55,000 yenes |
 | Apoyo con los trámites de matrimonio internacional | Desde 55,000 yenes |
 
