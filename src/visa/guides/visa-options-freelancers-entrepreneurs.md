@@ -129,7 +129,7 @@ However, getting married does not automatically give you a status of residence. 
 
 <h2 id="choose">Not sure which option fits you?</h2>
 
-How you can freelance or start a business in Japan depends on your work, who you contract with, your income, and your funds. Even among "freelancers," the status of residence you can use can be completely different. What matters most is checking which status of residence fits how you work before you start. HARUKA Gyoseishoshi Office reviews how each person works and helps you choose a status of residence and prepare your application documents — all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+How you can freelance or start a business in Japan depends on your work, who you contract with, your income, and your funds. Even among "freelancers," the status of residence you can use can be completely different. What matters most is checking which status of residence fits how you work before you start. HARUKA Gyoseishoshi Office reviews how each person works and helps you choose a status of residence and prepare your application documents — all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/fees/).
 
 ### References
 

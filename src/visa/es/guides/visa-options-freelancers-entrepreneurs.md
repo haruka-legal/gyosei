@@ -129,7 +129,7 @@ Sin embargo, casarse no le da automáticamente un estatus de residencia. Además
 
 <h2 id="choose">¿No sabe qué opción le conviene?</h2>
 
-La forma de trabajar como freelancer o de emprender en Japón depende de su trabajo, de con quién tenga el contrato, de sus ingresos y de sus fondos. Incluso entre "freelancers", el estatus de residencia que se puede usar puede ser completamente distinto. Lo más importante es comprobar, antes de empezar, qué estatus de residencia se ajusta a su forma de trabajar. HARUKA Gyoseishoshi Office revisa la forma de trabajar de cada persona y le ayuda a elegir su estatus de residencia y a preparar los documentos de solicitud, todo por correo electrónico o chat. Para conocer nuestros honorarios, consulte [Nuestros Honorarios](https://haruka-legal.com/visa/es/#fees).
+La forma de trabajar como freelancer o de emprender en Japón depende de su trabajo, de con quién tenga el contrato, de sus ingresos y de sus fondos. Incluso entre "freelancers", el estatus de residencia que se puede usar puede ser completamente distinto. Lo más importante es comprobar, antes de empezar, qué estatus de residencia se ajusta a su forma de trabajar. HARUKA Gyoseishoshi Office revisa la forma de trabajar de cada persona y le ayuda a elegir su estatus de residencia y a preparar los documentos de solicitud, todo por correo electrónico o chat. Para conocer nuestros honorarios, consulte [Nuestros Honorarios](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

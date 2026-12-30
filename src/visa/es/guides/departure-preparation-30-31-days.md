@@ -100,7 +100,7 @@ Cuando se ponga en contacto con nosotros, indíquenos su estatus de residencia, 
 Solicitar información sobre nuestros servicios o pedir un presupuesto es gratuito. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Dado que el tiempo disponible puede ser limitado, le recomendamos ponerse en contacto con nosotros cuanto antes. Nuestros servicios no garantizan la aprobación del estatus de residencia.
 
 Lo importante es comprobar su nueva fecha de vencimiento y si tiene 30 o 31 días, y decidir cuanto antes si presentará una nueva solicitud mientras prepara su salida.<br>
-HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de una denegación y prepara los documentos de solicitud. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de una denegación y prepara los documentos de solicitud. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

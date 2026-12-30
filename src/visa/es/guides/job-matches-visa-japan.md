@@ -121,7 +121,7 @@ Cuando se ponga en contacto con nosotros, facilítenos la siguiente información
 Solicitar información sobre nuestros servicios o pedir un presupuesto es gratuito. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Nuestros servicios no garantizan la aprobación de su solicitud.
 
 Lo importante es comprobarlo cuanto antes, sin esperar a la próxima renovación, siempre que tenga dudas sobre su trabajo.<br>
-HARUKA Gyoseishoshi Office le ayuda a seguir trabajando de acuerdo con su estatus de residencia, tanto con evaluaciones como con solicitudes. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office le ayuda a seguir trabajando de acuerdo con su estatus de residencia, tanto con evaluaciones como con solicitudes. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

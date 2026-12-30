@@ -65,7 +65,7 @@ También puede leer sobre el trabajo de los gyoseishoshi para personas extranjer
 
 <hr>
 
-Cuéntenos su situación actual y lo que desea conseguir. Las consultas iniciales de información y los presupuestos son gratuitos. Si se requiere una consulta individual o una evaluación detallada, le informaremos previamente del alcance del servicio y de los honorarios. [Ver nuestros honorarios](https://haruka-legal.com/visa/es/#fees).<br>
+Cuéntenos su situación actual y lo que desea conseguir. Las consultas iniciales de información y los presupuestos son gratuitos. Si se requiere una consulta individual o una evaluación detallada, le informaremos previamente del alcance del servicio y de los honorarios. [Ver nuestros honorarios](https://haruka-legal.com/visa/es/fees/).<br>
 Ofrecemos atención por escrito en español, inglés y japonés. Puede ponerse en contacto con nosotros por [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) o nuestro [formulario de contacto](https://haruka-legal.com/visa/es/#info).
 
 Deseamos de corazón que su vida en Japón comience, y continúe, de la mejor manera posible.

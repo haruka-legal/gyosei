@@ -30,7 +30,7 @@
 {% set f = fx[lang] %}
 <section id="fees">
 <div class="fees-inner">
-<div class="sec-eyebrow">{{ f.eyebrow }}</div>
+{% if f.eyebrow != (f.title | striptags) %}<div class="sec-eyebrow">{{ f.eyebrow }}</div>{% endif %}
 <h2 class="sec-title">{{ f.title | safe }}</h2>
 <p class="sec-lead" style="margin-bottom:20px">{{ f.lead }}</p>
 {% include "partials/currency-toggle.njk" %}

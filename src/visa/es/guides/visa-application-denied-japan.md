@@ -127,7 +127,7 @@ Cuando se ponga en contacto con nosotros, facilítenos la siguiente información
 Solicitar información sobre nuestros servicios o pedir un presupuesto es gratuito. Si se requiere una consulta individual o una evaluación detallada de su caso, le informaremos previamente del alcance del servicio y de los honorarios correspondientes. Atendemos las consultas en inglés y español por correo electrónico o chat. Las consultas en japonés también están disponibles por videollamada. Dado que el tiempo disponible puede ser limitado, le recomendamos ponerse en contacto con nosotros cuanto antes. Nuestros servicios no garantizan la aprobación del estatus de residencia ni la expedición del Certificado de Elegibilidad.
 
 Lo importante es comprobar enseguida el motivo de la denegación y su fecha de vencimiento actual, y decidir los siguientes pasos teniendo en cuenta esa fecha.<br>
-HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de una denegación y prepara los documentos de solicitud. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office le ayuda a valorar una nueva solicitud después de una denegación y prepara los documentos de solicitud. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

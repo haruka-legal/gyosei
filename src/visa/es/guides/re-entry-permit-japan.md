@@ -94,7 +94,7 @@ Si salió de Japón con el permiso especial de reingreso, no se puede prorrogar.
 <h2 id="help">¿No sabe qué necesita antes de salir de Japón?</h2>
 
 El trámite que necesita para un viaje o una visita a su país depende de cuánto tiempo estará fuera, de su período de estancia y de su estatus de residencia. Lo más importante es comprobar, antes de salir de Japón, la fecha en la que debe volver.<br>
-HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos del permiso de reingreso o de la prórroga de su período de estancia, todo por correo electrónico o chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos del permiso de reingreso o de la prórroga de su período de estancia, todo por correo electrónico o chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

@@ -127,7 +127,7 @@ When you contact us, please let us know the following. If you are unsure about a
 Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of our services and the applicable fees in advance. Consultations in English and Spanish are available by email or chat. Consultations in Japanese are also available by video call. As your time may be limited, we recommend contacting us as early as possible. Our support does not guarantee the approval of a status of residence or the issuance of a Certificate of Eligibility.
 
 The key is to check the reason for the denial and your current expiry date right away, and to decide your next steps based on that date.<br>
-HARUKA Gyoseishoshi Office helps you consider reapplying after a denial and prepares application documents. For details, please see our [fee schedule](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office helps you consider reapplying after a denial and prepares application documents. For details, please see our [fee schedule](https://haruka-legal.com/visa/fees/).
 
 ### References
 

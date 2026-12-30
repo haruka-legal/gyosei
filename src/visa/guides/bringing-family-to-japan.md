@@ -116,7 +116,7 @@ With the general type of this permission (comprehensive permission), they can, i
 <h2 id="help">Not sure how to prepare for life in Japan with your family?</h2>
 
 Whether your family can join you depends on your status of residence, your family relationship and your income. What matters most is checking your family's options at the same time as you choose your own status of residence.<br>
-HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for your family's status of residence, all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for your family's status of residence, all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/fees/).
 
 ### References
 

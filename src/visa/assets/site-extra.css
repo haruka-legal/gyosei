@@ -34,7 +34,7 @@
 .guide-article{padding:56px 0 100px;}
 .guide-wrap{max-width:720px;margin:0 auto;padding:0 24px;}
 .guide-date{font-size:13.5px;color:var(--light);margin-bottom:14px;}
-.guide-title{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,4vw,40px);color:var(--ink);line-height:1.25;margin-bottom:20px;}
+.guide-title{font-family:'Plus Jakarta Sans','Noto Sans JP',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);color:var(--ink);line-height:1.25;margin-bottom:20px;}
 .guide-lede{font-size:17px;color:var(--mid);line-height:1.65;margin-bottom:32px;font-style:italic;}
 .guide-body{font-size:17px;line-height:1.85;color:var(--ink);}
 .guide-body h2{font-size:22px;margin:38px 0 14px;color:var(--navy);font-weight:600;}
@@ -706,3 +706,13 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 
 .info-page .home-faq{padding:8px 0 0;background:none}
 .info-page .home-faq .home-sec-inner{padding:0;max-width:none}
+
+.fees-page{padding-top:110px}
+@media(max-width:1024px){.fees-page{padding-top:90px}}
+@media(max-width:600px){.fees-page{padding-top:64px}}
+
+/* シンプルな見出し（明朝・斜体の青を使わない） */
+.sec-title,h1.hero-title,.cd-title,.info-title,.prof-name,.flow-title,.proc-title,.case-label,.free-banner h3,.fee-svc{font-weight:700;letter-spacing:.01em}
+.sec-title em,.info-title em,h1.hero-title em,.cd-title em{font-style:normal;color:inherit}
+.fee-price,.flow-price,.cd-fee-val,.pay-pct,.cf-val,.stat-n{font-weight:600}
+.fees-page #fees{padding-top:40px}

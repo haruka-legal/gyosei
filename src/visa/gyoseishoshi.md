@@ -65,7 +65,7 @@ You can also read about the work gyoseishoshi do for foreign residents on the [p
 
 <hr>
 
-Tell us about your current situation and what you would like to achieve. Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of work and fees in advance. [View our fees](https://haruka-legal.com/visa/#fees).<br>
+Tell us about your current situation and what you would like to achieve. Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of work and fees in advance. [View our fees](https://haruka-legal.com/visa/fees/).<br>
 We offer written support in English, Spanish and Japanese. Please contact us via [WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1), [LINE](https://lin.ee/Sgysu6a) or our [contact form](https://haruka-legal.com/visa/#info).
 
 We sincerely hope your life in Japan begins, and continues, in the best possible way.

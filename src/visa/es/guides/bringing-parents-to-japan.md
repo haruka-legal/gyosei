@@ -90,7 +90,7 @@ Según su nacionalidad, es posible que sus padres necesiten obtener antes una vi
 <h2 id="help">¿Necesita asesoramiento para traer a sus padres a Japón?</h2>
 
 Que pueda traer a sus padres a Japón depende mucho de su estatus de residencia, de la edad y la salud de sus padres y de la situación familiar en su país. Lo más importante es comprobar qué opciones tiene antes de que sus padres vengan a Japón.<br>
-HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos para traer a sus padres a Japón. Le atendemos por correo electrónico y chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos para traer a sus padres a Japón. Le atendemos por correo electrónico y chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 
