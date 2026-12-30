@@ -96,9 +96,16 @@ navActive: articles
       {% for c in cats %}<button type="button" class="post-filter-btn" data-cat="{{ c.name }}" aria-pressed="false">{{ c.name }}<span class="post-filter-count">{{ c.count }}</span></button>{% endfor %}
     </div>
     {% endif %}
+    <div class="post-sort">
+      <label for="post-sort">並び替え</label>
+      <select id="post-sort">
+        <option value="new">新しい順</option>
+        <option value="old">古い順</option>
+      </select>
+    </div>
     <ul class="post-list post-list--full" id="post-list">
       {% for article in collections.articles %}
-      <li class="post-item" data-cat="{{ article.data.category }}">
+      <li class="post-item" data-cat="{{ article.data.category }}" data-date="{{ article.data.datePublished | isoDate }}" data-title="{{ article.data.title }}">
         <a href="{{ root }}{{ article.url | noLeadSlash }}">
           <span class="post-meta"><time datetime="{{ article.data.datePublished | isoDate }}">{{ article.data.datePublished | cardDate }}</time>{% if article.data.category %}<span class="post-cat">{{ article.data.category }}</span>{% endif %}</span>
           <span class="post-title">{{ article.data.title }}</span>
@@ -125,5 +132,26 @@ navActive: articles
   }); });
   var h = decodeURIComponent(location.hash.slice(1));
   if (h) { var ok = Array.prototype.some.call(btns, function(b){ return b.dataset.cat === h; }); if (ok) apply(h); }
+})();
+</script>
+
+<script>
+(function(){
+  var sel = document.getElementById('post-sort');
+  var list = document.getElementById('post-list');
+  if (!sel || !list) return;
+  var coll = (typeof Intl !== 'undefined' && Intl.Collator) ? new Intl.Collator('ja') : null;
+  var items = Array.prototype.slice.call(list.children);
+  items.forEach(function(li, i){ li.dataset.i = i; });
+  function sortBy(k){
+    var a = items.slice();
+    a.sort(function(x, y){
+      if (k === 'kana') return coll ? coll.compare(x.dataset.title, y.dataset.title) : (x.dataset.title < y.dataset.title ? -1 : 1);
+      var d = x.dataset.date < y.dataset.date ? -1 : x.dataset.date > y.dataset.date ? 1 : (x.dataset.i - y.dataset.i);
+      return k === 'old' ? d : -d;
+    });
+    a.forEach(function(li){ list.appendChild(li); });
+  }
+  sel.addEventListener('change', function(){ sortBy(sel.value); });
 })();
 </script>
