@@ -39,14 +39,15 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <h2 id="plans">Fees</h2>
 
 <div class="plan-cards">
-<div class="plan-card"><p class="plan-name">Basic</p><p class="plan-price">¥30,000</p><p class="plan-items">Up to 3 topics</p><p class="plan-who">For those with a clear question in mind</p></div>
-<div class="plan-card plan-card-rec"><p class="plan-name">Standard<span class="plan-badge">Recommended</span></p><p class="plan-price">¥45,000</p><p class="plan-items">Up to 5 topics</p><p class="plan-who">For those who want to check several questions or concerns before applying</p></div>
-<div class="plan-card"><p class="plan-name">Comprehensive</p><p class="plan-price">¥65,000</p><p class="plan-items">Up to 8 topics, plus an overall plan</p><p class="plan-who">For those who want a plan for the next steps and how to proceed</p></div>
-<div class="plan-card"><p class="plan-name">Visa Pathway Assessment</p><p class="plan-price">From ¥80,000</p><p class="plan-items">We compare up to 3 statuses you may be able to apply for and recommend one (1 person)</p><p class="plan-who">For those who do not know which status of residence suits them</p></div>
+<div class="plan-card"><p class="plan-name">Basic</p><p class="plan-price">¥30,000</p><p class="plan-credit">¥10,000 off if you apply with us</p><p class="plan-items">Up to 3 topics</p><p class="plan-who">For those with a clear question in mind</p></div>
+<div class="plan-card plan-card-rec"><p class="plan-name">Standard<span class="plan-badge">Recommended</span></p><p class="plan-price">¥45,000</p><p class="plan-credit">¥20,000 off if you apply with us</p><p class="plan-items">Up to 5 topics</p><p class="plan-who">For those who want to check several questions or concerns before applying</p></div>
+<div class="plan-card"><p class="plan-name">Comprehensive</p><p class="plan-price">¥65,000</p><p class="plan-credit">¥30,000 off if you apply with us</p><p class="plan-items">Up to 8 topics, plus an overall plan</p><p class="plan-who">For those who want a plan for the next steps and how to proceed</p></div>
+<div class="plan-card"><p class="plan-name">Visa Pathway Assessment</p><p class="plan-price">From ¥80,000</p><p class="plan-credit">¥40,000 off if you apply with us</p><p class="plan-items">We identify every status you may qualify for, compare them, and recommend the best option (1 person)</p><p class="plan-who">For those who do not know which status of residence suits them</p></div>
 </div>
 
 <div class="gs-list">
 <ul>
+<li>If you ask us to file a Certificate of Eligibility, change of status, permanent residency or naturalization application within 3 months after the assessment, we deduct the amount shown above from the application fee (one application per assessment; the deduction cannot exceed the application fee)</li>
 <li>Priority service (delivery within 3 business days): +¥15,000 (available only for eligible cases)</li>
 <li>Cases involving two or more people, and complex cases, are quoted individually</li>
 <li>No additional consumption tax will be charged</li>
