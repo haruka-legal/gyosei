@@ -35,3 +35,7 @@
 .hkf legend .hkf-badge{display:inline-block;margin-left:8px;vertical-align:2px}
 .hkf[hidden],.hkf-done[hidden],.form-footer[hidden]{display:none!important}
 .hkf-done .hkf-done-n{margin-top:10px;font-size:14px;color:var(--hkf-muted)}
+/* Safariで見出しが1語ずつ縦に折り返される問題の修正（fieldsetをgridにしない） */
+.hkf fieldset.hkf-checks{display:block;min-width:0}
+.hkf fieldset.hkf-checks>legend{display:block;width:100%;max-width:100%;white-space:normal}
+.hkf fieldset.hkf-checks>label{margin-top:4px}
