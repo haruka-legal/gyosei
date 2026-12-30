@@ -14,6 +14,7 @@ module.exports = [
     ["gaikokujin-koyo-hajimekata", "何から始める？6つのステップ"],
     ["zairyu-shikaku-erabikata", "どの在留資格で雇える？間違えやすいケース"],
     ["gaikokujin-koyo-merit", "外国人を雇うメリット・デメリット"],
+    ["2027-seido-henko", "2027年、外国人雇用はどう変わる？"],
     ["zairyu-nihongo-yoken", "日本語はどれくらい必要？"],
     ["nihongo-shiken-shurui", "日本語の試験の種類"],
   ]},
