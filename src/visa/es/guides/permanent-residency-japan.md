@@ -111,7 +111,7 @@ La revisión lleva mucho tiempo y puede tardar casi un año.
 <h2 id="help">¿Está pensando en la residencia permanente?</h2>
 
 Obtener la residencia permanente no depende solo de los años que ha vivido en Japón, sino de toda su vida aquí, incluidos sus ingresos, su pensión, cómo ha pagado sus impuestos y su nivel de japonés. Lo más importante es revisar los requisitos y empezar a prepararse varios años antes de presentar la solicitud.<br>
-HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos de su solicitud de residencia permanente, todo por correo electrónico o chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos de su solicitud de residencia permanente, todo por correo electrónico o chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

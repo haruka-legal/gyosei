@@ -208,7 +208,7 @@ Nuestros servicios no garantizan la obtención del estatus de residencia ni la a
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat. Las consultas en japonés también pueden hacerse por videollamada.
 
 Lo importante es explicar en los documentos, de forma clara y veraz, su relación y cómo vivirán en Japón.<br>
-HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Ayudamos con los trámites de matrimonio internacional y preparamos los documentos de solicitud de la visa de cónyuge. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Ayudamos con los trámites de matrimonio internacional y preparamos los documentos de solicitud de la visa de cónyuge. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

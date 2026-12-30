@@ -93,7 +93,7 @@ If you left Japan under the Special Re-entry Permit, it cannot be extended. If t
 <h2 id="help">Not sure what you need before leaving Japan?</h2>
 
 The procedure you need for a trip or a visit home depends on how long you will be abroad, your period of stay and your status of residence. What matters most is checking, before you leave Japan, the date by which you must return.<br>
-HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for a Re-entry Permit or an extension of your period of stay, all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for a Re-entry Permit or an extension of your period of stay, all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/fees/).
 
 ### References
 

@@ -208,7 +208,7 @@ Our support does not guarantee that a status of residence or an extension will b
 Consultations in English and Spanish are handled in writing, by email or chat. Consultations in Japanese are also available by video call.
 
 The key is to explain your relationship and how you will live in Japan clearly and truthfully in your documents.<br>
-HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We help with international marriage procedures and prepare spouse visa application documents. For details, please see our [fee schedule](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We help with international marriage procedures and prepare spouse visa application documents. For details, please see our [fee schedule](https://haruka-legal.com/visa/fees/).
 
 ### References
 

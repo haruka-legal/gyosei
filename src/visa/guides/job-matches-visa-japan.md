@@ -121,7 +121,7 @@ When you contact us, please let us know:
 Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of our services and the applicable fees in advance. Consultations in English and Spanish are available by email or chat. Consultations in Japanese are also available by video call. Our support does not guarantee the approval of your application.
 
 The key is to check early, without waiting for your next renewal, whenever you are unsure about your work.<br>
-HARUKA Gyoseishoshi Office helps you keep working in a way that matches your status of residence, through both assessments and applications. For details, please see our [fee schedule](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office helps you keep working in a way that matches your status of residence, through both assessments and applications. For details, please see our [fee schedule](https://haruka-legal.com/visa/fees/).
 
 ### References
 

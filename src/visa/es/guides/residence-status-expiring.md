@@ -97,7 +97,7 @@ Si se da cuenta de que su período de estancia ya venció, no decida por su cuen
 <h2 id="help">¿No sabe qué hacer?</h2>
 
 Lo que puede hacer cuando su período de estancia está por vencer depende de si continuará con las mismas actividades, de si estas cambiaron y de cuántos días le quedan. Lo más importante es presentar la solicitud a más tardar en la fecha de vencimiento.<br>
-HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos de la prórroga o del cambio, todo por correo electrónico o chat. Usted mismo presenta la solicitud, en la ventanilla de inmigración o en línea. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos de la prórroga o del cambio, todo por correo electrónico o chat. Usted mismo presenta la solicitud, en la ventanilla de inmigración o en línea. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

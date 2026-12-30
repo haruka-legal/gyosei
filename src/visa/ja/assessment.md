@@ -39,10 +39,10 @@ altUrls:
 <h2 id="plans">料金の目安</h2>
 
 <div class="plan-cards">
-<div class="plan-card"><p class="plan-name">ライト</p><p class="plan-price">30,000円</p><p class="plan-credit">申請に進むと10,000円差し引き</p><p class="plan-items">3項目まで</p><p class="plan-who">確認したいことがはっきりしている方に</p></div>
-<div class="plan-card plan-card-rec"><p class="plan-name">スタンダード<span class="plan-badge">おすすめ</span></p><p class="plan-price">45,000円</p><p class="plan-credit">申請に進むと20,000円差し引き</p><p class="plan-items">5項目まで</p><p class="plan-who">いくつかの疑問や申請前の不安をまとめて確認したい方に</p></div>
-<div class="plan-card"><p class="plan-name">総合調査</p><p class="plan-price">65,000円</p><p class="plan-credit">申請に進むと30,000円差し引き</p><p class="plan-items">8項目まで＋全体の方針</p><p class="plan-who">今後の手続きや対応の方針まで整理したい方に</p></div>
-<div class="plan-card"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-credit">申請に進むと40,000円差し引き</p><p class="plan-items">申請できる可能性のある在留資格をすべて洗い出し、比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p></div>
+<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">ライト</p><p class="plan-price">30,000円</p><p class="plan-credit">申請に進むと10,000円差し引き</p><p class="plan-items">3項目まで</p><p class="plan-who">確認したいことがはっきりしている方に</p><p class="plan-select">このプランで申し込む →</p></a>
+<a class="plan-card plan-card-rec" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">スタンダード<span class="plan-badge">おすすめ</span></p><p class="plan-price">45,000円</p><p class="plan-credit">申請に進むと20,000円差し引き</p><p class="plan-items">5項目まで</p><p class="plan-who">いくつかの疑問や申請前の不安をまとめて確認したい方に</p><p class="plan-select">このプランで申し込む →</p></a>
+<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">総合調査</p><p class="plan-price">65,000円</p><p class="plan-credit">申請に進むと30,000円差し引き</p><p class="plan-items">8項目まで＋全体の方針</p><p class="plan-who">今後の手続きや対応の方針まで整理したい方に</p><p class="plan-select">このプランで申し込む →</p></a>
+<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-credit">申請に進むと40,000円差し引き</p><p class="plan-items">申請できる可能性のある在留資格をすべて洗い出し、比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p><p class="plan-select">このプランで申し込む →</p></a>
 </div>
 
 <div class="gs-list">

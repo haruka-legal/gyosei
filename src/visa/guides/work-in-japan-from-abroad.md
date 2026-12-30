@@ -114,7 +114,7 @@ The initial review of your situation and a fee estimate are free.
 Online video consultations are available in Japanese. Consultations in English or Spanish are handled in writing by email or chat.
 
 The key is to check the requirements before you pay any agent, and to start the immigration procedure early once you receive a job offer.<br>
-HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We provide consultations on Japanese immigration procedures and help prepare application documents. For our fees, see [Our Fees](https://haruka-legal.com/visa/fees/).
 
 ### References
 

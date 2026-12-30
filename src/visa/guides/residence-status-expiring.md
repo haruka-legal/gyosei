@@ -97,7 +97,7 @@ If you realize your period of stay has expired, do not try to decide on your own
 <h2 id="help">Not sure what to do?</h2>
 
 What you can do when your period of stay is about to expire depends on whether you will continue the same activities, whether they have changed, and how many days you have left. What matters most is applying by the expiry date.<br>
-HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for an extension or change, all by email or chat. You submit the application yourself, at the immigration counter or online. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for an extension or change, all by email or chat. You submit the application yourself, at the immigration counter or online. For our fees, see [Our Fees](https://haruka-legal.com/visa/fees/).
 
 ### References
 

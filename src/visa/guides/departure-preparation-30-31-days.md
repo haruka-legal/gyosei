@@ -100,7 +100,7 @@ When you contact us, please let us know your current status of residence, expiry
 Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of our services and the applicable fees in advance. Consultations in English and Spanish are available by email or chat. Consultations in Japanese are also available by video call. As your time may be limited, we recommend contacting us as early as possible. Our support does not guarantee the approval of a status of residence.
 
 The key is to check your new expiry date and whether you have 30 or 31 days, and to decide early whether to reapply while preparing to leave.<br>
-HARUKA Gyoseishoshi Office helps you consider reapplying after a denial and prepares application documents. For details, please see our [fee schedule](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office helps you consider reapplying after a denial and prepares application documents. For details, please see our [fee schedule](https://haruka-legal.com/visa/fees/).
 
 ### References
 

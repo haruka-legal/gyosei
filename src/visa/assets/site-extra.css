@@ -34,7 +34,7 @@
 .guide-article{padding:56px 0 100px;}
 .guide-wrap{max-width:720px;margin:0 auto;padding:0 24px;}
 .guide-date{font-size:13.5px;color:var(--light);margin-bottom:14px;}
-.guide-title{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,4vw,40px);color:var(--ink);line-height:1.25;margin-bottom:20px;}
+.guide-title{font-family:'Plus Jakarta Sans','Noto Sans JP',sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);color:var(--ink);line-height:1.25;margin-bottom:20px;}
 .guide-lede{font-size:17px;color:var(--mid);line-height:1.65;margin-bottom:32px;font-style:italic;}
 .guide-body{font-size:17px;line-height:1.85;color:var(--ink);}
 .guide-body h2{font-size:22px;margin:38px 0 14px;color:var(--navy);font-weight:600;}
@@ -706,3 +706,22 @@ html[lang="es"] .fab-form span{font-size:8.5px}
 
 .info-page .home-faq{padding:8px 0 0;background:none}
 .info-page .home-faq .home-sec-inner{padding:0;max-width:none}
+
+.fees-page{padding-top:110px}
+@media(max-width:1024px){.fees-page{padding-top:90px}}
+@media(max-width:600px){.fees-page{padding-top:64px}}
+
+/* シンプルな見出し（明朝・斜体の青を使わない） */
+.sec-title,h1.hero-title,.cd-title,.info-title,.prof-name,.flow-title,.proc-title,.case-label,.free-banner h3,.fee-svc{font-weight:700;letter-spacing:.01em}
+.sec-title em,.info-title em,h1.hero-title em,.cd-title em{font-style:normal;color:inherit}
+.fee-price,.flow-price,.cd-fee-val,.pay-pct,.cf-val,.stat-n{font-weight:600}
+.fees-page #fees{padding-top:40px}
+
+/* 料金カード：押せることがわかる演出 */
+a.as-card,a.plan-card{display:block;color:inherit;text-decoration:none!important;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,background-color .18s ease}
+a.as-card:hover,a.as-card:focus-visible,a.plan-card:hover,a.plan-card:focus-visible{transform:translateY(-4px);border-color:var(--blue,#1a6fe0);box-shadow:0 14px 30px rgba(26,111,224,.18);background:#f5f9ff;outline:none}
+a.as-card-rec:hover,a.as-card-rec:focus-visible{border-color:var(--navy,#1f3b73);background:#eef4fc}
+a.as-card:active,a.plan-card:active{transform:translateY(-1px)}
+.as-select,.plan-select{margin-top:14px!important;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0);opacity:.75;transition:opacity .18s}
+a.as-card:hover .as-select,a.as-card:focus-visible .as-select,a.plan-card:hover .plan-select,a.plan-card:focus-visible .plan-select{opacity:1;text-decoration:underline}
+h1.hero-title em{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:inherit!important;animation:none!important;font-style:normal!important}

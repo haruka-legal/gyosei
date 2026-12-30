@@ -168,7 +168,7 @@ Realizamos una revisión inicial gratuita de su situación y le indicamos si pod
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat (LINE o WhatsApp). Las consultas en japonés también pueden hacerse por videollamada.
 
 Lo importante es revisar sus funciones en cuanto reciba la oferta de trabajo y empezar a prepararse para presentar la solicitud antes de finales de enero.<br>
-HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Ofrecemos asesoramiento sobre trámites migratorios en Japón y ayuda con la preparación de los documentos de solicitud. Consulte nuestras [tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

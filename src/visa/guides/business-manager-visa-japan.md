@@ -154,7 +154,7 @@ These are our professional fees. Company formation costs, government fees and th
 Consultations in English and Spanish are handled in writing, by email or chat. Consultations in Japanese are also available by video call.
 
 The key is to check whether you can meet the requirements before you set up the company and commit money.<br>
-HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We prepare Business Manager application documents and help you prepare for setting up your company. For details, please see our [fee schedule](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office is an administrative scrivener (Gyoseishoshi) office in Tokyo, run by a registered Gyoseishoshi. We prepare Business Manager application documents and help you prepare for setting up your company. For details, please see our [fee schedule](https://haruka-legal.com/visa/fees/).
 
 ### References
 

@@ -63,8 +63,9 @@ module.exports = {
         es: ["Una comparación de todos los estatus de residencia que podría solicitar", "Los requisitos de cada uno y si los cumple", "La opción que le recomendamos y los motivos"],
         ja: ["あなたの状況で申請できる可能性のある在留資格を、すべて洗い出して比較", "それぞれの要件と、満たしているかどうか", "いちばんおすすめの在留資格と、その理由"],
       },
-      cta: { en: "Ask us to compare your options", es: "Pídanos comparar sus opciones", ja: "候補を比べてほしい" },
+      cta: { en: "Request the Visa Pathway Assessment", es: "Solicitar la Evaluación de opciones de residencia", ja: "在留資格選定・比較調査を申し込む" },
     },
+    selectLabel: { en: "Choose this plan →", es: "Elegir este plan →", ja: "このプランで申し込む →" },
     creditLabel: { en: "¥{n} off if you apply with us", es: "¥{n} de descuento si solicita con nosotros", ja: "申請に進むと{n}円差し引き" },
     notes: {
       en: ["Time to answer: usually within 7 business days after we have all the necessary documents", "If you ask us to file a Certificate of Eligibility, change of status, permanent residency or naturalization application within 3 months after the assessment, we deduct the amount shown above from the application fee (one application per assessment; the deduction cannot exceed the application fee)", "Priority service (within 3 business days): +¥15,000 (eligible cases only)", "Cases involving two or more people, and complex cases, are quoted individually"],

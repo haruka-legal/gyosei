@@ -116,7 +116,7 @@ Con el permiso general (包括許可), en principio pueden trabajar hasta 28 hor
 <h2 id="help">¿No sabe cómo prepararse para vivir en Japón con su familia?</h2>
 
 Que su familia pueda acompañarle depende de su estatus de residencia, del parentesco y de sus ingresos. Lo más importante es revisar las opciones de su familia al mismo tiempo que elige su propio estatus de residencia.<br>
-HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos del estatus de residencia de su familia, todo por correo electrónico o chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office revisa la situación de cada persona y le ayuda a preparar los documentos del estatus de residencia de su familia, todo por correo electrónico o chat. Para conocer nuestras tarifas, consulte [Nuestras tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

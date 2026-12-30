@@ -90,7 +90,7 @@ Depending on their nationality, your parents may need to obtain a visa in advanc
 <h2 id="help">Need advice on bringing your parents to Japan?</h2>
 
 Whether you can bring your parents to Japan depends greatly on your status of residence, your parents' age and health, and their family situation in your home country. What matters most is checking which options are available before your parents come to Japan.<br>
-HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for bringing your parents to Japan. We provide assistance by email and chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for bringing your parents to Japan. We provide assistance by email and chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/fees/).
 
 ### References
 

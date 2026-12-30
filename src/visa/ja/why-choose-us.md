@@ -58,5 +58,5 @@ altUrls:
 </div>
 <hr>
 
-まずは、現在の状況やご希望をお聞かせください。お問い合わせとお見積もりは無料です。個別のご相談や詳しい調査が必要な場合は、事前に業務の内容と料金をご案内します。料金の目安は[こちら](https://haruka-legal.com/visa/ja/#fees)をご覧ください。<br>
+まずは、現在の状況やご希望をお聞かせください。お問い合わせとお見積もりは無料です。個別のご相談や詳しい調査が必要な場合は、事前に業務の内容と料金をご案内します。料金の目安は[こちら](https://haruka-legal.com/visa/ja/fees/)をご覧ください。<br>
 日本語・英語・スペイン語で対応しています。ご相談・ご依頼は、[WhatsApp](https://wa.me/message/4LGRAXE7VN4ZB1)・[LINE](https://lin.ee/Sgysu6a)・[お問い合わせフォーム](https://haruka-legal.com/visa/ja/#info)から受け付けています。

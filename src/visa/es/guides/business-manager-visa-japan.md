@@ -154,7 +154,7 @@ Estos son nuestros honorarios. Los gastos de constitución de la empresa, las ta
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat. Las consultas en japonés también pueden hacerse por videollamada.
 
 Lo importante es comprobar si puede cumplir los requisitos antes de constituir la empresa e invertir dinero.<br>
-HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Preparamos los documentos de solicitud del estatus de Gestión Empresarial y le ayudamos con los preparativos para constituir su empresa. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/#fees).
+HARUKA Gyoseishoshi Office es un despacho de gyoseishoshi (profesional con habilitación oficial en Japón) ubicado en Tokio. Preparamos los documentos de solicitud del estatus de Gestión Empresarial y le ayudamos con los preparativos para constituir su empresa. Para más información, consulte nuestras [tarifas](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

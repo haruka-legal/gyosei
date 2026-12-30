@@ -30,7 +30,7 @@
 {% set f = fx[lang] %}
 <section id="fees">
 <div class="fees-inner">
-<div class="sec-eyebrow">{{ f.eyebrow }}</div>
+{% if f.eyebrow != (f.title | striptags) %}<div class="sec-eyebrow">{{ f.eyebrow }}</div>{% endif %}
 <h2 class="sec-title">{{ f.title | safe }}</h2>
 <p class="sec-lead" style="margin-bottom:20px">{{ f.lead }}</p>
 {% include "partials/currency-toggle.njk" %}
@@ -45,7 +45,7 @@
 <a class="as-choice as-choice-b" href="#as-pathway"><span class="as-choice-mark">B</span><span class="as-choice-body"><strong>{{ as.chooser.b.title[lang] }}</strong><span>{{ as.chooser.b.desc[lang] }}</span><em>{{ as.chooser.b.go[lang] }} ↓</em></span></a>
 </div>
 <div class="as-cards" id="as-plans">
-{% for pl in as.plans %}<div class="as-card{% if pl.rec %} as-card-rec{% endif %}">
+{% for pl in as.plans %}<a class="as-card{% if pl.rec %} as-card-rec{% endif %}" href="{{ as.ctaUrl[lang] }}">
 {% if pl.badge %}<p class="as-badge">{{ pl.badge[lang] }}</p>{% endif %}
 <p class="as-name">{{ pl.name[lang] }}</p>
 <p class="as-price">{{ price(pl) }}</p>
@@ -53,7 +53,8 @@
 <p class="as-items">{{ pl.items[lang] }}</p>
 <p class="as-who">{{ pl.who[lang] }}</p>
 {% if pl.hint %}<p class="as-hint">{{ pl.hint[lang] }}</p>{% endif %}
-</div>
+<p class="as-select">{{ as.selectLabel[lang] }}</p>
+</a>
 {% endfor %}</div>
 <p class="as-includes">{{ as.includes[lang] }}</p>
 <ul class="as-notes">{% for n in as.notes[lang] %}<li>{{ n }}</li>{% endfor %}</ul>

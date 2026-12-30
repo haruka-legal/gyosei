@@ -111,7 +111,7 @@ The review takes a long time and can take close to a year.
 <h2 id="help">Thinking about permanent residency?</h2>
 
 Whether you can get permanent residency is decided not only by how many years you have lived in Japan, but by your life here as a whole, including your income, pension, how you have paid your taxes, and your Japanese language ability. What matters most is checking the requirements and starting to prepare several years before you apply.<br>
-HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for your permanent residency application, all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office reviews each person's situation and helps you prepare the documents for your permanent residency application, all by email or chat. For our fees, see [Our Fees](https://haruka-legal.com/visa/fees/).
 
 ### References
 

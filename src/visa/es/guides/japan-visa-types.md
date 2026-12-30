@@ -159,7 +159,7 @@ Los nombres en español de esta tabla son traducciones explicativas, no nombres 
 
 <h2 id="help">¿Tiene dudas sobre su situación?</h2>
 
-Hay muchos estatus de residencia, y puede ser difícil saber cuál se ajusta a su situación o qué permite su estatus actual. Lo más importante es comprobar el alcance de su estatus antes de que cambien su trabajo o su vida. HARUKA Gyoseishoshi Office le ayuda a comprobar su estatus de residencia y a realizar los trámites de cambio de estatus, todo por correo electrónico o chat. Para conocer nuestros honorarios, consulte [Nuestros Honorarios](https://haruka-legal.com/visa/es/#fees).
+Hay muchos estatus de residencia, y puede ser difícil saber cuál se ajusta a su situación o qué permite su estatus actual. Lo más importante es comprobar el alcance de su estatus antes de que cambien su trabajo o su vida. HARUKA Gyoseishoshi Office le ayuda a comprobar su estatus de residencia y a realizar los trámites de cambio de estatus, todo por correo electrónico o chat. Para conocer nuestros honorarios, consulte [Nuestros Honorarios](https://haruka-legal.com/visa/es/fees/).
 
 ### Referencias
 

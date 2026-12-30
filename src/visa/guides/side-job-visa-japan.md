@@ -99,7 +99,7 @@ When you contact us, please let us know:
 Initial inquiries and fee estimates are free of charge. If an individual consultation or detailed assessment is required, we will explain the scope of our services and the applicable fees in advance. Consultations in English and Spanish are available by email or chat. Consultations in Japanese are also available by video call. Our support does not guarantee the outcome of your application.
 
 The key is to check the necessary procedures before you start a side job.<br>
-HARUKA Gyoseishoshi Office helps you take on new ways of working while following the rules of your status of residence, through both assessments and applications. For details, please see our [fee schedule](https://haruka-legal.com/visa/#fees).
+HARUKA Gyoseishoshi Office helps you take on new ways of working while following the rules of your status of residence, through both assessments and applications. For details, please see our [fee schedule](https://haruka-legal.com/visa/fees/).
 
 ### References
 
