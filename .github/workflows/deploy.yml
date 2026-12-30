@@ -4,6 +4,9 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  schedule:
+    # 毎日 0:05（日本時間）に作り直し、日付が来たお知らせ・記事を自動で公開する
+    - cron: "5 15 * * *"
 
 permissions:
   contents: read
