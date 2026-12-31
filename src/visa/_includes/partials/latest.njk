@@ -1,0 +1,13 @@
+{%- if lang == 'en' %}{% set L = collections.guidesEn %}{% set base = '/guides/' %}{% set T = ['Latest updates','New guide','All guides'] %}
+{%- elif lang == 'es' %}{% set L = collections.guidesEs %}{% set base = '/es/guides/' %}{% set T = ['Novedades','Nueva guía','Todas las guías'] %}
+{%- else %}{% set L = collections.guidesJa %}{% set base = '/ja/guides/' %}{% set T = ['新着情報','新しい記事','記事の一覧'] %}{% endif %}
+<section class="latest" aria-labelledby="latest-h">
+<div class="latest-in">
+<div class="latest-head"><h2 id="latest-h">{{ T[0] }}</h2><a href="{{ base | url }}">{{ T[2] }}</a></div>
+<ul class="latest-list">
+{%- for g in L | head(3) %}
+<li><a href="{{ g.url | url }}"><time datetime="{{ g.date | dateISO }}">{% if lang == 'en' %}{{ g.date | dateEn }}{% elif lang == 'es' %}{{ g.date | dateEs }}{% else %}{{ g.date | dateJa }}{% endif %}</time><span class="latest-tag">{{ T[1] }}</span><span class="latest-title">{{ g.data.title }}</span></a></li>
+{%- endfor %}
+</ul>
+</div>
+</section>

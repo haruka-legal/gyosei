@@ -282,3 +282,60 @@ section{border-top:1px solid var(--hair)!important}
 #features .ft-body{color:var(--mid)!important}
 #features a[class*="btn"],#features .ft-more,#features .proc-inner>p a,#features .proc-inner>a{border-color:var(--act)!important;color:var(--act)!important}
 @media (min-width:901px){#features .proc-inner{padding:0!important}}
+
+/* ===== facts strip ===== */
+.facts{border-top:none!important;padding:0 40px!important;background:#fff}
+.facts-in{max-width:1240px;margin:0 auto;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink-2);border-bottom:1px solid var(--hair)}
+.facts-in li{padding:26px 24px 26px 0;display:flex;flex-direction:column;gap:6px}
+.facts-in li+li{padding-left:24px;border-left:1px solid var(--hair)}
+.facts-in strong{font-size:17px;font-weight:500;color:var(--ink-2);line-height:1.35;letter-spacing:-.01em}
+.facts-in span{font-size:13.5px;color:var(--graphite)}
+
+/* ===== latest updates ===== */
+.latest{border-top:none!important;padding:64px 40px 24px!important;background:#fff}
+.latest-in{max-width:1240px;margin:0 auto}
+.latest-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px}
+.latest-head h2{font-size:22px!important;margin:0!important}
+.latest-head a{font-size:14px;color:var(--act);font-weight:500}
+.latest-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink-2)}
+.latest-list li{border-bottom:1px solid var(--hair)}
+.latest-list a{display:grid;grid-template-columns:170px 110px 1fr;align-items:baseline;gap:16px;padding:18px 0;color:var(--ink-2);text-decoration:none}
+.latest-list a:hover .latest-title{text-decoration:underline;text-underline-offset:3px}
+.latest-list time{font-size:14px;color:var(--graphite);font-variant-numeric:tabular-nums}
+.latest-tag{font-size:12.5px;color:var(--act);border:1px solid var(--act);padding:2px 8px;justify-self:start;font-weight:500}
+.latest-title{font-size:16px;font-weight:500;line-height:1.5}
+
+/* ===== corporate footer ===== */
+.site-foot{background:#fff!important;color:var(--ink-2)!important;border-top:1px solid var(--ink-2);padding:64px 40px 28px!important}
+.foot-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.foot-name{font-size:20px;font-weight:600;letter-spacing:-.01em;margin:0}
+.foot-ja{font-size:14px;color:var(--graphite);margin:4px 0 18px}
+.foot-meta{font-size:13px;line-height:1.8;color:var(--graphite);margin:0}
+.foot-col p{font-size:13px;font-weight:600;color:var(--ink-2);margin:0 0 14px}
+.foot-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.foot-col a{font-size:14px;color:var(--graphite)!important;text-decoration:none}
+.foot-col a:hover{color:var(--ink-2)!important;text-decoration:underline}
+.foot-bottom{max-width:1240px;margin:48px auto 0;padding-top:20px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;font-size:12.5px;color:var(--graphite)}
+.foot-bottom a{color:var(--graphite)!important}
+
+@media (max-width:900px){
+  .facts{padding:0 20px!important}
+  .facts-in{grid-template-columns:1fr 1fr}
+  .facts-in li{padding:18px 12px 18px 0!important;border-left:none!important}
+  .facts-in li:nth-child(2n){padding-left:14px!important;border-left:1px solid var(--hair)!important}
+  .facts-in li:nth-child(n+3){border-top:1px solid var(--hair)}
+  .facts-in strong{font-size:15px}
+  .facts-in span{font-size:12.5px}
+  .latest{padding:48px 20px 8px!important}
+  .latest-list a{grid-template-columns:auto 1fr;row-gap:6px;column-gap:10px;padding:16px 0}
+  .latest-title{grid-column:1/-1;font-size:15px}
+  .site-foot{padding:48px 20px 96px!important}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:32px 20px}
+  .foot-brand{grid-column:1/-1}
+  .foot-bottom{flex-direction:column;gap:8px}
+}
+.foot-col ul,.foot-col li{padding:0!important;margin:0!important}
+.foot-col li::before{display:none!important}
+.foot-col a{padding:0!important;display:inline-block}
+.hero-inner{padding-bottom:56px!important}
+@media (max-width:900px){.foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.hero-inner{padding-bottom:40px!important}}

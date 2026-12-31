@@ -34,6 +34,7 @@ module.exports = function (eleventyConfig) {
     return `${dt.getFullYear()}年${dt.getMonth() + 1}月${dt.getDate()}日`;
   });
 
+  eleventyConfig.addFilter("head", (a, n) => (a || []).slice(0, n));
   eleventyConfig.addFilter("dateISO", (d) => new Date(d).toISOString());
 
   eleventyConfig.addFilter("byTag", (articles, tag) =>
