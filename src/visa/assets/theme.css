@@ -227,3 +227,19 @@ h1.hero-title{grid-column:1/-1!important;grid-row:2!important;font-size:clamp(40
   .as-pathway{border-radius:2px!important}
 }
 :lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) .hero-desc,:lang(ja) .sec-lead{word-break:auto-phrase}
+
+/* ===== brighter variant: office blue buttons, pale blue-white grounds ===== */
+:root{--ev:#1E4F8C;--act:#1E4F8C;--act-dark:#173E6E;--mist:#F2F6FB;--ev-soft:#E5EEF8;--hair:#DDE5EE;--pale:#F2F6FB;--light-bg:#F2F6FB;--blue:#1E4F8C}
+.btn-free,.hdr-cta-form,.as-btn{background:var(--act)!important;border-color:var(--act)!important;color:#fff!important}
+.btn-free:hover,.hdr-cta-form:hover{background:var(--act-dark)!important}
+.as-badge{background:var(--act)!important}
+.as-card-rec{border-color:var(--act)!important;background:#fff!important}
+.as-pathway{background:var(--act-dark)!important}
+#cases,#info,.as-notes,.fee-common{background:var(--mist)!important}
+.btn-ghost{border-color:var(--act)!important;color:var(--act)!important}
+.btn-ghost:hover{background:var(--act)!important;color:#fff!important}
+.hero-horizon i,.hero-horizon::after{background:var(--ink-2)!important}
+@media (max-width:700px){.fab-form{background:var(--act)!important}}
+.as-notes{background:transparent!important}
+.cur-btn.active,.as-choice-b .as-choice-mark{background:var(--act)!important;color:#fff!important}
+:root{--mist:#EEF4FA}
