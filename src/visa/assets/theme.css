@@ -7,16 +7,16 @@
 @font-face{font-family:"Instrument Sans";font-weight:600;font-display:swap;src:url(fonts/instrument-sans-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
 :root{
-  --ev:#1F4D45;        /* tokiwa evergreen */
-  --ev-soft:#E6EEEB;
+  --ev:#1D3A5F;        /* ink blue */
+  --ev-soft:#E7EDF4;
   --ink-2:#1C2321;
   --graphite:#58625F;
   --hair:#DCE2E0;
   --mist:#F3F5F4;
   --navy:#1C2321;--navy-dark:#1C2321;--navy-mid:#2E3A37;
-  --blue:#1F4D45;--sky:#3D6B61;--sky-light:#CFDDD9;
+  --blue:#1D3A5F;--sky:#3F5F86;--sky-light:#CBD7E6;
   --pale:#F3F5F4;--light-bg:#EEF2F0;
-  --ink:#1C2321;--mid:#4A5451;--light:#7A8481;--gold:#1F4D45;
+  --ink:#1C2321;--mid:#4A5451;--light:#7A8481;--gold:#1D3A5F;
   --border:#DCE2E0;--shadow:none;--radius:2px;
 }
 html body,body button,body input,body select,body textarea,
@@ -104,7 +104,7 @@ a{text-underline-offset:3px}
 .ft-num{font-family:"Instrument Sans",sans-serif!important;font-size:15px!important;font-weight:500!important;color:var(--ev)!important;padding-top:4px}
 .as-credit{background:var(--ev-soft)!important;color:var(--ev)!important;border-radius:2px!important}
 .as-pw-credit{color:var(--ev)!important;border-radius:2px!important}
-.as-pw-lead,.as-pw-sub{color:#BFD3CD!important}
+.as-pw-lead,.as-pw-sub{color:#C5D3E4!important}
 .free-banner{background:var(--ev)!important}
 #info{background:var(--mist)!important}
 .hero-btns{justify-content:flex-start!important}
@@ -127,3 +127,5 @@ a{text-underline-offset:3px}
 .hero-horizon::after{content:"";display:block;height:1px;margin-top:3px;background:var(--ink-2);transform:scaleX(0);transform-origin:left;animation:hkLine 1.2s cubic-bezier(.6,0,.2,1) .6s forwards}
 @media (prefers-reduced-motion:reduce){.hero-horizon::after{animation:none;transform:none}}
 @media (max-width:900px){.hero-mark-word{font-size:18vw!important}}
+.hero-mark-word{font-size:clamp(44px,6vw,92px)!important}
+@media (max-width:900px){.hero-mark-word{font-size:15vw!important}}
