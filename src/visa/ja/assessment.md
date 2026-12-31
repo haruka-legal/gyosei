@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 lang: ja
 permalink: /ja/assessment/
-title: "在留資格の事前調査 | HARUKA Gyoseishoshi Office（遥か行政書士事務所）"
+title: "日本のビザ・在留資格の事前調査 | 遥か行政書士事務所"
 heading: "在留資格の事前調査"
 description: "申請の前に、行政書士があなたの状況を調べて、選んだ項目ごとに書面（PDF）でお答えします。30,000円から。日本語・英語・スペイン語に対応しています。"
 altUrls:

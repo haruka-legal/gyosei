@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 lang: en
 permalink: /assessment/
-title: "Preliminary Assessment | HARUKA Gyoseishoshi Office (Japanese Visa & Immigration Support)"
+title: "Japan Visa Preliminary Assessment | HARUKA Gyoseishoshi Office"
 heading: "Preliminary Assessment"
 description: "Before you apply, a licensed gyoseishoshi researches your situation and answers each topic you choose in a written report (PDF). From ¥30,000. In English, Spanish or Japanese."
 altUrls:

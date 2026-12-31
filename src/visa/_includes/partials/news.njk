@@ -1,0 +1,18 @@
+{% if news.length %}
+<section class="v-news" aria-label="News">
+{% for n in news %}{% set t = n[lang] %}
+<div class="v-news-in">
+<p class="v-news-t">{{ t.title }}</p>
+<p class="v-news-b">{{ t.body }}</p>
+<p class="v-news-s">HARUKA Gyoseishoshi Office</p>
+</div>
+{% endfor %}
+</section>
+<style>
+.v-news{padding:28px 20px 8px}
+.v-news-in{max-width:760px;margin:0 auto;padding:22px 24px;border:1px solid var(--border);border-radius:14px;background:var(--pale)}
+.v-news-t{font-weight:700;font-size:18px;color:var(--navy);margin:0 0 6px}
+.v-news-b{font-size:15.5px;line-height:1.85;color:var(--mid);margin:0}
+.v-news-s{font-size:13.5px;color:var(--light);margin:10px 0 0;text-align:right}
+</style>
+{% endif %}

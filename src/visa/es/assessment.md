@@ -2,7 +2,7 @@
 layout: layouts/page.njk
 lang: es
 permalink: /es/assessment/
-title: "Evaluación previa | HARUKA Gyoseishoshi Office (trámites de inmigración en Japón)"
+title: "Evaluación previa de visa para Japón | HARUKA Gyoseishoshi Office"
 heading: "Evaluación previa"
 description: "Antes de presentar su solicitud, un gyoseishoshi investiga su situación y responde cada tema que elija en un informe escrito (PDF). Desde ¥30,000. En español, inglés o japonés."
 altUrls:
