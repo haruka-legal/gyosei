@@ -1,9 +1,11 @@
 // 外国人向けサイトのトップに出す短いお知らせ（3言語）。
 // from〜until（日本時間の日付）のあいだにビルドされたときだけ表示する。
 // 毎日0:05に自動ビルドされるので、期間が来れば自動で出て、過ぎれば自動で消える。
+// draft: true のものは表示しない（文面を直している途中など）。
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const items = [
   {
+    draft: true, // 本人が文面を直してから公開
     from: "2027-01-01",
     until: "2027-01-31",
     en: {
@@ -20,4 +22,4 @@ const items = [
     },
   },
 ];
-module.exports = items.filter((n) => n.from <= today && today <= n.until);
+module.exports = items.filter((n) => !n.draft && n.from <= today && today <= n.until);
