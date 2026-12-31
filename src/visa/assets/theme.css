@@ -269,3 +269,4 @@ section{border-top:1px solid var(--hair)!important}
 @media (max-width:900px){#features .ft-list{grid-template-columns:1fr}#features .proc-inner{padding:0 20px!important}}
 #features .ft-list{max-width:none!important;width:100%}#features .ft-item{grid-template-columns:40px 1fr!important}
 #features .ft-item{align-content:start!important}
+@media (min-width:901px){.hero-mark,.hero-horizon,.hero-inner{max-width:1320px!important}}
