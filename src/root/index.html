@@ -221,6 +221,27 @@
     .greet-in{grid-template-columns:1fr;gap:20px}
     .greet-ph{max-width:none;aspect-ratio:4/3}
   }
+  /* スマホでは業務カードを「左に小さい写真・右に文字」のコンパクトな形にする */
+  @media (max-width:600px){
+    .cards{gap:0}
+    .cards li{border-bottom:1px solid var(--line)!important}
+    .cards li:first-child{border-bottom:none!important}
+    .routes.cards a:not(.sub):not(.intl){flex-direction:row;gap:14px;align-items:flex-start;padding:16px 0!important}
+    .cards .ph{flex:0 0 34%;border-radius:10px}
+    .routes.cards .thumb{aspect-ratio:1/1;object-fit:cover}
+    .cards .body{padding:0}
+    .cards .t{font-size:16.5px;line-height:1.45}
+    .cards .d{font-size:13.5px;line-height:1.65;margin:4px 0 8px}
+    .cards .body::after{margin-top:0!important;font-size:13px;padding-bottom:2px}
+    .cards .soon{margin-bottom:4px}
+    .routes.cards li.has-pill a.en-pill.en-pill{display:none!important}
+    .routes a.intl-m{margin:0 0 16px}
+    /* 代表挨拶は最初の2段落だけ見せ、「続きを読む」で開く */
+    .greet-tx:not(.open) p:nth-of-type(n+3):not(.greet-name){display:none}
+    .greet-open{display:inline-block;margin:0 0 4px;padding:0 0 3px;border:none;border-bottom:1px solid var(--blue);background:none;color:var(--blue);font:inherit;font-size:14.5px;letter-spacing:.06em;cursor:pointer}
+    .greet-tx.open .greet-open{display:none}
+  }
+  @media (min-width:601px){.greet-open{display:none}}
   @media (min-width:601px) and (max-width:900px){
     .routes.cards a:not(.sub):not(.intl){flex-direction:row;gap:24px;align-items:flex-start}
     .cards .ph{flex:0 0 40%}
@@ -288,6 +309,7 @@
           <p>行政書士は、役所への申請や届出、契約書などの書類作成を通じて、皆さまの暮らしや事業を支える仕事です。</p>
           <p>「こんなことも相談していいのかな」「何から始めればいいのか分からない」といった段階でも、どうぞお気軽にお話しください。</p>
           <p>まだ具体的な形になっていないことも、一緒に考え、解決策を見つけていきましょう。</p>
+          <button class="greet-open" type="button" onclick="this.parentNode.classList.add('open')">続きを読む</button>
           <p class="greet-name">遥か行政書士事務所 代表行政書士<br><strong>岸 はるか</strong><span>東京都行政書士会所属　登録番号 第26083037号</span></p>
           <a class="greet-more" href="gyosei/#profile">代表挨拶をもっと読む →</a>
         </div>
