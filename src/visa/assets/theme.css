@@ -243,3 +243,29 @@ h1.hero-title{grid-column:1/-1!important;grid-row:2!important;font-size:clamp(40
 .as-notes{background:transparent!important}
 .cur-btn.active,.as-choice-b .as-choice-mark{background:var(--act)!important;color:#fff!important}
 :root{--mist:#EEF4FA}
+
+/* ===== corporate variant: white grounds, deep navy, one navy band ===== */
+:root{--act:#0F2B4C;--act-dark:#0A1F38;--ev:#0F2B4C;--mist:#FFFFFF;--ev-soft:#EDF1F6;--hair:#E1E5EA}
+#cases,#info,.fee-common{background:#fff!important}
+section{border-top:1px solid var(--hair)!important}
+.hero{border-top:none!important}
+.case-btn{background:#fff!important}
+.sec-eyebrow{color:var(--act)!important;font-weight:600!important;font-size:13px!important;letter-spacing:.02em!important}
+/* features as the single navy band */
+#features{background:var(--act)!important;border-top:none!important}
+#features .sec-eyebrow{color:#9FB4CC!important}
+#features .sec-title{color:#fff!important}
+#features .ft-list{border-top:1px solid rgba(255,255,255,.35)!important}
+#features .ft-item{background:transparent!important;border:none!important;border-bottom:1px solid rgba(255,255,255,.16)!important;margin:0!important;padding:26px 0!important}
+#features .ft-num{color:#9FB4CC!important}
+#features .ft-title{color:#fff!important}
+#features .ft-body{color:#C9D4E1!important}
+#features a[class*="btn"],#features .ft-more,#features .proc-inner>p a,#features .proc-inner>a{background:transparent!important;border-color:rgba(255,255,255,.6)!important;color:#fff!important}
+:root{--pale:#FFFFFF;--light-bg:#F5F6F8}
+#fees{background:#fff!important}
+.flow-num{background:#fff!important;border:1.5px solid var(--act)!important;color:var(--act)!important}
+#features .proc-inner{max-width:1240px!important;padding:0 40px!important}
+#features .ft-list{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+@media (max-width:900px){#features .ft-list{grid-template-columns:1fr}#features .proc-inner{padding:0 20px!important}}
+#features .ft-list{max-width:none!important;width:100%}#features .ft-item{grid-template-columns:40px 1fr!important}
+#features .ft-item{align-content:start!important}
