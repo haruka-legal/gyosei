@@ -118,3 +118,12 @@ a{text-underline-offset:3px}
 }
 @media (max-width:900px){.hero-mark-word{font-size:21vw}}
 .guide-lede,em,.info-title em{font-style:normal!important}
+
+/* masthead: smaller, newspaper-like rules */
+.hero-mark{padding-top:clamp(32px,4.5vw,64px)!important}
+.hero-mark-word{font-size:clamp(56px,9vw,132px)!important;letter-spacing:-.04em!important}
+.hero-horizon{margin-top:14px!important}
+.hero-horizon i{height:3px!important;background:var(--ink-2)!important;}
+.hero-horizon::after{content:"";display:block;height:1px;margin-top:3px;background:var(--ink-2);transform:scaleX(0);transform-origin:left;animation:hkLine 1.2s cubic-bezier(.6,0,.2,1) .6s forwards}
+@media (prefers-reduced-motion:reduce){.hero-horizon::after{animation:none;transform:none}}
+@media (max-width:900px){.hero-mark-word{font-size:18vw!important}}
