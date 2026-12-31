@@ -270,3 +270,15 @@ section{border-top:1px solid var(--hair)!important}
 #features .ft-list{max-width:none!important;width:100%}#features .ft-item{grid-template-columns:40px 1fr!important}
 #features .ft-item{align-content:start!important}
 @media (min-width:901px){.hero-mark,.hero-horizon,.hero-inner{max-width:1320px!important}}
+
+/* drop the navy band: features back on white, ruled two-column list */
+#features{background:#fff!important;border-top:1px solid var(--hair)!important}
+#features .sec-eyebrow{color:var(--act)!important}
+#features .sec-title{color:var(--ink-2)!important}
+#features .ft-list{border-top:1px solid var(--ink-2)!important}
+#features .ft-item{border-bottom:1px solid var(--hair)!important}
+#features .ft-num{color:var(--act)!important}
+#features .ft-title{color:var(--ink-2)!important}
+#features .ft-body{color:var(--mid)!important}
+#features a[class*="btn"],#features .ft-more,#features .proc-inner>p a,#features .proc-inner>a{border-color:var(--act)!important;color:var(--act)!important}
+@media (min-width:901px){#features .proc-inner{padding:0!important}}
