@@ -78,6 +78,16 @@ module.exports = {
     moreUrl: { en: "/visa/assessment/", es: "/visa/es/assessment/", ja: "/visa/ja/assessment/" },
   },
 
+  // トップページに出す代表的な料金（日本人向けの総合トップと同じ金額）
+  summary: [
+    { jpy: 130000, from: true, label: { en: "Work visa — hiring from abroad (Certificate of Eligibility)", es: "Visa de trabajo — contratación desde el extranjero (Certificado de Elegibilidad)", ja: "就労ビザ（海外からの呼び寄せ）" } },
+    { jpy: 120000, label: { en: "Spouse visa (Certificate of Eligibility / change of status)", es: "Visa de cónyuge (Certificado de Elegibilidad / cambio de estatus)", ja: "配偶者ビザ（認定・変更）" } },
+    { jpy: 110000, label: { en: "Dependent (Family Stay) visa (Certificate of Eligibility / change of status)", es: "Visa de Dependiente (Certificado de Elegibilidad / cambio de estatus)", ja: "家族滞在（認定・変更）" } },
+    { jpy: 45000, from: true, label: { en: "Extension of period of stay", es: "Renovación del período de estancia", ja: "在留期間の更新" } },
+    { jpy: 330000, from: true, label: { en: "Business Manager visa (Certificate of Eligibility / change of status)", es: "Visa de Gestión Empresarial (Certificado de Elegibilidad / cambio de estatus)", ja: "経営管理ビザ（認定・変更）" } },
+    { jpy: 145000, from: true, label: { en: "Permanent residency", es: "Residencia permanente", ja: "永住許可申請" } },
+    { jpy: 185000, from: true, label: { en: "Naturalization", es: "Naturalización", ja: "帰化申請" } },
+  ],
   groups: [
     {
       title: { en: "For Companies — Hiring Foreign Employees", es: "Para Empresas — Contratación de Extranjeros", ja: "企業向け｜外国人雇用サポート" },

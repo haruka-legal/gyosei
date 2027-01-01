@@ -77,8 +77,8 @@
 <div class="fee-sum">
 <h3 class="fee-group-title">{{ sx.t }}</h3>
 <ul class="fee-sum-list">
-{%- for g in fees.groups %}{% set mn = 0 %}{% for tb in g.tables %}{% if tb.kind != 'extra' and tb.kind != 'monthly' %}{% for r in tb.rows %}{% if r.jpy and (mn == 0 or r.jpy < mn) %}{% set mn = r.jpy %}{% endif %}{% endfor %}{% endif %}{% endfor %}
-<li><a href="{{ sx.url | url }}"><span class="fee-sum-name">{{ g.title[lang] }}</span>{% if mn %}<span class="fee-sum-px">{{ price({jpy: mn, from: true}) }}</span>{% endif %}</a></li>
+{%- for r in fees.summary %}
+<li><a href="{{ sx.url | url }}"><span class="fee-sum-name">{{ r.label[lang] }}</span><span class="fee-sum-px">{{ price(r) }}</span></a></li>
 {%- endfor %}
 </ul>
 <a class="fee-sum-all" href="{{ sx.url | url }}">{{ sx.all }}</a>

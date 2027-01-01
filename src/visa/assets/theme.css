@@ -375,3 +375,23 @@ section{border-top:1px solid var(--hair)!important}
   .as-card .as-select{grid-column:1/-1;margin:10px 0 0!important;font-size:14px!important;text-align:left!important}
   .as-card-rec{padding-top:24px!important}
 }
+
+/* simple flow on the top page */
+.flow-s{padding:88px 40px!important;background:#fff}
+.flow-s-in{max-width:1240px;margin:0 auto}
+.flow-s-list{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink-2)}
+.flow-s-list li{padding:24px 24px 8px 0;margin:0}
+.flow-s-list li+li{padding-left:24px;border-left:1px solid var(--hair)}
+.flow-s-list li::before{display:none}
+.flow-s-n{display:inline-flex;width:30px;height:30px;border:1.5px solid var(--act);border-radius:50%;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:var(--act)}
+.flow-s-t{font-size:17px;font-weight:600;color:var(--ink-2);margin:14px 0 6px;line-height:1.4}
+.flow-s-d{font-size:14.5px;color:var(--mid);line-height:1.7;margin:0}
+.flow-s-more{display:inline-block;margin-top:32px;font-size:15px;font-weight:500;color:var(--act)!important;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:900px){
+  .flow-s{padding:56px 20px!important}
+  .flow-s-list{grid-template-columns:1fr;margin-top:24px}
+  .flow-s-list li,.flow-s-list li+li{display:grid;grid-template-columns:30px 1fr;column-gap:14px;padding:18px 0;border-left:none;border-bottom:1px solid var(--hair)}
+  .flow-s-n{grid-row:1/3}
+  .flow-s-t{margin:3px 0 4px;font-size:16px}
+  .flow-s-d{grid-column:2;font-size:14px}
+}

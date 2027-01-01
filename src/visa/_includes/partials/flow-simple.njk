@@ -1,0 +1,20 @@
+{%- set FL = {
+  en: {eb:"How It Works", t:"From First Contact to Your Application", more:"See the full process and terms", url:"/fees/#process",
+       s:[["Contact us","Send us a message on LINE, WhatsApp or our contact form."],["Free quote","We review your situation and tell you which procedure you need and the fee."],["Preliminary Assessment (if needed)","We check whether you can apply and answer in writing."],["Engagement and application","Once the agreement and payment are confirmed, we start preparing your application."]]},
+  es: {eb:"Cómo trabajamos", t:"Desde el primer contacto hasta su solicitud", more:"Ver el proceso completo y las condiciones", url:"/es/fees/#process",
+       s:[["Contáctenos","Escríbanos por LINE, WhatsApp o el formulario de contacto."],["Presupuesto gratuito","Revisamos su situación y le indicamos el trámite necesario y los honorarios."],["Evaluación previa (si es necesaria)","Comprobamos si puede presentar la solicitud y le respondemos por escrito."],["Encargo y solicitud","Una vez confirmados el acuerdo y el pago, empezamos a preparar su solicitud."]]},
+  ja: {eb:"ご依頼の流れ", t:"ご相談から申請までの流れ", more:"流れと条件を詳しく見る", url:"/ja/fees/#process",
+       s:[["お問い合わせ","LINE・WhatsApp・お問い合わせフォームからご連絡ください。"],["無料のお見積もり","ご状況を伺い、必要な手続きと料金をご案内します。"],["事前調査（必要な場合）","申請できそうかを調べ、書面でお答えします。"],["正式なご依頼・申請","契約とお支払いを確認したあと、申請の準備を始めます。"]]}
+}[lang] -%}
+<section id="process" class="flow-s">
+<div class="flow-s-in">
+<div class="sec-eyebrow">{{ FL.eb }}</div>
+<h2 class="sec-title">{{ FL.t }}</h2>
+<ol class="flow-s-list">
+{%- for st in FL.s %}
+<li><span class="flow-s-n">{{ loop.index }}</span><p class="flow-s-t">{{ st[0] }}</p><p class="flow-s-d">{{ st[1] }}</p></li>
+{%- endfor %}
+</ol>
+<a class="flow-s-more" href="{{ FL.url | url }}">{{ FL.more }}</a>
+</div>
+</section>
