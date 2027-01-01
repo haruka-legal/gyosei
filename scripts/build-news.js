@@ -193,11 +193,15 @@ const officeHtml = newsItems.length
       <p class="nmore"><a href="news/">お知らせ一覧</a></p>
     </section>`
   : "";
+// 紹介文のすぐ下に出す、最新のお知らせ1行
+const newsLine = newsItems.length
+  ? `<p class="newsline"><a href="${newsItems[0].url}"><span class="nl-l">お知らせ</span><time datetime="${newsItems[0].date}">${newsItems[0].date.replace(/-/g, ".")}</time><span class="nl-t">${esc(newsItems[0].title)} →</span></a></p>`
+  : "";
 const indexPath = path.join(SITE_DIR, "index.html");
 const page = fs.readFileSync(indexPath, "utf8");
 if (!page.includes("<!--NEWS-->")) {
   console.error("build-news: index.html に <!--NEWS--> が見つかりません");
   process.exit(1);
 }
-fs.writeFileSync(indexPath, page.replace("<!--NEWS-->", html).replace("<!--OFFICENEWS-->", officeHtml));
+fs.writeFileSync(indexPath, page.replace("<!--NEWS-->", html).replace("<!--OFFICENEWS-->", officeHtml).replace("<!--NEWSLINE-->", newsLine));
 console.log(`build-news: ${Math.min(items.length, LIMIT)} 件を載せました（全 ${items.length} 件）`);
