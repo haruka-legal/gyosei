@@ -62,7 +62,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <div class="gs-list">
 <ul>
 <li>Our findings</li>
-<li>Reasons and supporting grounds</li>
+<li>Basis for our assessment</li>
 <li>Recommended next steps and important considerations</li>
 </ul>
 </div>
