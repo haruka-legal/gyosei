@@ -68,6 +68,23 @@
 <a class="as-pw-btn" href="{{ as.ctaUrl[lang] }}">{{ as.pathway.cta[lang] }}</a>
 </div>
 </div>
+{% if feesSummary %}
+{% set sx = {
+  en: {t:"Application fees", all:"See all fees", url:"/fees/"},
+  es: {t:"Honorarios de los trámites", all:"Ver todos los honorarios", url:"/es/fees/"},
+  ja: {t:"申請の料金", all:"料金の一覧を見る", url:"/ja/fees/"}
+}[lang] %}
+<div class="fee-sum">
+<h3 class="fee-group-title">{{ sx.t }}</h3>
+<ul class="fee-sum-list">
+{%- for g in fees.groups %}{% set mn = 0 %}{% for tb in g.tables %}{% if tb.kind != 'extra' and tb.kind != 'monthly' %}{% for r in tb.rows %}{% if r.jpy and (mn == 0 or r.jpy < mn) %}{% set mn = r.jpy %}{% endif %}{% endfor %}{% endif %}{% endfor %}
+<li><a href="{{ sx.url | url }}"><span class="fee-sum-name">{{ g.title[lang] }}</span>{% if mn %}<span class="fee-sum-px">{{ price({jpy: mn, from: true}) }}</span>{% endif %}</a></li>
+{%- endfor %}
+</ul>
+<a class="fee-sum-all" href="{{ sx.url | url }}">{{ sx.all }}</a>
+</div>
+
+{% else %}
 {% for g in fees.groups %}
 <div class="fee-group">
 <h3 class="fee-group-title">{{ g.title[lang] }}</h3>
@@ -101,6 +118,7 @@
 <ul>{% for it in f.ex %}<li>{{ it }}</li>{% endfor %}</ul>
 </div>
 
+{% endif %}
 <div class="free-banner">
 <div>
 <h3>{{ f.bannerTitle }}</h3>
