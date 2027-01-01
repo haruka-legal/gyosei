@@ -11,7 +11,7 @@
 } -%}
 {%- set s = SS[lang] -%}
 {%- if s %}
-<div class="ss">
+<div class="ss" id="sample">
 <h3 class="ss-t">{{ s.t }}</h3>
 <p class="ss-lead">{{ s.lead }}</p>
 {%- for pg in [[1, s.p1],[3, s.p3]] %}

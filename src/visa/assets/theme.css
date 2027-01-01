@@ -502,3 +502,17 @@ section{border-top:1px solid var(--hair)!important}
 .flow-doors .flow-tags{margin-top:10px}
 .fee-acc>table{width:calc(100% - 48px)!important;max-width:none}
 @media (max-width:700px){.fee-acc>table{width:calc(100% - 32px)!important}}
+
+/* 選ばれる理由：1つ目（書面で確かめられる）に回答書のサンプル */
+#features .ft-item-lead{grid-column:1/-1;grid-template-columns:40px 1fr 200px!important;column-gap:0}
+#features .ft-item-lead .ft-sample{grid-column:3;grid-row:1/span 3;align-self:start;display:block;margin-left:32px;text-decoration:none;color:var(--act)}
+#features .ft-item-lead .ft-sample img{display:block;width:100%;height:auto;border:1px solid var(--hair);box-shadow:0 6px 18px rgba(15,43,76,.10);transition:transform .2s}
+#features .ft-item-lead .ft-sample:hover img{transform:translateY(-2px)}
+#features .ft-item-lead .ft-sample span{display:block;margin-top:10px;font-size:13.5px;font-weight:600;line-height:1.5}
+#features .ft-item-lead .ft-sample:hover span{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:700px){
+  #features .ft-item-lead{grid-template-columns:40px 1fr!important}
+  #features .ft-item-lead .ft-sample{grid-column:2;grid-row:auto;margin:14px 0 0;display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center}
+  #features .ft-item-lead .ft-sample span{margin:0}
+}
+@media (prefers-reduced-motion:reduce){#features .ft-item-lead .ft-sample img{transition:none}}
