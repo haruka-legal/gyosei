@@ -725,3 +725,5 @@ a.as-card:active,a.plan-card:active{transform:translateY(-1px)}
 .as-select,.plan-select{margin-top:14px!important;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0);opacity:.75;transition:opacity .18s}
 a.as-card:hover .as-select,a.as-card:focus-visible .as-select,a.plan-card:hover .plan-select,a.plan-card:focus-visible .plan-select{opacity:1;text-decoration:underline}
 h1.hero-title em{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:inherit!important;animation:none!important;font-style:normal!important}
+
+.fee-denied-call{margin:28px 0 8px;padding:14px 18px;border-left:4px solid var(--blue,#1a6fe0);background:#f5f9ff;border-radius:6px;font-size:15px;line-height:1.8;color:var(--mid)}.fee-denied-call a{color:var(--blue,#1a6fe0)}
