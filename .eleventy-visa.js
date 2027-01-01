@@ -13,6 +13,11 @@ module.exports = function (eleventyConfig) {
     api.getFilteredByGlob("src/visa/ja/guides/**/*.md").sort((a, b) => b.date - a.date)
   );
 
+  eleventyConfig.addFilter("groupMin", (g) => {
+    let m = Infinity;
+    for (const tb of g.tables || []) { if (tb.kind) continue; for (const r of tb.rows || []) if (r.jpy && r.jpy < m) m = r.jpy; }
+    return m === Infinity ? null : m;
+  });
   eleventyConfig.addFilter("dateEn", (d) =>
     new Date(d).toLocaleDateString("en-US", {
       year: "numeric",

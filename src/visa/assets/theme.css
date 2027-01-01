@@ -472,3 +472,26 @@ section{border-top:1px solid var(--hair)!important}
   .plan-card .plan-select{grid-column:1/-1;margin:10px 0 0!important;font-size:14px!important}
 }
 .as-mini .btn-free{padding-right:46px!important;position:relative}
+
+/* fees page: tap-to-open categories */
+.fee-acc-hint{font-size:14px;color:var(--mid);margin:8px 0 12px}
+.fee-acc{padding:0!important;border-radius:2px!important}
+.fee-acc>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto 18px;align-items:center;column-gap:14px;padding:20px 24px}
+.fee-acc>summary::-webkit-details-marker{display:none}
+.fee-acc>summary::after{content:"";width:9px;height:9px;border-right:1.5px solid var(--ink-2);border-bottom:1.5px solid var(--ink-2);transform:rotate(45deg);justify-self:center;margin-top:-5px;transition:transform .2s}
+.fee-acc[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.fee-acc>summary .fee-group-title{margin:0!important}
+.fee-acc-from{font-size:15px;font-weight:600;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.fee-acc>summary:hover .fee-group-title{text-decoration:underline;text-underline-offset:3px}
+.fee-acc>summary:focus-visible{outline:2px solid var(--act);outline-offset:-2px}
+.fee-acc>:not(summary){margin-left:24px;margin-right:24px}
+.fee-acc[open]{padding-bottom:20px!important}
+@media (max-width:700px){
+  .fee-acc>summary{padding:16px;column-gap:10px}
+  .fee-acc>summary .fee-group-title{font-size:16px!important}
+  .fee-acc-from{font-size:14px}
+  .fee-acc>:not(summary){margin-left:16px;margin-right:16px}
+}
+@media (prefers-reduced-motion:reduce){.fee-acc>summary::after{transition:none}}
+.fee-acc-box ul{padding-left:1.2em;font-size:14px;line-height:1.8;color:var(--ink-2)}
+.fee-acc-box p{font-size:14px;line-height:1.8;color:var(--ink-2)}

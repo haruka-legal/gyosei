@@ -70,9 +70,11 @@
 
 {% else %}
 <p class="fee-denied-call">{{ f.denCall | safe }}</p>
+<p class="fee-acc-hint">{{ {en:"Tap a category to see the fees.", es:"Toque una categoría para ver los honorarios.", ja:"項目をタップすると料金が開きます。"}[lang] }}</p>
 {% for g in fees.groups %}
-<div class="fee-group">
-<h3 class="fee-group-title">{{ g.title[lang] }}</h3>
+{% set gm = g | groupMin %}
+<details class="fee-group fee-acc">
+<summary><h3 class="fee-group-title">{{ g.title[lang] }}</h3>{% if gm %}<span class="fee-acc-from">{{ price({jpy: gm, from: true}) }}</span>{% endif %}</summary>
 {% for tb in g.tables %}
 {% if tb.caption %}<h4 class="fee-tbl-cap">{{ tb.caption[lang] }}</h4>{% endif %}
 <table class="fee-tbl{% if tb.kind == 'extra' %} fee-tbl-extra{% endif %}">
@@ -87,21 +89,22 @@
 </table>
 {% if tb.note %}<p class="fee-tbl-note">※ {{ tb.note[lang] | safe }}</p>{% endif %}
 {% endfor %}
-</div>
+</details>
 {% endfor %}
 
-<div class="fee-box">
-<p class="fee-box-title">{{ fees.terms.title[lang] }}</p>
+<details class="fee-group fee-acc fee-acc-box">
+<summary><h3 class="fee-group-title">{{ fees.terms.title[lang] }}</h3><span></span></summary>
 <ul>{% for it in fees.terms.items[lang] %}<li>{{ it }}</li>{% endfor %}</ul>
-</div>
+</details>
 
-<div class="fee-box" id="fee-denied">
-<p class="fee-box-title">{{ f.deniedTitle }}</p>
+<details class="fee-group fee-acc fee-acc-box" id="fee-denied">
+<summary><h3 class="fee-group-title">{{ f.deniedTitle }}</h3><span></span></summary>
 <p>{{ f.denied }}</p>
 <p style="margin-top:8px"><strong>{{ f.deniedBmTitle }}</strong><br>{{ f.deniedBm }}</p>
 <p style="margin-top:8px">{{ f.exTitle }}</p>
 <ul>{% for it in f.ex %}<li>{{ it }}</li>{% endfor %}</ul>
-</div>
+</details>
+<script>(function(){function o(){if(location.hash==='#fee-denied'){var d=document.getElementById('fee-denied');if(d){d.open=true;d.scrollIntoView();}}}o();window.addEventListener('hashchange',o);document.querySelectorAll('a[href$="#fee-denied"]').forEach(function(a){a.addEventListener('click',function(){var d=document.getElementById('fee-denied');if(d)d.open=true;});});})();</script>
 
 {% endif %}
 <div class="free-banner">
