@@ -403,3 +403,6 @@ section{border-top:1px solid var(--hair)!important}
 .flow-s-b:hover{background:var(--ev-soft)}
 @media (max-width:900px){.flow-s-btns{grid-column:2;flex-direction:row}.flow-s-a,.flow-s-b{flex:1;font-size:13.5px;padding:10px 8px}}
 @media (max-width:900px){.flow-s-btns{flex-direction:column}}
+/* step 1: assessment is the primary path, inquiry is a quiet text link */
+.flow-s-a{padding:13px 14px;font-size:14.5px}
+.flow-s-b{border:none!important;padding:6px 0!important;text-decoration:underline;text-underline-offset:3px;font-size:13.5px!important;background:none!important}
