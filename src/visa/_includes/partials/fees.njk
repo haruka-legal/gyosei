@@ -6,6 +6,7 @@
 {%- endmacro %}
 {% set fx = {
   en: { eyebrow: "Transparent Pricing", title: "Our <em>Fees</em>", lead: "We give you a written quote before any work begins.",
+        denCall: "If your application is denied, you can choose <strong>a free reapplication within 6 months</strong> or <strong>a 50% refund of the base fee you paid</strong> (Business Manager visa: free reapplication only; <a href=\"#fee-denied\">conditions apply</a>).",
         deniedTitle: "If Your Application Is Denied",
         denied: "For cases we handle (other than the Business Manager visa), if the result is a denial, we will review the reason and you can choose one of the following: we reapply once free of charge within 6 months of the decision, or we refund 50% of the base fee you actually paid (after any discount) (additional fees, out-of-pocket costs and Personalized Visa Assessment fees are not refunded). If the reason for the denial means a reapplication is unlikely to succeed, we will refund 50%.",
         deniedBmTitle: "Business Manager Visa", deniedBm: "The refund option above does not apply to the Business Manager visa (including Highly Skilled Professional (i)(c)). If the application is denied, we reapply once free of charge within 6 months of the decision, provided that a reapplication is possible (no refund).",
@@ -13,6 +14,7 @@
         ex: ["Information provided was untrue, or unfavorable facts were not disclosed", "Unpaid taxes or social insurance premiums", "Required documents or additional materials requested by Immigration are not provided", "Circumstances changed after filing (e.g. job change, divorce, legal violation)", "The application is withdrawn for your own reasons before a decision"],
         bannerTitle: "Free Initial Inquiry & Quote", bannerText: "We listen to your situation and tell you what you can apply for and the estimated fee, free of charge. Detailed research and individual answers start from the Personalized Visa Assessment." },
   es: { eyebrow: "Precios Transparentes", title: "Nuestros <em>Honorarios</em>", lead: "Le entregamos un presupuesto por escrito antes de empezar.",
+        denCall: "Si su solicitud es denegada, puede elegir <strong>una nueva solicitud gratuita dentro de 6 meses</strong> o <strong>el reembolso del 50% de los honorarios base pagados</strong> (visa de Gestión Empresarial: solo nueva solicitud gratuita; <a href=\"#fee-denied\">se aplican condiciones</a>).",
         deniedTitle: "Si su solicitud es denegada",
         denied: "En los casos que gestionamos (salvo la visa de Gestión Empresarial), si el resultado es una denegación, revisaremos el motivo y usted podrá elegir una de estas opciones: volveremos a presentar la solicitud una vez sin costo dentro de los 6 meses posteriores a la decisión, o le reembolsaremos el 50% de los honorarios base que haya pagado efectivamente (después de cualquier descuento) (no se reembolsan los cargos adicionales, los gastos ni la tarifa de la Evaluación personalizada de visa). Si, por el motivo de la denegación, no es previsible que una nueva solicitud sea aprobada, le reembolsaremos el 50%.",
         deniedBmTitle: "Visa de Gestión Empresarial", deniedBm: "La opción de reembolso anterior no se aplica a la visa de Gestión Empresarial (incluido Profesional Altamente Calificado (i)(c)). Si la solicitud es denegada, volveremos a presentarla una vez sin costo dentro de los 6 meses posteriores a la decisión, siempre que sea posible una nueva solicitud (sin reembolso).",
@@ -20,6 +22,7 @@
         ex: ["La información proporcionada no era verdadera o no se declararon hechos desfavorables", "Impuestos o cuotas del seguro social impagos", "No se entregan los documentos requeridos o los materiales adicionales solicitados por Inmigración", "Cambio de circunstancias después de la presentación (cambio de empleo, divorcio, infracción legal, etc.)", "Retiro de la solicitud por motivos propios antes de la decisión"],
         bannerTitle: "Consulta inicial y presupuesto gratuitos", bannerText: "Escuchamos su situación y le indicamos qué trámite corresponde y el presupuesto estimado, sin costo. La investigación detallada y las respuestas individuales comienzan con la Evaluación personalizada de visa." },
   ja: { eyebrow: "料金のご案内", title: "<em>料金</em>のご案内", lead: "着手前にお見積りをご提示します。",
+        denCall: "万一不許可となった場合は、<strong>6か月以内の無料再申請</strong>か<strong>お支払いいただいた基本報酬の50%返金</strong>のどちらかをお選びいただけます（経営管理ビザは無料再申請のみ。<a href=\"#fee-denied\">適用の条件</a>があります）。",
         deniedTitle: "不許可となった場合",
         denied: "当事務所がお受けした案件（経営管理ビザを除く）で不許可となった場合は、理由を確認したうえで、次のどちらかをお選びいただけます。不許可から6か月以内に1回、無料で再申請を行うか、実際にお支払いいただいた基本報酬（割引後の金額）の50%をお返しするかです（追加料金・実費・事前調査の料金は返金の対象外です）。なお、不許可の理由から見て再申請での許可が見込めない場合は、返金となります。",
         deniedBmTitle: "経営管理ビザの場合", deniedBm: "経営管理ビザ（高度専門職1号ハを含む）は、上記の返金制度の対象外です。不許可となった場合は、再申請が可能な場合に限り、不許可から6か月以内に1回、無料で再申請を行います（返金はありません）。",
@@ -81,10 +84,12 @@
 <li><a href="{{ sx.url | url }}"><span class="fee-sum-name">{{ r.label[lang] }}</span><span class="fee-sum-px">{{ price(r) }}</span></a></li>
 {%- endfor %}
 </ul>
+<p class="fee-denied-call">{{ f.denCall | replace('href="#fee-denied"', 'href="' + (sx.url | url) + '#fee-denied"') | safe }}</p>
 <a class="fee-sum-all" href="{{ sx.url | url }}">{{ sx.all }}</a>
 </div>
 
 {% else %}
+<p class="fee-denied-call">{{ f.denCall | safe }}</p>
 {% for g in fees.groups %}
 <div class="fee-group">
 <h3 class="fee-group-title">{{ g.title[lang] }}</h3>
@@ -110,7 +115,7 @@
 <ul>{% for it in fees.terms.items[lang] %}<li>{{ it }}</li>{% endfor %}</ul>
 </div>
 
-<div class="fee-box">
+<div class="fee-box" id="fee-denied">
 <p class="fee-box-title">{{ f.deniedTitle }}</p>
 <p>{{ f.denied }}</p>
 <p style="margin-top:8px"><strong>{{ f.deniedBmTitle }}</strong><br>{{ f.deniedBm }}</p>

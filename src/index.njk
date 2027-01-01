@@ -145,7 +145,7 @@ faq:
 .as-pw-list li{position:relative;padding-left:24px;margin:6px 0;line-height:1.6;font-size:15px}
 .as-pw-list li:before{content:"✓";position:absolute;left:0;top:0;color:#7fb2ff;font-weight:800}
 .as-pw-btn{display:inline-block;margin-top:20px;background:#fff;color:var(--navy,#1f3b73)!important;font-weight:700;padding:12px 24px;border-radius:6px;text-decoration:none!important}
-.as-pw-btn:hover{opacity:.92} /* 料金カード：押せることがわかる演出 */ a.as-card,a.plan-card{display:block;color:inherit;text-decoration:none!important;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,background-color .18s ease} a.as-card:hover,a.as-card:focus-visible,a.plan-card:hover,a.plan-card:focus-visible{transform:translateY(-4px);border-color:var(--blue,#1a6fe0);box-shadow:0 14px 30px rgba(26,111,224,.18);background:#f5f9ff;outline:none} a.as-card-rec:hover,a.as-card-rec:focus-visible{border-color:var(--navy,#1f3b73);background:#eef4fc} a.as-card:active,a.plan-card:active{transform:translateY(-1px)} .as-select,.plan-select{margin-top:14px!important;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0);opacity:.75;transition:opacity .18s} a.as-card:hover .as-select,a.as-card:focus-visible .as-select,a.plan-card:hover .plan-select,a.plan-card:focus-visible .plan-select{opacity:1;text-decoration:underline} 
+.as-pw-btn:hover{opacity:.92} .fee-denied-call{margin:8px 0 28px;padding:14px 18px;border-left:4px solid var(--blue,#1a6fe0);background:#f5f9ff;border-radius:6px;font-size:15px;line-height:1.8}.fee-denied-call a{color:var(--blue,#1a6fe0)} /* 料金カード：押せることがわかる演出 */ a.as-card,a.plan-card{display:block;color:inherit;text-decoration:none!important;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,background-color .18s ease} a.as-card:hover,a.as-card:focus-visible,a.plan-card:hover,a.plan-card:focus-visible{transform:translateY(-4px);border-color:var(--blue,#1a6fe0);box-shadow:0 14px 30px rgba(26,111,224,.18);background:#f5f9ff;outline:none} a.as-card-rec:hover,a.as-card-rec:focus-visible{border-color:var(--navy,#1f3b73);background:#eef4fc} a.as-card:active,a.plan-card:active{transform:translateY(-1px)} .as-select,.plan-select{margin-top:14px!important;font-size:14px;font-weight:700;color:var(--blue,#1a6fe0);opacity:.75;transition:opacity .18s} a.as-card:hover .as-select,a.as-card:focus-visible .as-select,a.plan-card:hover .plan-select,a.plan-card:focus-visible .plan-select{opacity:1;text-decoration:underline} 
 @media (max-width:760px){
   .as-choose,.as-pw-cols{grid-template-columns:1fr}
   .as-pathway{padding:22px 18px}
@@ -284,9 +284,9 @@ faq:
 <h4>調査完了後のご質問</h4>
 <ul>
 <li>回答のお届けで、調査は完了です</li>
-<li>無料で対応するもの：回答の誤りの訂正、報酬や契約手続きなどの事務的なご質問</li>
-<li>回答のお届けから14日以内であれば、内容についての確認のご質問を1回、無料でお受けします</li>
-<li>新しい項目や、新しい事情についてのご質問は別料金です</li>
+<li>期間の制限なく無料で対応するもの：回答の誤りや回答漏れの訂正、報酬や契約手続きなどの事務的なご質問</li>
+<li>回答のお届けから7日以内は、記載内容についてのご質問に回数の制限なく無料で対応します（7日以内にいただいたご質問は、お返事が8日目以降になっても無料です）</li>
+<li>追加の調査や新たな判断が必要な場合は、事前に料金をご案内します</li>
 </ul>
 </div></details>
         </div>
@@ -443,6 +443,9 @@ faq:
         <a class="as-pw-btn" href="https://plan.haruka-legal.com/plan/?lang=ja&amp;src=gyosei-fees">在留資格選定・比較調査を申し込む</a>
       </div>
     </div>
+
+    <!-- 不許可時の対応（目立たせる） -->
+    <p class="fee-denied-call reveal">万一不許可となった場合は、<strong>6か月以内の無料再申請</strong>か<strong>お支払いいただいた基本報酬の50%返金</strong>のどちらかをお選びいただけます（経営管理ビザは無料再申請のみ。<a href="#fee-denied">適用の条件</a>があります）。</p>
 
     <!-- 企業向け -->
     <div class="fees-category reveal">
@@ -614,7 +617,7 @@ faq:
     </div>
 
     <!-- 不許可の場合 -->
-    <div class="fee-note-box reveal">
+    <div class="fee-note-box reveal" id="fee-denied">
       <strong>【不許可となった場合】</strong><br>
       当事務所がお受けした案件（経営管理ビザを除く）で不許可となった場合は、理由を確認のうえ、「不許可から6か月以内に1回、無料で再申請」か「実際にお支払いいただいた基本報酬（割引後の金額）の50%の返金」のどちらかをお選びいただけます（追加料金・実費・事前調査の料金は返金の対象外です）。なお、不許可の理由から見て再申請での許可が見込めない場合は、返金となります。<br>
       <strong>【経営管理ビザの場合】</strong>経営管理ビザ（高度専門職1号ハを含む）は、上記の返金制度の対象外です。不許可となった場合は、再申請が可能な場合に限り、不許可から6か月以内に1回、無料で再申請を行います（返金はありません）。<br>

@@ -67,7 +67,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 </ul>
 </div>
 
-<p>Within 14 days of delivery, you may ask one follow-up question about the report free of charge. If we cannot reach a conclusion on a point because documents are missing, we tell you why and which documents we need.</p>
+<p>For 7 days after delivery, we answer questions about the contents of the report free of charge, with no limit on the number of questions. If additional research or a new assessment is needed, we will tell you the fee in advance. If we cannot reach a conclusion on a point because documents are missing, we tell you why and which documents we need.</p>
 
 <h2 id="why">Decide whether to apply after you see the results</h2>
 
