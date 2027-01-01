@@ -1,10 +1,10 @@
 {%- set FL = {
-  en: {eb:"How It Works", t:"From First Contact to Your Application", more:"See the full process and terms", url:"/fees/#process",
-       s:[["Contact us","Send us a message on LINE, WhatsApp or our contact form."],["Free quote","We review your situation and tell you which procedure you need and the fee."],["Preliminary Assessment (if needed)","We check whether you can apply and answer in writing."],["Engagement and application","Once the agreement and payment are confirmed, we start preparing your application."]]},
-  es: {eb:"Cómo trabajamos", t:"Desde el primer contacto hasta su solicitud", more:"Ver el proceso completo y las condiciones", url:"/es/fees/#process",
-       s:[["Contáctenos","Escríbanos por LINE, WhatsApp o el formulario de contacto."],["Presupuesto gratuito","Revisamos su situación y le indicamos el trámite necesario y los honorarios."],["Evaluación previa (si es necesaria)","Comprobamos si puede presentar la solicitud y le respondemos por escrito."],["Encargo y solicitud","Una vez confirmados el acuerdo y el pago, empezamos a preparar su solicitud."]]},
-  ja: {eb:"ご依頼の流れ", t:"ご相談から申請までの流れ", more:"流れと条件を詳しく見る", url:"/ja/fees/#process",
-       s:[["お問い合わせ","LINE・WhatsApp・お問い合わせフォームからご連絡ください。"],["無料のお見積もり","ご状況を伺い、必要な手続きと料金をご案内します。"],["事前調査（必要な場合）","申請できそうかを調べ、書面でお答えします。"],["正式なご依頼・申請","契約とお支払いを確認したあと、申請の準備を始めます。"]]}
+  en: {eb:"How It Works", t:"From First Contact to Your Application", more:"See the full process and terms", url:"/fees/#process", a:"Select your topics", aurl:"https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-flow", b:"Contact us for free", burl:"#info", or:"or",
+       s:[["Start in one of two ways","Choose the topics you want us to check and apply online, or send us a free inquiry if you are not sure yet."],["Preliminary Assessment","We check the topics you chose and answer in writing, usually within 7 business days."],["Decide on your application","You can decide after seeing the results. If no assessment is needed, you can ask us to apply straight away."],["Engagement and application","Once the agreement and payment are confirmed, we start preparing your application."]]},
+  es: {eb:"Cómo trabajamos", t:"Desde el primer contacto hasta su solicitud", more:"Ver el proceso completo y las condiciones", url:"/es/fees/#process", a:"Elegir los temas", aurl:"https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-flow", b:"Consultar gratis", burl:"#info", or:"o",
+       s:[["Empiece de una de dos maneras","Elija los temas que quiere que revisemos y solicítelo en línea, o envíenos una consulta gratuita si aún no lo tiene claro."],["Evaluación previa","Revisamos los temas elegidos y le respondemos por escrito, normalmente en 7 días hábiles."],["Decida sobre su solicitud","Puede decidir después de ver los resultados. Si no necesita la evaluación, puede encargarnos la solicitud directamente."],["Encargo y solicitud","Una vez confirmados el acuerdo y el pago, empezamos a preparar su solicitud."]]},
+  ja: {eb:"ご依頼の流れ", t:"ご相談から申請までの流れ", more:"流れと条件を詳しく見る", url:"/ja/fees/#process", a:"調べてほしい項目を選ぶ", aurl:"https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-flow", b:"無料で問い合わせる", burl:"#info", or:"または",
+       s:[["2つの始め方から選ぶ","調べてほしい項目を選んでそのままお申し込みいただくか、まだ決まっていない方は無料でお問い合わせください。"],["事前調査・書面での回答","選んだ項目を調べ、通常7営業日以内に書面でお答えします。"],["申請するかを決める","結果を見てから決められます。調査が必要ない方は、そのまま申請をご依頼いただけます。"],["正式なご依頼・申請","契約とお支払いを確認したあと、申請の準備を始めます。"]]}
 }[lang] -%}
 <section id="process" class="flow-s">
 <div class="flow-s-in">
@@ -12,7 +12,7 @@
 <h2 class="sec-title">{{ FL.t }}</h2>
 <ol class="flow-s-list">
 {%- for st in FL.s %}
-<li><span class="flow-s-n">{{ loop.index }}</span><p class="flow-s-t">{{ st[0] }}</p><p class="flow-s-d">{{ st[1] }}</p></li>
+<li><span class="flow-s-n">{{ loop.index }}</span><p class="flow-s-t">{{ st[0] }}</p><p class="flow-s-d">{{ st[1] }}</p>{% if loop.first %}<div class="flow-s-btns"><a class="flow-s-a" href="{{ FL.aurl }}">{{ FL.a }}</a><a class="flow-s-b" href="{{ FL.burl }}">{{ FL.b }}</a></div>{% endif %}</li>
 {%- endfor %}
 </ol>
 <a class="flow-s-more" href="{{ FL.url | url }}">{{ FL.more }}</a>
