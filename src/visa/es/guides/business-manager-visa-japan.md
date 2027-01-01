@@ -137,14 +137,14 @@ Podemos ayudar a preparar el plan de negocio, pero cuando los criterios de autor
 
 Antes de constituir una empresa o firmar el contrato de una oficina, le recomendamos comprobar si su plan cumple los requisitos y qué preparativos necesita.
 
-En la Evaluación previa analizamos el negocio previsto, el capital, su experiencia o formación y el plan de contratación, e identificamos los puntos a resolver y los trámites necesarios para su estatus de residencia. Puede consultarnos aunque la empresa todavía no esté constituida. La revisión inicial de su situación y el presupuesto son gratuitos. Las evaluaciones detalladas de las circunstancias de cada caso se ofrecen como un servicio de pago.
+En la Evaluación personalizada de visa analizamos el negocio previsto, el capital, su experiencia o formación y el plan de contratación, e identificamos los puntos a resolver y los trámites necesarios para su estatus de residencia. Puede consultarnos aunque la empresa todavía no esté constituida. La revisión inicial de su situación y el presupuesto son gratuitos. Las evaluaciones detalladas de las circunstancias de cada caso se ofrecen como un servicio de pago.
 
 **Nuestras tarifas**
 
 | Servicio | Tarifa |
 |---|---|
 | Revisión inicial de su situación y presupuesto | Gratuito |
-| Evaluación previa | Desde 30,000 yenes |
+| Evaluación personalizada de visa | Desde 30,000 yenes |
 | Certificado de Elegibilidad (desde el extranjero) | Desde 330,000 yenes |
 | Cambio de estatus de residencia | Desde 330,000 yenes |
 | Prórroga del periodo de estancia | Desde 130,000 yenes |

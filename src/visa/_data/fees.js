@@ -14,7 +14,7 @@ module.exports = {
 
   // 事前調査のプラン（料金表のいちばん上にカードで表示）
   assessment: {
-    title: { en: "Before You Apply — Preliminary Assessment", es: "Antes de solicitar — Evaluación previa", ja: "申請の前に｜在留資格の事前調査" },
+    title: { en: "Before You Apply — Personalized Visa Assessment", es: "Antes de solicitar — Evaluación personalizada de visa", ja: "申請の前に｜在留資格の事前調査" },
     lead: {
       en: "Before you apply, check whether you can apply in your current situation. We answer each topic you choose in a written report (PDF). After the assessment, you are free to decide whether to apply.",
       es: "Antes de solicitar, compruebe si puede presentar la solicitud en su situación actual. Respondemos cada tema que elija en un informe escrito (PDF). Después de la evaluación, usted decide libremente si presenta la solicitud.",
@@ -225,21 +225,19 @@ module.exports = {
         "Fees: no additional consumption tax will be charged on the fees shown. Actual costs such as revenue stamps and certificate fees are charged separately.",
         "Payment: the full fee is paid in advance when you engage us. Work begins after payment is confirmed.",
         "Payment methods: bank transfer in Japanese yen. If you are paying from outside Japan, you can also pay in US dollars or euros via Wise. We will send the payment details with your invoice. Transfer fees are paid by the sender.",
-        "Preliminary Assessment: from ¥30,000, depending on how many topics you choose. If, within 3 months from the date we send our report, we formally accept your Certificate of Eligibility, change of status, permanent residency or naturalization application for the same case, we deduct ¥10,000–¥40,000 from our application service fee, depending on your assessment plan (one application per assessment; the deduction cannot exceed the application fee). This cannot be combined with the retainer-plan discount; we apply whichever saves you more.",
+        "Personalized Visa Assessment: from ¥30,000, depending on how many topics you choose. If, within 3 months from the date we send our report, we formally accept your Certificate of Eligibility, change of status, permanent residency or naturalization application for the same case, we deduct ¥10,000–¥40,000 from our application service fee, depending on your assessment plan (one application per assessment; the deduction cannot exceed the application fee). This cannot be combined with the retainer-plan discount; we apply whichever saves you more.",
         "Obtaining official certificates in Japan for individuals: from ¥20,000 (for 1 person, up to 3 issuing offices; ¥5,000 for each additional office). Certificate fees and postage are charged separately.",
         "Out-of-pocket costs are separate: translation, certificates, postage, etc. We quote these in advance.",
         "Government fees paid to Immigration are separate (from October 2026: ¥10,000–¥75,000 depending on the period of stay granted; ¥200,000 for permanent residency).",
-        "If you would like us to travel to meet you: travel, accommodation and other related expenses are charged separately (quoted in advance).",
       ],
       es: [
         "Honorarios: no se añadirá ningún importe adicional en concepto de impuesto al consumo a los honorarios indicados. Los gastos reales, como timbres fiscales y certificados, se cobran aparte.",
         "Pago: el honorario completo se paga por adelantado al contratar. El trabajo comienza tras confirmar el pago.",
         "Métodos de pago: transferencia bancaria en yenes. Si paga desde el extranjero, también puede pagar en dólares estadounidenses o euros a través de Wise. Le enviaremos los datos de pago junto con la factura. Las comisiones de envío corren a cargo del remitente.",
-        "Evaluación previa: desde ¥30,000, según el número de temas que elija. Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de su solicitud de Certificado de Elegibilidad, cambio de estatus, residencia permanente o naturalización del mismo caso, descontamos de nuestros honorarios de tramitación entre ¥10,000 y ¥40,000 según el plan de evaluación (una solicitud por evaluación; el descuento no puede superar los honorarios de tramitación). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.",
+        "Evaluación personalizada de visa: desde ¥30,000, según el número de temas que elija. Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de su solicitud de Certificado de Elegibilidad, cambio de estatus, residencia permanente o naturalización del mismo caso, descontamos de nuestros honorarios de tramitación entre ¥10,000 y ¥40,000 según el plan de evaluación (una solicitud por evaluación; el descuento no puede superar los honorarios de tramitación). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.",
         "Obtención de certificados oficiales en Japón para particulares: desde ¥20,000 (para 1 persona, hasta 3 oficinas emisoras; ¥5,000 por cada oficina adicional). Las tasas de los certificados y el envío se cobran aparte.",
         "Gastos aparte: traducciones, certificados, envíos, etc. Se los presupuestamos por adelantado.",
         "Las tasas oficiales que se pagan a Inmigración son aparte (desde octubre de 2026: de ¥10,000 a ¥75,000 según el período de estancia concedido; ¥200,000 para la residencia permanente).",
-        "Si desea que viajemos para reunirnos con usted: los gastos de viaje, alojamiento y otros gastos relacionados se cobran aparte (con presupuesto previo).",
       ],
       ja: [
         "料金：表示料金に消費税を別途加算することはありません。収入印紙代・証明書の取得費用などの実費は別途ご負担いただきます",
@@ -249,7 +247,6 @@ module.exports = {
         "国内の公的証明書の取得代行（個人の方）：20,000円〜（1名分・取得先3か所まで。1か所増えるごとに5,000円を加算）。証明書の発行手数料・郵送料は別途ご負担いただきます",
         "別途実費：翻訳料・証明書取得費用・郵送料など（事前にお見積りします）",
         "入管に納める手数料は別途：2026年10月から、許可される在留期間に応じて10,000〜75,000円、永住許可は200,000円です",
-        "出張の費用：対面でのご相談で伺う場合は、交通費・宿泊費などの諸費用を別途いただきます（事前にお見積りします）",
       ],
     },
   },

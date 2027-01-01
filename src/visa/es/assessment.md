@@ -2,8 +2,8 @@
 layout: layouts/page.njk
 lang: es
 permalink: /es/assessment/
-title: "Evaluación previa de visa para Japón | HARUKA Gyoseishoshi Office"
-heading: "Evaluación previa"
+title: "Evaluación personalizada de visa para Japón | HARUKA Gyoseishoshi Office"
+heading: "Evaluación personalizada de visa"
 description: "Antes de presentar su solicitud, un gyoseishoshi investiga su situación y responde cada tema que elija en un informe escrito (PDF). Desde ¥30,000. En español, inglés o japonés."
 altUrls:
   en: /assessment/
@@ -85,7 +85,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 <p>Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de su solicitud de Certificado de Elegibilidad, cambio de estatus, residencia permanente o naturalización del mismo caso, descontamos de nuestros honorarios de tramitación entre ¥10,000 y ¥40,000 según el plan de evaluación (una solicitud por evaluación; el descuento no puede superar los honorarios de tramitación). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.</p>
 </div>
 
-<p>Si no hace falta la evaluación, puede contratarnos directamente para tramitar su solicitud. Revisaremos su consulta y le indicaremos si es necesaria la Evaluación previa.</p>
+<p>Si no hace falta la evaluación, puede contratarnos directamente para tramitar su solicitud. Revisaremos su consulta y le indicaremos si es necesaria la Evaluación personalizada de visa.</p>
 
 <h2 id="how">Cómo funciona</h2>
 

@@ -194,13 +194,13 @@ Consúltenos antes de presentar la solicitud si:
 | Servicio | Tarifa |
 |---|---|
 | Revisión inicial de su situación y presupuesto | Gratuita |
-| Evaluación previa | Desde 30,000 yenes |
+| Evaluación personalizada de visa | Desde 30,000 yenes |
 | Certificado de Elegibilidad (traer a su cónyuge desde el extranjero) | 120,000 yenes |
 | Cambio de estatus de residencia | 120,000 yenes |
 | Prórroga del periodo de estancia | 55,000 yenes |
 | Apoyo con los trámites de matrimonio internacional | Desde 55,000 yenes |
 
-La revisión inicial de su situación y el presupuesto son gratuitos. Si necesita una evaluación detallada de los requisitos o de las posibilidades de su solicitud, la realizamos dentro de la Evaluación previa (de pago).<br>
+La revisión inicial de su situación y el presupuesto son gratuitos. Si necesita una evaluación detallada de los requisitos o de las posibilidades de su solicitud, la realizamos dentro de la Evaluación personalizada de visa (de pago).<br>
 Pueden aplicarse honorarios adicionales según sus circunstancias. Le facilitaremos un presupuesto antes de formalizar la contratación de nuestros servicios.<br>
 La expedición del COE no está sujeta a tasas oficiales. Cuando se aprueba un cambio o una prórroga, se paga a inmigración una tasa oficial según el periodo de estancia concedido (de 18,000 a 75,000 yenes en ventanilla; las solicitudes en línea están sujetas a tasas oficiales más bajas). La solicitud de la visa en el extranjero y la obtención de certificados también pueden generar gastos.<br>
 Nuestros servicios no garantizan la obtención del estatus de residencia ni la aprobación de la prórroga.

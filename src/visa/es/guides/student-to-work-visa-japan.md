@@ -157,13 +157,13 @@ Consúltenos antes de presentar la solicitud si:
 - Ha trabajado a tiempo parcial más horas de las permitidas
 - Le preocupa no poder presentar la solicitud antes de finales de enero
 
-Con nuestra Evaluación previa, revisamos sus funciones, su formación y su historial de residencia, y le indicamos si su caso parece cumplir los requisitos y qué debe preparar. También puede contratar nuestros servicios para preparar la documentación de su solicitud.
+Con nuestra Evaluación personalizada de visa, revisamos sus funciones, su formación y su historial de residencia, y le indicamos si su caso parece cumplir los requisitos y qué debe preparar. También puede contratar nuestros servicios para preparar la documentación de su solicitud.
 
 - **Revisión inicial gratuita de su situación**
-- **Evaluación previa**: desde 30,000 yenes
+- **Evaluación personalizada de visa**: desde 30,000 yenes
 - **Solicitud de cambio a Ingeniero/especialista en humanidades/servicios internacionales**: 120,000 yenes
 
-Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. La investigación de casos individuales se ofrece con nuestra Evaluación previa (desde 30,000 yenes). La tarifa depende del número de temas que elija, y puede verla antes de solicitarla. Si nos encarga la solicitud dentro de los 3 meses siguientes a la evaluación, descontamos parte del importe de la evaluación de nuestros honorarios de tramitación (se aplican condiciones). La tasa oficial que se paga a Inmigración se paga aparte. El importe depende del periodo de estancia que se conceda y de la forma de presentar la solicitud (de 10,000 a 75,000 yenes en ventanilla; algo menos en línea). Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
+Realizamos una revisión inicial gratuita de su situación y le indicamos si podemos ayudarle y el presupuesto estimado. La investigación de casos individuales se ofrece con nuestra Evaluación personalizada de visa (desde 30,000 yenes). La tarifa depende del número de temas que elija, y puede verla antes de solicitarla. Si nos encarga la solicitud dentro de los 3 meses siguientes a la evaluación, descontamos parte del importe de la evaluación de nuestros honorarios de tramitación (se aplican condiciones). La tasa oficial que se paga a Inmigración se paga aparte. El importe depende del periodo de estancia que se conceda y de la forma de presentar la solicitud (de 10,000 a 75,000 yenes en ventanilla; algo menos en línea). Ni la evaluación ni nuestro apoyo con la solicitud garantizan la obtención del estatus de residencia.
 
 Las consultas en inglés y español se atienden por escrito, por correo electrónico o chat (LINE o WhatsApp). Las consultas en japonés también pueden hacerse por videollamada.
 

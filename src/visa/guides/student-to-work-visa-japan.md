@@ -157,13 +157,13 @@ Contact us before you apply if:
 - You have worked part-time beyond the hours you were permitted
 - You are worried about applying by the end of January
 
-Under our Preliminary Assessment, we review your job duties, education and residence record, and tell you whether your case appears to meet the requirements and what you need to prepare. You can also ask us to support you with the application itself.
+Under our Personalized Visa Assessment, we review your job duties, education and residence record, and tell you whether your case appears to meet the requirements and what you need to prepare. You can also ask us to support you with the application itself.
 
 - **Initial review of your situation**: Free
-- **Preliminary Assessment**: From ¥30,000
+- **Personalized Visa Assessment**: From ¥30,000
 - **Application for change to Engineer/Specialist in Humanities/International Services**: ¥120,000
 
-We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case research is provided under our Preliminary Assessment (from ¥30,000). The fee depends on how many topics you choose, and you can see it before you apply. If you apply with us within 3 months after the assessment, part of the assessment fee is deducted from our application service fee (conditions apply). The government fee paid to Immigration is separate. The amount depends on the period of stay granted and how you apply (¥10,000 to ¥75,000 for in-person applications; slightly less for online applications). Neither the assessment nor our application support guarantees that a status of residence will be granted.
+We offer a free initial review of your situation and tell you whether we can help and the estimated fees. Individual case research is provided under our Personalized Visa Assessment (from ¥30,000). The fee depends on how many topics you choose, and you can see it before you apply. If you apply with us within 3 months after the assessment, part of the assessment fee is deducted from our application service fee (conditions apply). The government fee paid to Immigration is separate. The amount depends on the period of stay granted and how you apply (¥10,000 to ¥75,000 for in-person applications; slightly less for online applications). Neither the assessment nor our application support guarantees that a status of residence will be granted.
 
 Consultations in English and Spanish are handled in writing, by email or chat (LINE or WhatsApp). Consultations in Japanese are also available by video call.
 

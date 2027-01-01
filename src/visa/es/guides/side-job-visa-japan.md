@@ -88,7 +88,7 @@ Podemos ayudarle con preguntas como estas:
 - ¿Necesito presentar una notificación u obtener permiso para realizar actividades fuera del ámbito de mi estatus de residencia?
 - ¿Cómo puede afectar mi trabajo secundario a la próxima renovación?
 
-Mediante nuestra [Evaluación previa](/visa/es/assessment/), un gyoseishoshi (profesional autorizado en Japón para realizar trámites administrativos) revisa su situación y le explica en un informe escrito (PDF) los trámites que necesita y los puntos a tener en cuenta. También le ayudamos a solicitar el permiso para realizar actividades fuera del ámbito de su estatus de residencia o el Certificado de Autorización de Empleo.
+Mediante nuestra [Evaluación personalizada de visa](/visa/es/assessment/), un gyoseishoshi (profesional autorizado en Japón para realizar trámites administrativos) revisa su situación y le explica en un informe escrito (PDF) los trámites que necesita y los puntos a tener en cuenta. También le ayudamos a solicitar el permiso para realizar actividades fuera del ámbito de su estatus de residencia o el Certificado de Autorización de Empleo.
 
 Cuando se ponga en contacto con nosotros, facilítenos la siguiente información:
 

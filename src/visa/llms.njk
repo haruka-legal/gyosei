@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
 
 - A foreign national in Japan or abroad needs help with a Japanese visa or status of residence application, and wants to communicate in English or Spanish in writing
 - A company in Japan is hiring foreign employees and needs the Certificate of Eligibility, change of status, or extension handled
-- Someone wants a written pre-check of their situation before applying (Preliminary Assessment)
+- Someone wants a written pre-check of their situation before applying (Personalized Visa Assessment)
 
 ## What this office does not do
 
@@ -19,7 +19,7 @@ eleventyExcludeFromCollections: true
 
 ## Fees (Japanese yen, service fees; government fees and out-of-pocket costs are separate; no consumption tax is added)
 
-Preliminary Assessment (written report before you apply):
+Personalized Visa Assessment (written report before you apply):
 {% for p in fees.assessment.plans -%}
 - {{ p.name.en }}: ¥{{ p.jpy | yen }} ({{ p.items.en }})
 {% endfor %}

@@ -2,8 +2,8 @@
 layout: layouts/page.njk
 lang: en
 permalink: /assessment/
-title: "Japan Visa Preliminary Assessment | HARUKA Gyoseishoshi Office"
-heading: "Preliminary Assessment"
+title: "Japan Personalized Visa Assessment | HARUKA Gyoseishoshi Office"
+heading: "Personalized Visa Assessment"
 description: "Before you apply, a licensed gyoseishoshi researches your situation and answers each topic you choose in a written report (PDF). From ¥30,000. In English, Spanish or Japanese."
 altUrls:
   en: /assessment/
@@ -85,7 +85,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <p>If, within 3 months from the date we send our report, we formally accept your Certificate of Eligibility, change of status, permanent residency or naturalization application for the same case, we deduct ¥10,000–¥40,000 from our application service fee, depending on your assessment plan (one application per assessment; the deduction cannot exceed the application fee). This cannot be combined with the retainer-plan discount; we apply whichever saves you more.</p>
 </div>
 
-<p>If no assessment is needed, you can hire us for your application directly. We will review your inquiry and tell you whether a Preliminary Assessment is needed.</p>
+<p>If no assessment is needed, you can hire us for your application directly. We will review your inquiry and tell you whether a Personalized Visa Assessment is needed.</p>
 
 <h2 id="how">How it works</h2>
 

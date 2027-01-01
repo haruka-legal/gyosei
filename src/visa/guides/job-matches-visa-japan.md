@@ -110,7 +110,7 @@ We can help with questions such as:
 - What should I watch out for at my next renewal?
 - Do I need to change my duties, or apply for a Certificate of Authorized Employment?
 
-In a [Preliminary Assessment](/visa/assessment/), a gyoseishoshi (licensed administrative scrivener) reviews your situation and explains in a written report (PDF) any potential issues concerning your status of residence and what to do next. We can also help you apply for a Certificate of Authorized Employment. If you are not sure whether you need one, you can start with a Preliminary Assessment.
+In a [Personalized Visa Assessment](/visa/assessment/), a gyoseishoshi (licensed administrative scrivener) reviews your situation and explains in a written report (PDF) any potential issues concerning your status of residence and what to do next. We can also help you apply for a Certificate of Authorized Employment. If you are not sure whether you need one, you can start with a Personalized Visa Assessment.
 
 When you contact us, please let us know:
 

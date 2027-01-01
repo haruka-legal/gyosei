@@ -137,14 +137,14 @@ We can help prepare the business plan, but where the permit criteria require a p
 
 Before you set up a company or sign an office lease, we recommend checking whether your plan meets the requirements and what preparation it needs.
 
-Through our Preliminary Assessment service, we look at your planned business, capital, management experience or education and hiring plan, and identify the issues and the procedures you will need for your status of residence. You can contact us before your company is incorporated. The initial review of your situation and the fee estimate are free of charge. Detailed assessments based on your individual circumstances are provided as a paid service.
+Through our Personalized Visa Assessment service, we look at your planned business, capital, management experience or education and hiring plan, and identify the issues and the procedures you will need for your status of residence. You can contact us before your company is incorporated. The initial review of your situation and the fee estimate are free of charge. Detailed assessments based on your individual circumstances are provided as a paid service.
 
 **Our fees**
 
 | Service | Fee |
 |---|---|
 | Initial review of your situation and fee estimate | Free |
-| Preliminary Assessment | From ¥30,000 |
+| Personalized Visa Assessment | From ¥30,000 |
 | Certificate of Eligibility (from abroad) | From ¥330,000 |
 | Change of status of residence | From ¥330,000 |
 | Extension of period of stay | From ¥130,000 |

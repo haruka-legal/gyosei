@@ -110,7 +110,7 @@ Podemos ayudarle con preguntas como estas:
 - ¿Qué debo tener en cuenta para la próxima renovación?
 - ¿Tengo que cambiar mis funciones o solicitar el Certificado de Autorización de Empleo?
 
-En la [Evaluación previa](/visa/es/assessment/), un gyoseishoshi revisa su situación y le explica en un informe escrito (PDF) los posibles problemas relacionados con su estatus de residencia y qué hacer a continuación. También le ayudamos a solicitar el Certificado de Autorización de Empleo. Si no sabe si lo necesita, puede empezar por la Evaluación previa.
+En la [Evaluación personalizada de visa](/visa/es/assessment/), un gyoseishoshi revisa su situación y le explica en un informe escrito (PDF) los posibles problemas relacionados con su estatus de residencia y qué hacer a continuación. También le ayudamos a solicitar el Certificado de Autorización de Empleo. Si no sabe si lo necesita, puede empezar por la Evaluación personalizada de visa.
 
 Cuando se ponga en contacto con nosotros, facilítenos la siguiente información:
 

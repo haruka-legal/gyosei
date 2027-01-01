@@ -194,13 +194,13 @@ Contact us before you apply if:
 | Service | Fee |
 |---|---|
 | Initial review of your situation and fee estimate | Free |
-| Preliminary Assessment | From ¥30,000 |
+| Personalized Visa Assessment | From ¥30,000 |
 | Certificate of Eligibility (bringing your spouse from abroad) | ¥120,000 |
 | Change of status of residence | ¥120,000 |
 | Extension of period of stay | ¥55,000 |
 | International marriage procedure support | From ¥55,000 |
 
-The initial review of your situation and the fee estimate are free of charge. If a detailed assessment of your eligibility or the prospects of your application is required, we provide it under the Preliminary Assessment (paid).<br>
+The initial review of your situation and the fee estimate are free of charge. If a detailed assessment of your eligibility or the prospects of your application is required, we provide it under the Personalized Visa Assessment (paid).<br>
 Additional fees may apply depending on your circumstances. We will give you a quote before you formally engage our services.<br>
 There is no government fee for the issuance of a COE. When a change or extension is approved, you pay immigration a government fee based on the period of stay granted (¥18,000 to ¥75,000 for applications submitted at an immigration office; lower government fees apply to online applications). Visa applications abroad and obtaining certificates may also involve costs.<br>
 Our support does not guarantee that a status of residence or an extension will be granted.

@@ -88,7 +88,7 @@ We can help with questions such as:
 - Do I need to submit a notification or obtain permission to engage in activities outside my status of residence?
 - How might my side job affect my next application to extend my period of stay?
 
-In a [Preliminary Assessment](/visa/assessment/), a gyoseishoshi (licensed administrative scrivener) reviews your situation and explains in a written report (PDF) the required procedures and any important points to consider. We can also help you apply for permission to engage in activities outside your status of residence or for a Certificate of Authorized Employment.
+In a [Personalized Visa Assessment](/visa/assessment/), a gyoseishoshi (licensed administrative scrivener) reviews your situation and explains in a written report (PDF) the required procedures and any important points to consider. We can also help you apply for permission to engage in activities outside your status of residence or for a Certificate of Authorized Employment.
 
 When you contact us, please let us know:
 
