@@ -219,7 +219,7 @@
 <div class="foot-brand">
 <p class="foot-name">{{ site.brandName }}</p>
 <p class="foot-ja">{{ site.brandNameJa }}</p>
-<p class="foot-meta">{% if lang == 'ja' %}東京都千代田区神田錦町{% else %}{{ site.author.location }}{% endif %}<br>{{ FT.reg }}</p>
+<p class="foot-meta">{% if lang == 'ja' %}東京都千代田区神田錦町3-6-4{% elif lang == 'es' %}3-6-4 Kanda-Nishikicho, Chiyoda-ku, Tokio{% else %}3-6-4 Kanda-Nishikicho, Chiyoda-ku, Tokyo{% endif %}<br>{{ FT.reg }}</p>
 </div>
 <nav class="foot-col" aria-label="{{ FT.s }}"><p>{{ FT.s }}</p><ul>
 <li><a href="{{ (pre + '/#cases') | url }}">{{ FT.svc }}</a></li>
