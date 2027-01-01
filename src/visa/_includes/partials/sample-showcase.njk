@@ -1,7 +1,13 @@
 {%- set SS = {
   ja: {t:"回答書のサンプル", lead:"実際にお届けする回答書のサンプルです（ライトプラン・3項目／架空の事例）。画像をクリック（タップ）すると拡大できます。", pdf:"回答書のサンプルをPDFで見る", close:"閉じる",
     p1:[[39,"ご相談の内容を整理","ご依頼の内容と前提を、最初に整理します"],[58,"回答のまとめ","結論を一覧で先にお伝えします"],[78,"調査結果と判断の理由","項目ごとに、答えと根拠を説明します"]],
-    p3:[[22,"今後の対応と注意点","必要な対応や注意点を具体的にご案内します"],[48,"今後の対応手順","やることを順番にまとめます"],[66,"根拠法令・参考資料","公的機関の資料へのリンクつきです"]]}
+    p3:[[22,"今後の対応と注意点","必要な対応や注意点を具体的にご案内します"],[48,"今後の対応手順","やることを順番にまとめます"],[66,"根拠法令・参考資料","公的機関の資料へのリンクつきです"]]},
+  en: {t:"Report sample", lead:"This is a sample of the report we deliver (Basic plan, 3 topics / fictional case). Click (or tap) an image to enlarge it.", pdf:"View the sample report (PDF)", close:"Close",
+    p1:[[39,"Your situation, summarized","We first set out your question and the facts we rely on"],[57,"Summary of answers","The conclusions are listed up front"],[74,"Findings and reasons","For each topic: the answer and its legal grounds"]],
+    p3:[[8,"Next steps and considerations","Specific actions to take and points to watch"],[37,"Action steps","What to do, in order"],[51,"Laws and references","With links to official sources"]]},
+  es: {t:"Muestra del informe", lead:"Esta es una muestra del informe que entregamos (plan Básico, 3 temas / caso ficticio). Haga clic (o toque) en una imagen para ampliarla.", pdf:"Ver la muestra del informe (PDF)", close:"Cerrar",
+    p1:[[40,"Su situación, resumida","Primero resumimos su consulta y los datos en que nos basamos"],[58,"Resumen de respuestas","Las conclusiones, al principio"],[77,"Resultados y motivos","Para cada tema: la respuesta y sus fundamentos"]],
+    p3:[[8,"Próximos pasos","Acciones concretas y puntos a tener en cuenta"],[39,"Pasos a seguir","Qué hacer, en orden"],[53,"Leyes y referencias","Con enlaces a fuentes oficiales"]]}
 } -%}
 {%- set s = SS[lang] -%}
 {%- if s %}
@@ -11,7 +17,7 @@
 {%- for pg in [[1, s.p1],[3, s.p3]] %}
 <figure class="ss-fig">
 <button type="button" class="ss-img" data-ss-open="{{ pg[0] }}" aria-label="{{ s.t }} {{ pg[0] }}">
-<img src="{{ ('/assets/sample/' + lang + '-p' + pg[0] + '.jpg') | url }}" alt="{{ s.t }}（{{ pg[0] }}ページ目）" loading="lazy" width="1240" height="1754">
+<img src="{{ ('/assets/sample/' + lang + '-p' + pg[0] + '.jpg') | url }}" alt="{{ s.t }} ({{ pg[0] }})" loading="lazy" width="1240" height="1754">
 {%- for c in pg[1] %}<span class="ss-dot" style="top:{{ c[0] }}%">{{ loop.index + (3 if pg[0] == 3 else 0) }}</span>{% endfor %}
 </button>
 <ol class="ss-notes" start="{{ 4 if pg[0] == 3 else 1 }}">
@@ -24,7 +30,7 @@
 <p class="ss-pdf"><a href="{{ ('/assets/sample/assessment-sample-' + lang + '.pdf') | url }}" target="_blank" rel="noopener">{{ s.pdf }}</a></p>
 <dialog class="ss-dlg" id="ss-dlg">
 <button type="button" class="ss-x" data-ss-close>{{ s.close }}</button>
-<div class="ss-pages">{% for n in [1,2,3] %}<img src="{{ ('/assets/sample/' + lang + '-p' + n + '.jpg') | url }}" alt="{{ s.t }}（{{ n }}ページ目）" id="ss-p{{ n }}" loading="lazy">{% endfor %}</div>
+<div class="ss-pages">{% for n in [1,2,3] %}<img src="{{ ('/assets/sample/' + lang + '-p' + n + '.jpg') | url }}" alt="{{ s.t }} ({{ n }})" id="ss-p{{ n }}" loading="lazy">{% endfor %}</div>
 </dialog>
 <script>(function(){var d=document.getElementById('ss-dlg');if(!d)return;document.querySelectorAll('[data-ss-open]').forEach(function(b){b.addEventListener('click',function(){d.showModal();var t=document.getElementById('ss-p'+b.dataset.ssOpen);if(t)t.scrollIntoView();});});d.querySelector('[data-ss-close]').addEventListener('click',function(){d.close();});d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
 </div>

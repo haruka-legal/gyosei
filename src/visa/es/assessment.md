@@ -67,6 +67,8 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 </ul>
 </div>
 
+{% include "partials/sample-showcase.njk" %}
+
 <p>Durante los 7 días siguientes a la entrega, respondemos sin costo y sin límite de número a sus preguntas sobre el contenido del informe. Si se necesita una investigación adicional o una nueva evaluación, le informaremos del costo por adelantado. Si no podemos llegar a una conclusión sobre algún punto por falta de documentos, le indicamos el motivo y qué documentos necesitamos.</p>
 
 <h2 id="why">Decida si presentar la solicitud después de ver los resultados</h2>
