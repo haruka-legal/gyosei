@@ -42,7 +42,7 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 <a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-assessment"><p class="plan-name">Basic</p><p class="plan-price">¥30,000</p><p class="plan-credit">¥10,000 off if you apply with us</p><p class="plan-items">Up to 3 topics</p><p class="plan-who">For those with a clear question in mind</p><p class="plan-select">Choose this plan →</p></a>
 <a class="plan-card plan-card-rec" href="https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-assessment"><p class="plan-name">Standard<span class="plan-badge">Recommended</span></p><p class="plan-price">¥45,000</p><p class="plan-credit">¥20,000 off if you apply with us</p><p class="plan-items">Up to 5 topics</p><p class="plan-who">For those who want to check several questions or concerns before applying</p><p class="plan-select">Choose this plan →</p></a>
 <a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-assessment"><p class="plan-name">Comprehensive</p><p class="plan-price">¥65,000</p><p class="plan-credit">¥30,000 off if you apply with us</p><p class="plan-items">Up to 8 topics, plus an overall plan</p><p class="plan-who">For those who want a plan for the next steps and how to proceed</p><p class="plan-select">Choose this plan →</p></a>
-<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-assessment"><p class="plan-name">Visa Pathway Assessment</p><p class="plan-price">From ¥80,000</p><p class="plan-credit">¥40,000 off if you apply with us</p><p class="plan-items">We identify every status you may qualify for, compare them, and recommend the best option (1 person)</p><p class="plan-who">For those who do not know which status of residence suits them</p><p class="plan-select">Choose this plan →</p></a>
+<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=en&src=visa-en-assessment"><p class="plan-name">Visa Pathway Assessment</p><p class="plan-price">From ¥80,000</p><p class="plan-credit">¥40,000 off if you apply with us</p><p class="plan-items">Based on your background and goals, we identify the statuses you may be able to obtain, compare them, and recommend the best option (1 person)</p><p class="plan-who">For those who do not know which status of residence suits them</p><p class="plan-select">Choose this plan →</p></a>
 </div>
 
 <div class="gs-list">
@@ -81,8 +81,8 @@ Before you apply, find out whether you can apply now and what to watch out for.<
 </div>
 
 <div class="assessment-offer">
-<p class="assessment-offer-title">¥10,000 off our application service fee</p>
-<p>If, within 3 months from the date we send our report, we formally accept your application for the same case, we take ¥10,000 off our application service fee (when the fee before the discount is ¥100,000 or more). This cannot be combined with the retainer-plan discount; we apply whichever saves you more.</p>
+<p class="assessment-offer-title">Part of the fee is deducted if you apply with us</p>
+<p>If, within 3 months from the date we send our report, we formally accept your Certificate of Eligibility, change of status, permanent residency or naturalization application for the same case, we deduct ¥10,000–¥40,000 from our application service fee, depending on your assessment plan (one application per assessment; the deduction cannot exceed the application fee). This cannot be combined with the retainer-plan discount; we apply whichever saves you more.</p>
 </div>
 
 <p>If no assessment is needed, you can hire us for your application directly. We will review your inquiry and tell you whether a Preliminary Assessment is needed.</p>

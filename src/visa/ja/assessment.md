@@ -42,7 +42,7 @@ altUrls:
 <a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">ライト</p><p class="plan-price">30,000円</p><p class="plan-credit">申請に進むと10,000円差し引き</p><p class="plan-items">3項目まで</p><p class="plan-who">確認したいことがはっきりしている方に</p><p class="plan-select">このプランで申し込む →</p></a>
 <a class="plan-card plan-card-rec" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">スタンダード<span class="plan-badge">おすすめ</span></p><p class="plan-price">45,000円</p><p class="plan-credit">申請に進むと20,000円差し引き</p><p class="plan-items">5項目まで</p><p class="plan-who">いくつかの疑問や申請前の不安をまとめて確認したい方に</p><p class="plan-select">このプランで申し込む →</p></a>
 <a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">総合調査</p><p class="plan-price">65,000円</p><p class="plan-credit">申請に進むと30,000円差し引き</p><p class="plan-items">8項目まで＋全体の方針</p><p class="plan-who">今後の手続きや対応の方針まで整理したい方に</p><p class="plan-select">このプランで申し込む →</p></a>
-<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-credit">申請に進むと40,000円差し引き</p><p class="plan-items">申請できる可能性のある在留資格をすべて洗い出し、比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p><p class="plan-select">このプランで申し込む →</p></a>
+<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=ja&src=visa-ja-assessment"><p class="plan-name">在留資格選定・比較調査</p><p class="plan-price">80,000円〜</p><p class="plan-credit">申請に進むと40,000円差し引き</p><p class="plan-items">ご経歴やご希望をもとに、取得の可能性がある在留資格を抽出し、比べてご提案（1名分）</p><p class="plan-who">どの在留資格が合うか分からない方に</p><p class="plan-select">このプランで申し込む →</p></a>
 </div>
 
 <div class="gs-list">
@@ -81,8 +81,8 @@ altUrls:
 </div>
 
 <div class="assessment-offer">
-<p class="assessment-offer-title">申請報酬10,000円OFF</p>
-<p>調査結果をお送りした日から3か月以内に、同じ案件の申請を当事務所が正式にお受けした場合は、申請報酬から10,000円をお引きします（割引前の申請報酬が100,000円以上の場合。顧問プランの割引とは併用できず、お得になるほうを1つ適用します）。</p>
+<p class="assessment-offer-title">申請に進むと、調査料金の一部を差し引き</p>
+<p>調査結果をお送りした日から3か月以内に、同じ案件の在留資格認定証明書・在留資格変更・永住許可・帰化の申請を当事務所が正式にお受けした場合は、調査のプランに応じて10,000〜40,000円を申請報酬から差し引きます（1回の調査につき申請1件まで。差し引く額は申請報酬が上限です）。顧問プランの割引とは併用できず、お得になるほうを1つ適用します。</p>
 </div>
 
 <p>調査が必要ない方は、そのまま申請をご依頼いただけます。ご相談内容を確認し、事前調査が必要かどうかをご案内します。</p>

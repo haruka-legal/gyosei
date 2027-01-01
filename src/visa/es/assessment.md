@@ -42,7 +42,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 <a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-assessment"><p class="plan-name">Básico</p><p class="plan-price">¥30,000</p><p class="plan-credit">¥10,000 de descuento si solicita con nosotros</p><p class="plan-items">Hasta 3 temas</p><p class="plan-who">Para quienes tienen claro lo que quieren consultar</p><p class="plan-select">Elegir este plan →</p></a>
 <a class="plan-card plan-card-rec" href="https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-assessment"><p class="plan-name">Estándar<span class="plan-badge">Recomendado</span></p><p class="plan-price">¥45,000</p><p class="plan-credit">¥20,000 de descuento si solicita con nosotros</p><p class="plan-items">Hasta 5 temas</p><p class="plan-who">Para quienes quieren aclarar varias dudas o inquietudes antes de presentar la solicitud</p><p class="plan-select">Elegir este plan →</p></a>
 <a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-assessment"><p class="plan-name">Integral</p><p class="plan-price">¥65,000</p><p class="plan-credit">¥30,000 de descuento si solicita con nosotros</p><p class="plan-items">Hasta 8 temas, más un plan general</p><p class="plan-who">Para quienes quieren ordenar también los próximos trámites y la forma de proceder</p><p class="plan-select">Elegir este plan →</p></a>
-<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-assessment"><p class="plan-name">Evaluación de opciones de residencia</p><p class="plan-price">Desde ¥80,000</p><p class="plan-credit">¥40,000 de descuento si solicita con nosotros</p><p class="plan-items">Identificamos todos los estatus que podría solicitar, los comparamos y le recomendamos el más adecuado (1 persona)</p><p class="plan-who">Para quienes no saben qué estatus de residencia les conviene</p><p class="plan-select">Elegir este plan →</p></a>
+<a class="plan-card" href="https://plan.haruka-legal.com/plan/?lang=es&src=visa-es-assessment"><p class="plan-name">Evaluación de opciones de residencia</p><p class="plan-price">Desde ¥80,000</p><p class="plan-credit">¥40,000 de descuento si solicita con nosotros</p><p class="plan-items">Según su perfil y sus objetivos, identificamos los estatus que podría obtener, los comparamos y le recomendamos el más adecuado (1 persona)</p><p class="plan-who">Para quienes no saben qué estatus de residencia les conviene</p><p class="plan-select">Elegir este plan →</p></a>
 </div>
 
 <div class="gs-list">
@@ -81,8 +81,8 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 </div>
 
 <div class="assessment-offer">
-<p class="assessment-offer-title">¥10,000 de descuento en los honorarios de tramitación</p>
-<p>Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de tramitar la solicitud del mismo caso, descontamos ¥10,000 de nuestros honorarios de tramitación (cuando los honorarios antes del descuento son de ¥100,000 o más). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.</p>
+<p class="assessment-offer-title">Descontamos parte del importe si nos encarga la solicitud</p>
+<p>Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de su solicitud de Certificado de Elegibilidad, cambio de estatus, residencia permanente o naturalización del mismo caso, descontamos de nuestros honorarios de tramitación entre ¥10,000 y ¥40,000 según el plan de evaluación (una solicitud por evaluación; el descuento no puede superar los honorarios de tramitación). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.</p>
 </div>
 
 <p>Si no hace falta la evaluación, puede contratarnos directamente para tramitar su solicitud. Revisaremos su consulta y le indicaremos si es necesaria la Evaluación previa.</p>
