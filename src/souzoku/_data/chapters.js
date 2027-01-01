@@ -10,7 +10,7 @@ module.exports = [
       { no: 3, name: "相続人・相続財産の調査", lead: "戸籍を集めて相続人を確かめ、財産と借金を一覧にする", slugs: ["legal-heir-information", "estate-inventory"] },
       { no: 4, name: "遺産分割・相続税", lead: "遺産の分け方を決めるときと、相続税を払うときのポイント", slugs: ["division-agreement-required", "heir-with-dementia", "caregiving-contribution", "special-contribution", "inheritance-tax-installment"] },
       { no: 5, name: "不動産の相続・名義変更", lead: "相続登記の義務化、実家や土地をどうするか", slugs: ["past-inheritance-registration", "address-change-registration", "spouse-residence-right", "distant-family-home", "land-return-to-state"] },
-      { no: 6, name: "外国人・海外に関わる相続", lead: "相続人が外国籍のときや、海外に住んでいるとき", slugs: ["foreign-national-heir", "heir-abroad"] },
+      { no: 6, name: "外国人・海外に関わる相続", lead: "相続人が外国籍のときや海外に住んでいるとき、国際結婚をした夫婦の備え", slugs: ["foreign-national-heir", "heir-abroad", "international-marriage-inheritance"] },
     ],
   },
   {
