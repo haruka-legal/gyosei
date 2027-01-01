@@ -495,3 +495,8 @@ section{border-top:1px solid var(--hair)!important}
 @media (prefers-reduced-motion:reduce){.fee-acc>summary::after{transition:none}}
 .fee-acc-box ul{padding-left:1.2em;font-size:14px;line-height:1.8;color:var(--ink-2)}
 .fee-acc-box p{font-size:14px;line-height:1.8;color:var(--ink-2)}
+.flow-doors{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.flow-doors>li{margin:0;padding:14px 16px;border:1px solid var(--hair);background:#fff}
+.flow-doors>li::before{display:none}
+.flow-doors .flow-desc{margin:0}
+.flow-doors .flow-tags{margin-top:10px}
