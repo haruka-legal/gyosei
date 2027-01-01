@@ -1,0 +1,31 @@
+{%- set SS = {
+  ja: {t:"回答書のサンプル", lead:"実際にお届けする回答書の見本です（架空の事例・ライト3項目）。画像をクリックすると拡大できます。", pdf:"PDFで見る", close:"閉じる",
+    p1:[[39,"ご相談の内容を整理","ご依頼の内容と前提を、最初に整理します"],[58,"回答のまとめ","結論を一覧で先にお伝えします"],[78,"調査結果と判断の理由","項目ごとに、答えと根拠を説明します"]],
+    p3:[[22,"今後の対応と注意点","次にすることと、気をつける点です"],[48,"今後の対応手順","やることを順番にまとめます"],[66,"根拠法令・参考資料","公的機関の資料へのリンクつきです"]]}
+} -%}
+{%- set s = SS[lang] -%}
+{%- if s %}
+<div class="ss">
+<h3 class="ss-t">{{ s.t }}</h3>
+<p class="ss-lead">{{ s.lead }}</p>
+{%- for pg in [[1, s.p1],[3, s.p3]] %}
+<figure class="ss-fig">
+<button type="button" class="ss-img" data-ss-open="{{ pg[0] }}" aria-label="{{ s.t }} {{ pg[0] }}">
+<img src="{{ ('/assets/sample/' + lang + '-p' + pg[0] + '.jpg') | url }}" alt="{{ s.t }}（{{ pg[0] }}ページ目）" loading="lazy" width="1240" height="1754">
+{%- for c in pg[1] %}<span class="ss-dot" style="top:{{ c[0] }}%">{{ loop.index + (3 if pg[0] == 3 else 0) }}</span>{% endfor %}
+</button>
+<ol class="ss-notes" start="{{ 4 if pg[0] == 3 else 1 }}">
+{%- for c in pg[1] %}
+<li style="--y:{{ c[0] }}%"><strong>{{ c[1] }}</strong><span>{{ c[2] }}</span></li>
+{%- endfor %}
+</ol>
+</figure>
+{%- endfor %}
+<p class="ss-pdf"><a href="{{ ('/assets/sample/assessment-sample-' + lang + '.pdf') | url }}" target="_blank" rel="noopener">{{ s.pdf }}</a></p>
+<dialog class="ss-dlg" id="ss-dlg">
+<button type="button" class="ss-x" data-ss-close>{{ s.close }}</button>
+<div class="ss-pages">{% for n in [1,2,3] %}<img src="{{ ('/assets/sample/' + lang + '-p' + n + '.jpg') | url }}" alt="{{ s.t }}（{{ n }}ページ目）" id="ss-p{{ n }}" loading="lazy">{% endfor %}</div>
+</dialog>
+<script>(function(){var d=document.getElementById('ss-dlg');if(!d)return;document.querySelectorAll('[data-ss-open]').forEach(function(b){b.addEventListener('click',function(){d.showModal();var t=document.getElementById('ss-p'+b.dataset.ssOpen);if(t)t.scrollIntoView();});});d.querySelector('[data-ss-close]').addEventListener('click',function(){d.close();});d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
+</div>
+{%- endif %}
