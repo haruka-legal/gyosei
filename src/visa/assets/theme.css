@@ -339,3 +339,4 @@ section{border-top:1px solid var(--hair)!important}
 .foot-col a{padding:0!important;display:inline-block}
 .hero-inner{padding-bottom:56px!important}
 @media (max-width:900px){.foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.hero-inner{padding-bottom:40px!important}}
+.prof-sign{margin:24px 0 20px;font-size:15px;color:var(--ink-2);text-align:right;font-weight:500}
