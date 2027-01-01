@@ -28,6 +28,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/style.css' | url }}?v={{ build.v }}">
 <link rel="stylesheet" href="{{ '/assets/site-extra.css' | url }}?v={{ build.v }}">
+<link rel="stylesheet" href="{{ '/assets/theme.css' | url }}?v={{ build.v }}">
 <link rel="icon" href="{{ '/assets/images/logo.jpg' | url }}">
 <script type="application/ld+json">
 {
@@ -210,25 +211,41 @@
 {{ content | safe }}
 </main>
 
-<footer>
-<div class="foot-inner">
-<div style="display:flex;flex-direction:column;gap:6px;">
-<div>&copy; 2026 {{ site.brandName }} · {{ site.brandNameJa }}</div>
-<div><a href="https://haruka-legal.com/privacy/{% if lang == 'ja' %}{% else %}en/{% endif %}" style="color:rgba(255,255,255,.55);font-size:13px;display:inline-block;padding:10px 4px;">{% if lang == 'en' %}Privacy Policy{% elif lang == 'es' %}Política de privacidad (inglés){% else %}プライバシーポリシー{% endif %}</a></div>
-<div style="display:flex;align-items:center;gap:6px;color:rgba(255,255,255,.45);">
-<span>{{ site.author.location }}</span>
+<footer class="site-foot">
+{%- if lang == 'en' %}{% set pre = '' %}{% set FT = {s:'Services',a:'About',c:'Contact',svc:'Services',fees:'Fees',guides:'Guides',faq:'FAQ',gs:'What Is a Gyoseishoshi?',ap:'Our Approach',fo:'Meet the Founder',of:'Our Office',form:'Contact form',reg:'Tokyo Gyoseishoshi Association, Registration No. 26083037',pp:'Privacy Policy',jp:'For Japanese clients and companies'} %}
+{%- elif lang == 'es' %}{% set pre = '/es' %}{% set FT = {s:'Servicios',a:'La oficina',c:'Contacto',svc:'Servicios',fees:'Honorarios',guides:'Guías',faq:'Preguntas frecuentes',gs:'¿Qué es un gyoseishoshi?',ap:'Nuestra forma de trabajar',fo:'Nuestra fundadora',of:'Nuestra oficina',form:'Formulario de contacto',reg:'Asociación de Gyoseishoshi de Tokio, n.º de registro 26083037',pp:'Política de privacidad (inglés)',jp:'Para clientes y empresas japonesas'} %}
+{%- else %}{% set pre = '/ja' %}{% set FT = {s:'サービス',a:'事務所について',c:'お問い合わせ',svc:'業務内容',fees:'料金',guides:'お役立ち記事',faq:'よくある質問',gs:'行政書士とは',ap:'当事務所の特徴',fo:'代表挨拶',of:'事務所案内',form:'お問い合わせフォーム',reg:'東京都行政書士会 登録番号 第26083037号',pp:'プライバシーポリシー',jp:'日本人の方・企業の方はこちら'} %}{% endif %}
+<div class="foot-grid">
+<div class="foot-brand">
+<p class="foot-name">{{ site.brandName }}</p>
+<p class="foot-ja">{{ site.brandNameJa }}</p>
+<p class="foot-meta">{% if lang == 'ja' %}東京都千代田区神田錦町{% else %}{{ site.author.location }}{% endif %}<br>{{ FT.reg }}</p>
 </div>
-<div style="margin-top:4px;">
-<a href="https://haruka-legal.com/gyosei/" rel="noopener" target="_blank" style="color:rgba(255,255,255,.4);font-size:13px;display:inline-block;padding:10px 4px;">
-日本人の方・企業の方はこちら
-</a>
+<nav class="foot-col" aria-label="{{ FT.s }}"><p>{{ FT.s }}</p><ul>
+<li><a href="{{ (pre + '/#cases') | url }}">{{ FT.svc }}</a></li>
+<li><a href="{{ (pre + '/fees/') | url }}">{{ FT.fees }}</a></li>
+<li><a href="{{ (pre + '/guides/') | url }}">{{ FT.guides }}</a></li>
+<li><a href="{{ (pre + '/faq/') | url }}">{{ FT.faq }}</a></li>
+</ul></nav>
+<nav class="foot-col" aria-label="{{ FT.a }}"><p>{{ FT.a }}</p><ul>
+<li><a href="{{ (pre + '/gyoseishoshi/') | url }}">{{ FT.gs }}</a></li>
+<li><a href="{{ (pre + '/why-choose-us/') | url }}">{{ FT.ap }}</a></li>
+<li><a href="{{ (pre + '/#profile') | url }}">{{ FT.fo }}</a></li>
+<li><a href="{{ (pre + '/#office') | url }}">{{ FT.of }}</a></li>
+</ul></nav>
+<nav class="foot-col" aria-label="{{ FT.c }}"><p>{{ FT.c }}</p><ul>
+<li><a href="{{ (pre + '/#info') | url }}">{{ FT.form }}</a></li>
+<li><a href="{{ site.wa[lang] }}" target="_blank" rel="noopener">WhatsApp</a></li>
+<li><a href="https://lin.ee/Sgysu6a" target="_blank" rel="noopener">LINE</a></li>
+<li><a href="https://haruka-legal.com/gyosei/" target="_blank" rel="noopener">{{ FT.jp }}</a></li>
+</ul></nav>
 </div>
-</div>
-<div style="display:flex;align-items:center;gap:16px;">
-<a href="https://haruka-legal.com" style="color:rgba(255,255,255,.3);">haruka-legal.com</a>
-</div>
+<div class="foot-bottom">
+<span>&copy; 2026 {{ site.brandName }}</span>
+<a href="https://haruka-legal.com/privacy/{% if lang != 'ja' %}en/{% endif %}">{{ FT.pp }}</a>
 </div>
 </footer>
 <script src="{{ '/assets/main.js' | url }}?v={{ build.v }}"></script>
+<script>(function(){var b=document.body,m=document.querySelector('.hero-mark');if(!m)return;function u(){b.classList.toggle('at-top',m.getBoundingClientRect().bottom>60)}u();addEventListener('scroll',u,{passive:true})})();</script>
 </body>
 </html>

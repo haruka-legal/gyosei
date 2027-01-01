@@ -214,7 +214,7 @@ module.exports = {
       en: [
         "Fees: no additional consumption tax will be charged on the fees shown. Actual costs such as revenue stamps and certificate fees are charged separately.",
         "Payment: the full fee is paid in advance when you engage us. Work begins after payment is confirmed.",
-        "Payment methods: bank transfer in Japanese yen. If you are paying from outside Japan, you can also pay in foreign currencies such as US dollars or euros via Wise. We will send the payment details with your invoice. Transfer fees are paid by the sender.",
+        "Payment methods: bank transfer in Japanese yen. If you are paying from outside Japan, you can also pay in US dollars or euros via Wise. We will send the payment details with your invoice. Transfer fees are paid by the sender.",
         "Preliminary Assessment: from ¥30,000, depending on how many topics you choose. If, within 3 months from the date we send our report, we formally accept your application for the same case and our service fee is ¥100,000 or more, we take ¥10,000 off our application service fee. This cannot be combined with the retainer-plan discount; we apply whichever saves you more.",
         "Obtaining official certificates in Japan for individuals: from ¥20,000 (for 1 person, up to 3 issuing offices; ¥5,000 for each additional office). Certificate fees and postage are charged separately.",
         "Out-of-pocket costs are separate: translation, certificates, postage, etc. We quote these in advance.",
@@ -224,7 +224,7 @@ module.exports = {
       es: [
         "Honorarios: no se añadirá ningún importe adicional en concepto de impuesto al consumo a los honorarios indicados. Los gastos reales, como timbres fiscales y certificados, se cobran aparte.",
         "Pago: el honorario completo se paga por adelantado al contratar. El trabajo comienza tras confirmar el pago.",
-        "Métodos de pago: transferencia bancaria en yenes. Si paga desde el extranjero, también puede pagar en monedas extranjeras, como dólares estadounidenses o euros, a través de Wise. Le enviaremos los datos de pago junto con la factura. Las comisiones de envío corren a cargo del remitente.",
+        "Métodos de pago: transferencia bancaria en yenes. Si paga desde el extranjero, también puede pagar en dólares estadounidenses o euros a través de Wise. Le enviaremos los datos de pago junto con la factura. Las comisiones de envío corren a cargo del remitente.",
         "Evaluación previa: desde ¥30,000, según el número de temas que elija. Si, dentro de los 3 meses siguientes al envío de los resultados, aceptamos formalmente el encargo de tramitar la solicitud del mismo caso y nuestros honorarios son de ¥100,000 o más, descontamos ¥10,000 de nuestros honorarios de tramitación. No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.",
         "Obtención de certificados oficiales en Japón para particulares: desde ¥20,000 (para 1 persona, hasta 3 oficinas emisoras; ¥5,000 por cada oficina adicional). Las tasas de los certificados y el envío se cobran aparte.",
         "Gastos aparte: traducciones, certificados, envíos, etc. Se los presupuestamos por adelantado.",
@@ -234,7 +234,7 @@ module.exports = {
       ja: [
         "料金：表示料金に消費税を別途加算することはありません。収入印紙代・証明書の取得費用などの実費は別途ご負担いただきます",
         "お支払い：ご依頼確定時に報酬の全額をお支払いいただき、ご入金を確認してから業務を始めます",
-        "お支払い方法：銀行振込（日本円）。海外からは、Wise（ワイズ）を通じて米ドル・ユーロなどの外貨でお支払いいただくこともできます。振込先は、ご依頼時にお送りする請求書でご案内します。送金・振込の手数料はお客様のご負担となります",
+        "お支払い方法：銀行振込（日本円）。海外からは、Wise（ワイズ）を通じて米ドル・ユーロでお支払いいただくこともできます。振込先は、ご依頼時にお送りする請求書でご案内します。送金・振込の手数料はお客様のご負担となります",
         "在留資格の事前調査：30,000円〜（調べてほしい項目の数で決まります）。調査結果をお送りした日から3か月以内に、同じ案件で報酬が10万円以上の申請を当事務所が正式にお受けした場合は、申請報酬から10,000円をお引きします。顧問プランの割引とは併用できず、お得になるほうを1つ適用します",
         "国内の公的証明書の取得代行（個人の方）：20,000円〜（1名分・取得先3か所まで。1か所増えるごとに5,000円を加算）。証明書の発行手数料・郵送料は別途ご負担いただきます",
         "別途実費：翻訳料・証明書取得費用・郵送料など（事前にお見積りします）",
