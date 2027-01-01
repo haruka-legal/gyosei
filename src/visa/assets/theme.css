@@ -340,3 +340,10 @@ section{border-top:1px solid var(--hair)!important}
 .hero-inner{padding-bottom:56px!important}
 @media (max-width:900px){.foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}.hero-inner{padding-bottom:40px!important}}
 .prof-sign{margin:24px 0 20px;font-size:15px;color:var(--ink-2);text-align:right;font-weight:500}
+
+/* mobile plans: simple equal stack in natural order (Basic, Standard, Comprehensive) */
+@media (max-width:700px){
+  .as-cards{display:grid!important;grid-template-columns:1fr!important;overflow:visible!important;margin:0!important;padding:14px 0 0!important;gap:14px!important}
+  .as-card,.as-card-rec{order:0!important;flex:none!important;width:auto!important;margin:0!important;padding:24px 20px 22px!important;transform:none!important}
+  .as-card-rec .as-price,.as-card .as-price{font-size:30px!important}
+}
