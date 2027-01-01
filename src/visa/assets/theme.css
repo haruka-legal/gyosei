@@ -500,3 +500,5 @@ section{border-top:1px solid var(--hair)!important}
 .flow-doors>li::before{display:none}
 .flow-doors .flow-desc{margin:0}
 .flow-doors .flow-tags{margin-top:10px}
+.fee-acc>table{width:calc(100% - 48px)!important;max-width:none}
+@media (max-width:700px){.fee-acc>table{width:calc(100% - 32px)!important}}

@@ -73,10 +73,10 @@
 <p class="fee-acc-hint">{{ {en:"Tap a category to see the fees.", es:"Toque una categoría para ver los honorarios.", ja:"項目をタップすると料金が開きます。"}[lang] }}</p>
 {% for g in fees.groups %}
 {% set gm = g | groupMin %}
-<details class="fee-group fee-acc">
+<details class="fee-group fee-acc" id="fee-g{{ loop.index }}">
 <summary><h3 class="fee-group-title">{{ g.title[lang] }}</h3>{% if gm %}<span class="fee-acc-from">{{ price({jpy: gm, from: true}) }}</span>{% endif %}</summary>
 {% for tb in g.tables %}
-{% if tb.caption %}<h4 class="fee-tbl-cap">{{ tb.caption[lang] }}</h4>{% endif %}
+{% if tb.caption %}<h4 class="fee-tbl-cap"{% if tb.kind == 'monthly' %} id="fee-retainer"{% endif %}>{{ tb.caption[lang] }}</h4>{% endif %}
 <table class="fee-tbl{% if tb.kind == 'extra' %} fee-tbl-extra{% endif %}">
 <thead><tr>
 <th scope="col">{% if tb.kind == 'extra' %}{{ fees.labels.condition[lang] }}{% elif tb.kind == 'monthly' %}{{ fees.labels.size[lang] }}{% else %}{{ fees.labels.service[lang] }}{% endif %}</th>
@@ -104,7 +104,7 @@
 <p style="margin-top:8px">{{ f.exTitle }}</p>
 <ul>{% for it in f.ex %}<li>{{ it }}</li>{% endfor %}</ul>
 </details>
-<script>(function(){function o(){if(location.hash==='#fee-denied'){var d=document.getElementById('fee-denied');if(d){d.open=true;d.scrollIntoView();}}}o();window.addEventListener('hashchange',o);document.querySelectorAll('a[href$="#fee-denied"]').forEach(function(a){a.addEventListener('click',function(){var d=document.getElementById('fee-denied');if(d)d.open=true;});});})();</script>
+<script>(function(){function go(id,jump){var el=document.getElementById(id);if(!el)return false;var d=el.tagName==='DETAILS'?el:el.closest('details');if(d)d.open=true;if(jump){var h=document.querySelector('header');var y=el.getBoundingClientRect().top+window.pageYOffset-(h?h.offsetHeight:0)-12;window.scrollTo({top:y,behavior:'instant'});}return true;}function o(){var id=location.hash.slice(1);if(/^fee-/.test(id))go(id,true);}o();window.addEventListener('hashchange',o);document.querySelectorAll('a[href*="#fee-"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href').split('#')[1];if(a.pathname===location.pathname&&go(id,true)){e.preventDefault();history.replaceState(null,'','#'+id);}});});})();</script>
 
 {% endif %}
 <div class="free-banner">
