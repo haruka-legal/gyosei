@@ -47,7 +47,7 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 
 <div class="gs-list">
 <ul>
-<li>Si nos encarga una solicitud de Certificado de Elegibilidad, cambio de estatus, residencia permanente o naturalización dentro de los 3 meses siguientes a la evaluación, descontamos el importe indicado de la tarifa de la solicitud (una solicitud por evaluación; el descuento no puede superar la tarifa de la solicitud)</li>
+<li>Si nos encarga una solicitud de Certificado de Elegibilidad, cambio de estatus, residencia permanente o naturalización dentro de los 3 meses siguientes a la evaluación, descontamos el importe indicado de la tarifa de la solicitud (una solicitud por evaluación; el descuento no puede superar la tarifa de la solicitud; no se puede combinar con el descuento del plan mensual)</li>
 <li>Atención prioritaria (entrega en 3 días hábiles): +¥15,000 (solo para los casos que lo permitan)</li>
 <li>Los casos de dos o más personas y los casos complejos se presupuestan de forma individual</li>
 <li>No se añadirá ningún importe adicional en concepto de impuesto al consumo</li>
@@ -70,22 +70,6 @@ Antes de presentar su solicitud, compruebe si puede solicitarla ahora y qué deb
 {% include "partials/sample-showcase.njk" %}
 
 <p>Durante los 7 días siguientes a la entrega, respondemos sin costo y sin límite de número a sus preguntas sobre el contenido del informe. Si se necesita una investigación adicional o una nueva evaluación, le informaremos del costo por adelantado. Si no podemos llegar a una conclusión sobre algún punto por falta de documentos, le indicamos el motivo y qué documentos necesitamos.</p>
-
-<h2 id="why">Decida si presentar la solicitud después de ver los resultados</h2>
-
-<div class="gs-list">
-<ul>
-<li>Sabrá si puede presentar la solicitud ahora y qué podría causar problemas, junto con los motivos de nuestra respuesta</li>
-<li>Las respuestas son por escrito, así que puede volver a leerlas cuando quiera</li>
-<li>Sabrá qué preparar, así evita reunir los documentos dos veces</li>
-<li>Después de la evaluación, usted decide libremente si nos encarga la solicitud. También puede presentarla usted mismo</li>
-</ul>
-</div>
-
-<div class="assessment-offer">
-<p class="assessment-offer-title">Descontamos parte del importe si nos encarga la solicitud</p>
-<p>Si, dentro de los 3 meses siguientes al envío del informe, aceptamos formalmente el encargo de su solicitud de Certificado de Elegibilidad, cambio de estatus, residencia permanente o naturalización del mismo caso, descontamos de nuestros honorarios de tramitación entre ¥10,000 y ¥40,000 según el plan de evaluación (una solicitud por evaluación; el descuento no puede superar los honorarios de tramitación). No se combina con el descuento del plan mensual; aplicamos el que le resulte más favorable.</p>
-</div>
 
 <p>Si no hace falta la evaluación, puede contratarnos directamente para tramitar su solicitud. Revisaremos su consulta y le indicaremos si es necesaria la Evaluación personalizada de visa.</p>
 

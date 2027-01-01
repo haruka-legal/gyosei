@@ -448,3 +448,27 @@ section{border-top:1px solid var(--hair)!important}
 @media (max-width:760px){.ss-fig{grid-template-columns:1fr!important}.ss-notes{margin-top:14px!important}.ss-notes li{position:relative!important;top:auto!important;transform:none!important}}
 .ss-pdf a{display:inline-block;padding:12px 22px;border:1px solid var(--act);color:var(--act)!important;text-decoration:none!important;border-radius:2px}
 .ss-pdf a:hover{background:var(--act);color:#fff!important}
+
+/* assessment list inside fee sections (top & fees pages) */
+.as-mini .as-lead{margin:6px 0 4px}
+.as-mini-list a{display:grid!important;grid-template-columns:1fr auto;column-gap:16px;row-gap:4px;align-items:baseline}
+.as-mini-sub{grid-column:1;font-size:13.5px;color:var(--mid)}
+.as-mini-cr{grid-column:2;font-size:13px;color:var(--act);text-align:right;white-space:nowrap}
+@media (max-width:480px){.as-mini-sub,.as-mini-cr{grid-column:1/-1;text-align:left}}
+.as-mini .as-actions{margin-top:20px}
+
+/* assessment page plan cards on mobile: compact rows like the fees page */
+@media (max-width:700px){
+  .as-card .as-badge{transform:none!important;left:16px!important;right:auto!important}
+  .plan-cards{grid-template-columns:1fr!important;gap:14px!important}
+  .plan-card{display:grid!important;grid-template-columns:1fr auto;column-gap:12px;align-items:baseline;padding:18px 18px 16px!important;position:relative;border-radius:2px!important;background:#fff!important;border:1px solid var(--hair)!important}
+  .plan-card-rec{border:1.5px solid var(--act)!important;padding-top:24px!important}
+  .plan-card .plan-name{grid-column:1;grid-row:1;font-size:18px!important;font-weight:600!important;color:var(--ink-2)!important;margin:0!important}
+  .plan-card .plan-badge{position:absolute;top:-11px;left:16px;margin:0!important;font-size:12px!important;padding:3px 10px!important;border-radius:2px!important;background:var(--act)!important;color:#fff!important}
+  .plan-card .plan-price{grid-column:2;grid-row:1;font-size:22px!important;margin:0!important;white-space:nowrap}
+  .plan-card .plan-items{grid-column:1/-1;margin:6px 0 0!important;font-size:15px!important}
+  .plan-card .plan-credit{grid-column:1/-1;justify-self:start;margin:8px 0 0!important;border-radius:2px!important}
+  .plan-card .plan-who{grid-column:1/-1;margin:6px 0 0!important;font-size:13.5px!important;line-height:1.6!important}
+  .plan-card .plan-select{grid-column:1/-1;margin:10px 0 0!important;font-size:14px!important}
+}
+.as-mini .btn-free{padding-right:46px!important;position:relative}
