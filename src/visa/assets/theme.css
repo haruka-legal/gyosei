@@ -406,3 +406,4 @@ section{border-top:1px solid var(--hair)!important}
 /* step 1: assessment is the primary path, inquiry is a quiet text link */
 .flow-s-a{padding:13px 14px;font-size:14.5px}
 .flow-s-b{border:none!important;padding:6px 0!important;text-decoration:underline;text-underline-offset:3px;font-size:13.5px!important;background:none!important}
+.fee-denied-call{border-left:3px solid var(--act)!important;background:var(--ev-soft)!important;border-radius:2px!important}.fee-denied-call a{color:var(--act)!important}
