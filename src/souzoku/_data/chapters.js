@@ -17,7 +17,7 @@ module.exports = [
     part: "元気なうちに備えておきたい方",
     partLead: "残される家族のために、いまからできる準備を解説しています。",
     chapters: [
-      { no: 7, name: "遺言書の作成と遺言執行", lead: "遺言書の種類と選び方、遺言の内容を実現する人", slugs: ["types-of-wills", "will-executor"] },
+      { no: 7, name: "遺言書の作成と遺言執行", lead: "遺言書の種類と選び方、公正証書遺言の作り方、遺言の内容を実現する人", slugs: ["types-of-wills", "notarized-will", "will-executor"] },
       { no: 8, name: "認知症への備え・財産管理", lead: "判断する力が落ちたときに、財産を誰にどう任せるか", slugs: ["voluntary-guardianship", "guardianship-reform-2026", "family-trust"] },
       { no: 9, name: "終活・おひとりさま・家族のかたち", lead: "終活の始め方から、おひとりさまやパートナーとの備えまで", slugs: ["shukatsu-first-steps", "no-heirs", "posthumous-affairs-contract", "final-home", "partner-adoption"] },
     ],
